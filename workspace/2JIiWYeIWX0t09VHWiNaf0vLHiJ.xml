@@ -1,0 +1,686 @@
+<project version="4">
+  <component name="BookmarksManager">
+    <option name="groups">
+      <GroupState>
+        <option name="name" value="My Application" />
+      </GroupState>
+    </option>
+  </component>
+  <component name="BranchesTreeState">
+    <expand>
+      <path>
+        <item name="ROOT" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="LOCAL_ROOT" type="e8cecc67:BranchNodeDescriptor" />
+      </path>
+      <path>
+        <item name="ROOT" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="REMOTE_ROOT" type="e8cecc67:BranchNodeDescriptor" />
+      </path>
+      <path>
+        <item name="ROOT" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="REMOTE_ROOT" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="GROUP_NODE:origin" type="e8cecc67:BranchNodeDescriptor" />
+      </path>
+    </expand>
+    <select>
+      <path>
+        <item name="ROOT" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="LOCAL_ROOT" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="BRANCH:master" type="e8cecc67:BranchNodeDescriptor" />
+      </path>
+    </select>
+  </component>
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="app/src/main/res/layout/activity_main.xml" value="0.13177083333333334" />
+        <entry key="app/src/main/res/layout/list_item.xml" value="0.13958333333333334" />
+      </map>
+    </option>
+  </component>
+  <component name="FileEditorManager">
+    <leaf SIDE_TABS_SIZE_LIMIT_KEY="-1">
+      <file pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/app/src/main/java/com/lolkek/MainActivity.kt">
+          <provider selected="true" editor-type-id="android-source-code">
+            <state>
+              <editor-state relative-caret-position="885">
+                <caret line="67" column="7" selection-start-line="67" selection-start-column="7" selection-end-line="67" selection-end-column="7" />
+              </editor-state>
+              <multi-preview-state selected="">
+                <representations>
+                  <list />
+                </representations>
+              </multi-preview-state>
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file pinned="false" current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/app/src/test/java/com/lolkek/contactlist/ContactsHelperTest.kt">
+          <provider selected="true" editor-type-id="android-source-code">
+            <state>
+              <editor-state relative-caret-position="-230">
+                <caret line="55" column="9" selection-start-line="55" selection-start-column="9" selection-end-line="55" selection-end-column="9" />
+              </editor-state>
+              <multi-preview-state selected="">
+                <representations>
+                  <list />
+                </representations>
+              </multi-preview-state>
+            </state>
+          </provider>
+        </entry>
+      </file>
+    </leaf>
+  </component>
+  <component name="FileTypeUsageLocalSummary">
+    <fileType name="CLASS">
+      <summary usageCount="2" lastUsed="1671890227199" />
+    </fileType>
+    <fileType name="DIFF">
+      <summary usageCount="3" lastUsed="1672656647988" />
+    </fileType>
+    <fileType name="Gradle">
+      <summary usageCount="8" lastUsed="1671890119153" />
+    </fileType>
+    <fileType name="JAVA">
+      <summary usageCount="11" lastUsed="1672762000145" />
+    </fileType>
+    <fileType name="Kotlin">
+      <summary usageCount="55" lastUsed="1675409938673" />
+    </fileType>
+    <fileType name="XML">
+      <summary usageCount="4" lastUsed="1671773013497" />
+    </fileType>
+  </component>
+  <component name="IdeDocumentHistory">
+    <changedPaths>
+      <option value="$PROJECT_DIR$/app/src/main/java/com/lolkek/utils/CursorExtentions.kt" />
+      <option value="$PROJECT_DIR$/app/src/main/AndroidManifest.xml" />
+      <option value="$PROJECT_DIR$/app/src/main/java/com/lolkek/contactlist/ContactsHelper.kt" />
+      <option value="$PROJECT_DIR$/app/src/main/java/com/lolkek/contactlist/ContactsAdapter.kt" />
+      <option value="$PROJECT_DIR$/app/build.gradle" />
+      <option value="$PROJECT_DIR$/app/src/main/java/com/lolkek/MainActivity.kt" />
+      <option value="$PROJECT_DIR$/app/src/test/java/com/lolkek/contactlist/ContactsHelperTest.kt" />
+    </changedPaths>
+  </component>
+  <component name="IgnoredFileRootStore">
+    <option name="generatedRoots">
+      <set>
+        <option value="$PROJECT_DIR$/.idea" />
+      </set>
+    </option>
+  </component>
+  <component name="ProjectView">
+    <navigator currentView="ProjectPane" proportions="" version="1" />
+    <panes>
+      <pane id="PackagesPane" />
+      <pane id="AndroidView" />
+      <pane id="ProjectPane">
+        <subPane>
+          <expand>
+            <path>
+              <item name="My Application" type="b2602c69:ProjectViewProjectNode" />
+              <item name="MyApplication3" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+            </path>
+            <path>
+              <item name="My Application" type="b2602c69:ProjectViewProjectNode" />
+              <item name="MyApplication3" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+              <item name="app" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+            </path>
+            <path>
+              <item name="My Application" type="b2602c69:ProjectViewProjectNode" />
+              <item name="MyApplication3" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+              <item name="app" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+              <item name="src" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="My Application" type="b2602c69:ProjectViewProjectNode" />
+              <item name="MyApplication3" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+              <item name="app" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+              <item name="src" type="462c0819:PsiDirectoryNode" />
+              <item name="main" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+            </path>
+            <path>
+              <item name="My Application" type="b2602c69:ProjectViewProjectNode" />
+              <item name="MyApplication3" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+              <item name="app" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+              <item name="src" type="462c0819:PsiDirectoryNode" />
+              <item name="main" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+              <item name="java" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="My Application" type="b2602c69:ProjectViewProjectNode" />
+              <item name="MyApplication3" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+              <item name="app" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+              <item name="src" type="462c0819:PsiDirectoryNode" />
+              <item name="main" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+              <item name="java" type="462c0819:PsiDirectoryNode" />
+              <item name="lolkek" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="My Application" type="b2602c69:ProjectViewProjectNode" />
+              <item name="MyApplication3" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+              <item name="app" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+              <item name="src" type="462c0819:PsiDirectoryNode" />
+              <item name="test" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+            </path>
+            <path>
+              <item name="My Application" type="b2602c69:ProjectViewProjectNode" />
+              <item name="MyApplication3" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+              <item name="app" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+              <item name="src" type="462c0819:PsiDirectoryNode" />
+              <item name="test" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+              <item name="java" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="My Application" type="b2602c69:ProjectViewProjectNode" />
+              <item name="MyApplication3" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+              <item name="app" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+              <item name="src" type="462c0819:PsiDirectoryNode" />
+              <item name="test" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+              <item name="java" type="462c0819:PsiDirectoryNode" />
+              <item name="contactlist" type="462c0819:PsiDirectoryNode" />
+            </path>
+          </expand>
+          <select />
+        </subPane>
+      </pane>
+      <pane id="Scope" />
+    </panes>
+  </component>
+  <component name="SplittingTabsState">
+    <tool-windows>
+      <tool-window id="Logcat" selected-tab="0">
+        <tabs>
+          <tab name="Logcat">
+            <content>
+              <panel>{'device':{'deviceId':'Pixel_5_API_33','name':'Pixel 5 API 33','serialNumber':'emulator-5554','isOnline':false,'release':'13','sdk':'33','isEmulator':true},'formattingConfig':{'preset':'STANDARD'},'filter':'package:mine','isSoftWrap':false}</panel>
+            </content>
+          </tab>
+        </tabs>
+      </tool-window>
+    </tool-windows>
+  </component>
+  <component name="TerminalArrangementManager">
+    <option name="myTabStates">
+      <TerminalTabState tabName="Local" currentWorkingDirectory="$PROJECT_DIR$" commandHistoryFileName="My Application-history1" />
+    </option>
+  </component>
+  <component name="TestHistory">
+    <history-entry file="ContactsHelperTest_get_full_contacts_list - 2023.01.02 at 16h 23m 36s.xml">
+      <configuration name="ContactsHelperTest.get full contacts list" configurationId="GradleRunConfiguration" />
+    </history-entry>
+    <history-entry file="ContactsHelperTest_get_full_contacts_list - 2023.01.02 at 16h 24m 26s.xml">
+      <configuration name="ContactsHelperTest.get full contacts list" configurationId="GradleRunConfiguration" />
+    </history-entry>
+    <history-entry file="ContactsHelperTest_get_full_contacts_list - 2023.01.02 at 16h 24m 52s.xml">
+      <configuration name="ContactsHelperTest.get full contacts list" configurationId="GradleRunConfiguration" />
+    </history-entry>
+    <history-entry file="ContactsHelperTest_get_full_contacts_list - 2023.01.02 at 16h 36m 21s.xml">
+      <configuration name="ContactsHelperTest.get full contacts list" configurationId="GradleRunConfiguration" />
+    </history-entry>
+    <history-entry file="ContactsHelperTest_get_full_contacts_list - 2023.01.02 at 17h 09m 12s.xml">
+      <configuration name="ContactsHelperTest.get full contacts list" configurationId="GradleRunConfiguration" />
+    </history-entry>
+    <history-entry file="ContactsHelperTest_get_full_contacts_list - 2023.01.02 at 17h 09m 19s.xml">
+      <configuration name="ContactsHelperTest.get full contacts list" configurationId="GradleRunConfiguration" />
+    </history-entry>
+    <history-entry file="ContactsHelperTest_get_full_contacts_list - 2023.01.02 at 17h 09m 33s.xml">
+      <configuration name="ContactsHelperTest.get full contacts list" configurationId="GradleRunConfiguration" />
+    </history-entry>
+    <history-entry file="ContactsHelperTest_get_full_contacts_list - 2023.01.02 at 17h 10m 01s.xml">
+      <configuration name="ContactsHelperTest.get full contacts list" configurationId="GradleRunConfiguration" />
+    </history-entry>
+    <history-entry file="ContactsHelperTest_get_full_contacts_list - 2023.01.02 at 17h 10m 06s.xml">
+      <configuration name="ContactsHelperTest.get full contacts list" configurationId="GradleRunConfiguration" />
+    </history-entry>
+    <history-entry file="ContactsHelperTest_get_full_contacts_list - 2023.01.02 at 17h 10m 37s.xml">
+      <configuration name="ContactsHelperTest.get full contacts list" configurationId="GradleRunConfiguration" />
+    </history-entry>
+  </component>
+  <component name="ToolWindowManager">
+    <layout>
+      <window_info content_ui="combo" id="Project" order="0" visible="true" weight="0.21909723" />
+      <window_info id="Structure" order="1" side_tool="true" />
+      <window_info id="Bookmarks" order="2" side_tool="true" />
+      <window_info id="Commit" order="3" />
+      <window_info id="Pull Requests" order="4" />
+      <window_info id="Build Variants" order="5" side_tool="true" />
+      <window_info id="Resources Explorer" order="6" />
+      <window_info id="VcsChanges" order="7" weight="0.19201389" />
+      <window_info anchor="bottom" id="Version Control" order="0" sideWeight="0.65128756" weight="0.42990077" />
+      <window_info anchor="bottom" id="Event Log" order="1" sideWeight="0.11194564" side_tool="true" visible="true" weight="0.18548387" />
+      <window_info anchor="bottom" id="Find" order="2" />
+      <window_info anchor="bottom" id="Run" order="3" sideWeight="0.8859085" weight="0.23635235" />
+      <window_info anchor="bottom" id="Debug" order="4" sideWeight="0.8880544" weight="0.37034738" />
+      <window_info anchor="bottom" id="TODO" order="5" />
+      <window_info anchor="bottom" id="Problems View" order="6" sideWeight="0.1927754" weight="0.1073201" />
+      <window_info anchor="bottom" id="Inspection" order="7" weight="0.4" />
+      <window_info anchor="bottom" id="Terminal" order="8" sideWeight="0.7113734" weight="0.18300247" />
+      <window_info anchor="bottom" id="clangd" order="9" />
+      <window_info anchor="bottom" id="Logcat" order="10" sideWeight="0.81008583" weight="0.21898264" />
+      <window_info anchor="bottom" id="App Inspection" order="11" />
+      <window_info anchor="bottom" id="Build" order="12" />
+      <window_info anchor="bottom" id="Services" order="13" show_stripe_button="false" />
+      <window_info anchor="bottom" id="Android Profiler" order="14" />
+      <window_info anchor="bottom" id="Layout Inspector" order="15" side_tool="true" />
+      <window_info anchor="right" id="Gradle" order="0" visible="true" weight="0.10868056" />
+      <window_info anchor="right" id="Device File Explorer" order="1" side_tool="true" />
+      <window_info anchor="right" id="Layout Validation" order="2" />
+      <window_info anchor="right" id="Android Emulator" order="3" sideWeight="0.28688526" side_tool="true" weight="0.18368056" />
+      <window_info anchor="right" id="Device Manager" order="4" />
+      <window_info anchor="right" id="documentation.v2" order="5" side_tool="true" />
+      <window_info anchor="right" id="Assistant:" order="6" sideWeight="0.71311474" weight="0.33020833" />
+    </layout>
+    <layout-to-restore>
+      <window_info content_ui="combo" id="Project" order="0" visible="true" weight="0.17048612" />
+      <window_info id="Structure" order="1" side_tool="true" />
+      <window_info id="Bookmarks" order="2" side_tool="true" />
+      <window_info id="Commit" order="3" />
+      <window_info id="Pull Requests" order="4" />
+      <window_info id="Build Variants" order="5" side_tool="true" />
+      <window_info id="Resources Explorer" order="6" />
+      <window_info anchor="bottom" id="Version Control" order="0" />
+      <window_info anchor="bottom" id="Event Log" order="1" sideWeight="0.82510734" side_tool="true" visible="true" weight="0.22022332" />
+      <window_info anchor="bottom" id="Find" order="2" />
+      <window_info anchor="bottom" id="Run" order="3" sideWeight="0.8859085" weight="0.16563275" />
+      <window_info anchor="bottom" id="Debug" order="4" weight="0.4" />
+      <window_info anchor="bottom" id="TODO" order="5" />
+      <window_info anchor="bottom" id="Problems View" order="6" sideWeight="0.1748927" visible="true" weight="0.22022332" />
+      <window_info anchor="bottom" id="Inspection" order="7" weight="0.4" />
+      <window_info anchor="bottom" id="Terminal" order="8" />
+      <window_info anchor="bottom" id="clangd" order="9" />
+      <window_info anchor="bottom" id="Logcat" order="10" sideWeight="0.81008583" weight="0.21898264" />
+      <window_info anchor="bottom" id="App Inspection" order="11" />
+      <window_info anchor="bottom" id="Build" order="12" />
+      <window_info anchor="bottom" id="Services" order="13" show_stripe_button="false" />
+      <window_info anchor="bottom" id="Android Profiler" order="14" />
+      <window_info anchor="bottom" id="Layout Inspector" order="15" side_tool="true" />
+      <window_info anchor="right" id="Gradle" order="0" />
+      <window_info anchor="right" id="Device File Explorer" order="1" side_tool="true" />
+      <window_info anchor="right" id="Layout Validation" order="2" />
+      <window_info anchor="right" id="Android Emulator" order="3" sideWeight="0.28688526" side_tool="true" weight="0.18368056" />
+      <window_info anchor="right" id="Device Manager" order="4" />
+      <window_info anchor="right" id="documentation.v2" order="5" side_tool="true" />
+      <window_info anchor="right" id="Assistant:" order="6" sideWeight="0.71311474" weight="0.33020833" />
+    </layout-to-restore>
+    <recentWindows>
+      <value>Event Log</value>
+      <value>Project</value>
+      <value>Debug</value>
+      <value>Run</value>
+      <value>VcsChanges</value>
+      <value>Logcat</value>
+      <value>Terminal</value>
+      <value>Version Control</value>
+      <value>Android Emulator</value>
+      <value>Problems View</value>
+      <value>Assistant:</value>
+    </recentWindows>
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="458" y="181" key="#com.intellij.refactoring.safeDelete.UnsafeUsagesDialog" timestamp="1671773066235">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state x="458" y="181" key="#com.intellij.refactoring.safeDelete.UnsafeUsagesDialog/0.25.1440.806@0.25.1440.806" timestamp="1671773066235" />
+    <state x="490" y="180" key="AndroidProcessChooserDialog" timestamp="1672762615117">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state x="490" y="180" key="AndroidProcessChooserDialog/0.25.1440.806@0.25.1440.806" timestamp="1672762615117" />
+    <state width="720" height="403" key="DebuggerActiveHint" timestamp="1672656902663">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state width="720" height="403" key="DebuggerActiveHint/0.25.1440.806@0.25.1440.806" timestamp="1672656902663" />
+    <state width="281" height="210" key="Git.Branch.Popup" timestamp="1672656607314">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state width="281" height="210" key="Git.Branch.Popup/0.25.1440.806@0.25.1440.806" timestamp="1672656607314" />
+    <state x="575" y="337" key="Github.ShareDialog" timestamp="1671855938958">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state x="575" y="337" key="Github.ShareDialog/0.25.1440.806@0.25.1440.806" timestamp="1671855938958" />
+    <state x="357" y="139" key="Github.UntrackedFilesDialog" timestamp="1671855972550">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state x="357" y="139" key="Github.UntrackedFilesDialog/0.25.1440.806@0.25.1440.806" timestamp="1671855972550" />
+    <state width="1238" height="162" key="GridCell.Tab.0.bottom" timestamp="1672666992471">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state width="1238" height="162" key="GridCell.Tab.0.bottom/0.25.1440.806@0.25.1440.806" timestamp="1672666992471" />
+    <state width="1238" height="162" key="GridCell.Tab.0.center" timestamp="1672666992471">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state width="1238" height="162" key="GridCell.Tab.0.center/0.25.1440.806@0.25.1440.806" timestamp="1672666992471" />
+    <state width="1238" height="162" key="GridCell.Tab.0.left" timestamp="1672666992471">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state width="1238" height="162" key="GridCell.Tab.0.left/0.25.1440.806@0.25.1440.806" timestamp="1672666992471" />
+    <state width="1238" height="162" key="GridCell.Tab.0.right" timestamp="1672666992471">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state width="1238" height="162" key="GridCell.Tab.0.right/0.25.1440.806@0.25.1440.806" timestamp="1672666992471" />
+    <state width="1241" height="270" key="GridCell.Tab.1.bottom" timestamp="1672666992461">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state width="1241" height="270" key="GridCell.Tab.1.bottom/0.25.1440.806@0.25.1440.806" timestamp="1672666992461" />
+    <state width="1241" height="270" key="GridCell.Tab.1.center" timestamp="1672666992461">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state width="1241" height="270" key="GridCell.Tab.1.center/0.25.1440.806@0.25.1440.806" timestamp="1672666992461" />
+    <state width="1241" height="270" key="GridCell.Tab.1.left" timestamp="1672666992460">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state width="1241" height="270" key="GridCell.Tab.1.left/0.25.1440.806@0.25.1440.806" timestamp="1672666992460" />
+    <state width="1241" height="270" key="GridCell.Tab.1.right" timestamp="1672666992461">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state width="1241" height="270" key="GridCell.Tab.1.right/0.25.1440.806@0.25.1440.806" timestamp="1672666992461" />
+    <state x="230" y="75" key="SettingsEditor" timestamp="1672762649852">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state x="230" y="75" key="SettingsEditor/0.25.1440.806@0.25.1440.806" timestamp="1672762649852" />
+    <state x="386" y="148" width="670" height="683" key="search.everywhere.popup" timestamp="1671773876257">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state x="386" y="148" width="670" height="683" key="search.everywhere.popup/0.25.1440.806@0.25.1440.806" timestamp="1671773876257" />
+  </component>
+  <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/app/src/main/java/com/lolkek/contactlist/MainActivity.kt" />
+    <entry file="file://$PROJECT_DIR$/app/src/main/res/layout/activity_main.xml">
+      <provider selected="true" editor-type-id="android-designer2" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/AndroidManifest.xml">
+      <provider editor-type-id="android-manifest" />
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="101">
+          <caret line="16" column="36" selection-start-line="16" selection-start-column="36" selection-end-line="16" selection-end-column="36" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-common/1.7.10/60408164a8fbfb0ae8febb3413e2f4bf5a06c97f/kotlin-stdlib-common-1.7.10-sources.jar!/kotlin/collections/Maps.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="179">
+            <caret line="436" column="42" selection-start-line="436" selection-start-column="42" selection-end-line="436" selection-end-column="42" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-common/1.7.10/60408164a8fbfb0ae8febb3413e2f4bf5a06c97f/kotlin-stdlib-common-1.7.10-sources.jar!/generated/_Collections.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="-39">
+            <caret line="211" column="23" selection-start-line="211" selection-start-column="23" selection-end-line="211" selection-end-column="23" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/1.7.10/a47f6071d3ba1c695174371ffeb95ac2df2089a5/kotlin-stdlib-1.7.10-sources.jar!/kotlin/Collections.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="374">
+            <caret line="361" column="19" selection-start-line="361" selection-start-column="19" selection-end-line="361" selection-end-column="19" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/res/layout/list_item.xml">
+      <provider selected="true" editor-type-id="android-designer2" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/java/com/lolkek/contactlist/ContactsAdapter.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="-79">
+            <caret line="7" selection-start-line="7" selection-end-line="7" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/java/com/lolkek/contactlist/ContactModel.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="198">
+            <caret line="9" column="46" lean-forward="true" selection-start-line="9" selection-start-column="46" selection-end-line="9" selection-end-column="46" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/java/com/lolkek/utils/CursorExtentions.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="176">
+            <caret line="9" column="11" selection-start-line="9" selection-start-column="11" selection-end-line="9" selection-end-column="11" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.reactivex.rxjava2/rxjava/2.2.13/2d42976fbf02bbfec0b90801e5b356b06b42915a/rxjava-2.2.13-sources.jar!/io/reactivex/observers/BaseTestConsumer.java">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="6611">
+            <caret line="393" column="19" selection-start-line="393" selection-start-column="19" selection-end-line="393" selection-end-column="19" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.reactivex.rxjava2/rxjava/2.2.13/2d42976fbf02bbfec0b90801e5b356b06b42915a/rxjava-2.2.13-sources.jar!/io/reactivex/Single.java">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="96">
+            <caret line="4070" column="32" lean-forward="true" selection-start-line="4070" selection-start-column="32" selection-end-line="4070" selection-end-column="32" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="jar://$USER_HOME$/Library/Android/sdk/platforms/android-32/android.jar!/android/content/ContentResolver.class">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="132">
+          <caret line="29" column="22" selection-start-line="29" selection-start-column="22" selection-end-line="29" selection-end-column="22" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.nhaarman.mockitokotlin2/mockito-kotlin/2.2.0/6d4ff69ce4e3f12a5de16b53c49de003fbe670bf/mockito-kotlin-2.2.0-sources.jar!/com/nhaarman/mockitokotlin2/Mocking.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="236">
+            <caret line="132" column="41" selection-start-line="132" selection-start-column="41" selection-end-line="132" selection-end-column="41" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.mockito/mockito-core/2.23.0/cdd452f898001f5dc35448c623e16bde4f4817c6/mockito-core-2.23.0-sources.jar!/org/mockito/Mockito.java">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="503">
+            <caret line="1536" column="13" selection-start-line="1536" selection-start-column="13" selection-end-line="1536" selection-end-column="13" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.nhaarman.mockitokotlin2/mockito-kotlin/2.2.0/6d4ff69ce4e3f12a5de16b53c49de003fbe670bf/mockito-kotlin-2.2.0-sources.jar!/com/nhaarman/mockitokotlin2/OngoingStubbing.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="154">
+            <caret line="50" column="33" selection-start-line="50" selection-start-column="33" selection-end-line="50" selection-end-column="33" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.nhaarman.mockitokotlin2/mockito-kotlin/2.2.0/6d4ff69ce4e3f12a5de16b53c49de003fbe670bf/mockito-kotlin-2.2.0-sources.jar!/com/nhaarman/mockitokotlin2/KStubbing.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="223">
+            <caret line="69" column="22" lean-forward="true" selection-start-line="69" selection-start-column="22" selection-end-line="69" selection-end-column="22" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/build.gradle">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="110">
+          <caret line="5" column="1" selection-start-line="5" selection-start-column="1" selection-end-line="5" selection-end-column="1" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.nhaarman.mockitokotlin2/mockito-kotlin/2.2.0/6d4ff69ce4e3f12a5de16b53c49de003fbe670bf/mockito-kotlin-2.2.0-sources.jar!/com/nhaarman/mockitokotlin2/Matchers.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="532">
+            <caret line="47" column="29" selection-start-line="47" selection-start-column="29" selection-end-line="47" selection-end-column="29" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="jar://$USER_HOME$/Library/Android/sdk/platforms/android-32/android.jar!/android/database/MatrixCursor.class">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="110">
+          <caret line="8" column="11" selection-start-line="8" selection-start-column="11" selection-end-line="8" selection-end-column="11" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.robolectric/shadows-framework/4.3.1/5beb8d0ac76010334a71e464f670b484ebdea057/shadows-framework-4.3.1-sources.jar!/org/robolectric/fakes/RoboCursor.java">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="209">
+            <caret line="15" column="32" lean-forward="true" selection-start-line="15" selection-start-column="32" selection-end-line="15" selection-end-column="32" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/build.gradle">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1188">
+          <caret line="54" column="22" selection-start-line="54" selection-start-column="22" selection-end-line="54" selection-end-column="22" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/java/com/lolkek/contactlist/ContactsHelper.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="914">
+            <caret line="65" selection-start-line="65" selection-end-line="65" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$USER_HOME$/Library/Android/sdk/sources/android-32/android/database/MatrixCursor.java">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="150">
+            <caret line="24" selection-start-line="24" selection-end-line="24" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/java/com/lolkek/MainActivity.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="885">
+            <caret line="67" column="7" selection-start-line="67" selection-start-column="7" selection-end-line="67" selection-end-column="7" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/test/java/com/lolkek/contactlist/ContactsHelperTest.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="-230">
+            <caret line="55" column="9" selection-start-line="55" selection-start-column="9" selection-end-line="55" selection-end-column="9" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+  </component>
+</project>

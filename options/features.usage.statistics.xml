@@ -1,0 +1,134 @@
+<application>
+  <component name="FeatureUsageStatistics" first-run="1660752252428" have-been-shown="false" show-in-other="true" show-in-compilation="true">
+    <feature id="editing.completion.camelHumps" count="87" last-shown="0" last-used="1757479643093" shown-count="0" />
+    <feature id="editing.completion.smarttype.afternew" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="editing.completion.second.smarttype.aslist" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="codeassists.surroundwith.statement" count="3" last-shown="0" last-used="1738729887645" shown-count="0" />
+    <feature id="navigation.goto.file.line" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="editing.completion.finishBySmartEnter" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="navigation.popup.symbol" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="switcher" count="13" last-shown="0" last-used="1726231455477" shown-count="0" />
+    <feature id="editing.completion.replace" count="23" last-shown="1755071437236" last-used="1757045420177" shown-count="20814" />
+    <feature id="codeassists.complete.statement" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="vcs.show.quick.list" count="1" last-shown="0" last-used="1668150662615" shown-count="0" />
+    <feature id="editing.completion.smarttype.casting" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="editing.convert.line.separators" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="navigation.recent.files" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="scratch" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="refactoring.move.moveInner" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="vcs.pull.requests" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="vcs.annotate" count="62" last-shown="0" last-used="1757160492762" shown-count="0" />
+    <feature id="ui.open.last.tool.window" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="editing.reformat.code" count="312" last-shown="0" last-used="1757213236661" shown-count="0" />
+    <feature id="editing.completion.show.liveTemplates" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="editing.copy.line" count="17" last-shown="0" last-used="1755323141654" shown-count="0" />
+    <feature id="navigation.find.in.files" count="78" last-shown="0" last-used="1757551787330" shown-count="0" />
+    <feature id="editing.completion.finishByExclamation" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="ui.hide.tool.window" count="26" last-shown="0" last-used="1755325273081" shown-count="0" />
+    <feature id="navigation.find.replace.in.files.toggle" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="move.element.left.right" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="jar.diff" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="intentions.check.regexp" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="profiler.open.snapshot" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="codeassists.comment.line" count="1" last-shown="0" last-used="1731561101177" shown-count="0" />
+    <feature id="editing.completion.second.smarttype.chain" count="1" last-shown="0" last-used="1703169227365" shown-count="0" />
+    <feature id="editing.completion.second.smarttype.toar" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="SearchEverywhere" count="652" last-shown="0" last-used="1757678056269" shown-count="0" />
+    <feature id="editor.delete.line" count="2" last-shown="0" last-used="1726287698364" shown-count="0" />
+    <feature id="navigation.inheritance.hierarchy" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="editing.duplicate" count="250" last-shown="0" last-used="1757487483778" shown-count="0" />
+    <feature id="editing.copy.reference" count="1" last-shown="0" last-used="1687683683877" shown-count="0" />
+    <feature id="codeassists.highlight.throws" count="8" last-shown="0" last-used="1708005554415" shown-count="0" />
+    <feature id="navigation.find" count="307" last-shown="0" last-used="1757000217806" shown-count="0" />
+    <feature id="codeassists.quickdefinition" count="43" last-shown="0" last-used="1756884997225" shown-count="0" />
+    <feature id="editing.completion.basic" count="6805" last-shown="0" last-used="1757551716896" shown-count="0" />
+    <feature id="editing.completion.postfix" count="7" last-shown="0" last-used="1727584961573" shown-count="0" />
+    <feature id="dir.diff" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="navigation.recent.locations" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="editing.select.word" count="2" last-shown="0" last-used="1739356692126" shown-count="0" />
+    <feature id="ui.close.other.editors" count="2" last-shown="0" last-used="1671724804666" shown-count="0" />
+    <feature id="debugger.evaluate.expression" count="2" last-shown="0" last-used="1706540229860" shown-count="0" />
+    <feature id="codeassists.highlight.usages" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="codeassists.highlight.implements" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="debugger.breakpoint.edit" count="2" last-shown="0" last-used="1755481519337" shown-count="0" />
+    <feature id="editing.completion.smarttype.general" count="1" last-shown="1731980689549" last-used="1729567239443" shown-count="232" />
+    <feature id="codeassist.inspect.batch" count="6" last-shown="0" last-used="1757470561228" shown-count="0" />
+    <feature id="codeassists.liveTemplates" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="navigation.goto.usages" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="codeassists.comment.block" count="387" last-shown="0" last-used="1757487444768" shown-count="0" />
+    <feature id="intentions.edit.regexp" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="codeassists.quickdefinition.lookup" count="2" last-shown="0" last-used="1754995035550" shown-count="0" />
+    <feature id="navigation.find.usages" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="editing.clipboard.history" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="editing.compare.editor.with.clipboard" count="1" last-shown="0" last-used="1687683579879" shown-count="0" />
+    <feature id="refactoring.rename" count="336" last-shown="0" last-used="1757213478244" shown-count="0" />
+    <feature id="navigation.popup.action" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="refactoring.show.quick.list" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="editing.completion.cancelByControlArrows" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="find.recent.search" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="navigation.goto.inspection" count="3" last-shown="0" last-used="1752408570506" shown-count="0" />
+    <feature id="vcs.show.local.history" count="1" last-shown="0" last-used="1668236371807" shown-count="0" />
+    <feature id="editing.completion.variable.name" count="101" last-shown="0" last-used="1731980595101" shown-count="0" />
+    <feature id="vcs.use.integration" count="6" last-shown="0" last-used="1757420078877" shown-count="0" />
+    <feature id="navigation.popup.file" count="2" last-shown="0" last-used="1727956049243" shown-count="0" />
+    <feature id="codeassists.overrideimplement" count="2" last-shown="0" last-used="1703255652668" shown-count="0" />
+    <feature id="ui.close.all.editors" count="14" last-shown="0" last-used="1757551878557" shown-count="0" />
+    <feature id="navigation.popup.wildcards" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="refactoring.introduceVariable" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="refactoring.extractMethod" count="11" last-shown="0" last-used="1703675722797" shown-count="0" />
+    <feature id="codeassists.javadoc.external" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="codeassists.surroundwith.expression" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="codeassists.generate.code" count="5" last-shown="0" last-used="1754390839673" shown-count="0" />
+    <feature id="navigation.goto.declaration" count="6629" last-shown="0" last-used="1757678066930" shown-count="0" />
+    <feature id="editing.completion.finishByDotEtc" count="438" last-shown="0" last-used="1757551312867" shown-count="0" />
+    <feature id="ui.open.project.tool.window" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="editing.join.lines" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="navigation.goto.implementation" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="debugger.breakpoint.non.suspending" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="editing.completion.finishByCtrlDot" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="codeassists.context.actions" count="2481" last-shown="0" last-used="1757512832519" shown-count="0" />
+    <feature id="navigation.select.in" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="editing.completion.global.member.name" count="0" last-shown="1703497756311" last-used="0" shown-count="2" />
+    <feature id="intentions.fix.javadoc" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="ui.tree.speedsearch" count="14" last-shown="0" last-used="1755432401459" shown-count="0" />
+    <feature id="ui.horizontal.scrolling" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="navigation.replace" count="3" last-shown="0" last-used="1726227067871" shown-count="0" />
+    <feature id="refactoring.copyClass" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="codeassists.highlight.return" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="ant.quickfix.CreateProperty" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="navigation.popup.camelprefix" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="navigation.popup.class" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="codeassists.parameterInfo" count="9" last-shown="0" last-used="1739357038694" shown-count="0" />
+    <feature id="find.completion" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="tag.name.completion" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="editing.completion.second.smarttype.array.member" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="refactoring.introduceVariable.incompleteStatement" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="vcs.compare.file.versions" count="42" last-shown="0" last-used="1757551401642" shown-count="0" />
+    <feature id="navigation.find.replace.toggle" count="3" last-shown="0" last-used="1730471287915" shown-count="0" />
+    <feature id="editing.add.carets.using.double.ctrl" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="codeassists.quickjavadoc.lookup" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="ui.scheme.quickswitch" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="navigation.replace.in.files" count="2" last-shown="0" last-used="1753852672713" shown-count="0" />
+    <feature id="navigation.popup.file.structure" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="ant.quickfix.CreateTarget" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="codeassists.quickjavadoc.ctrln" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="codeassists.quickjavadoc" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="ui.recentchanges" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <feature id="editing.move.statement.up.down" count="13" last-shown="0" last-used="1739364711863" shown-count="0" />
+    <feature id="editing.completion.second.basic" count="61" last-shown="0" last-used="1757136703189" shown-count="0" />
+    <feature id="editing.completion.changeSorting" count="0" last-shown="0" last-used="0" shown-count="0" />
+    <completionStatsTag>
+      <option name="sparedCharacters" value="49594" />
+      <option name="invocations" value="5994" />
+      <option name="startDate" value="1668191400000" />
+      <option name="dayCount" value="166" />
+      <option name="lastDate" value="1757529000000" />
+    </completionStatsTag>
+    <fixesStatsTag>
+      <option name="invocations" value="1267" />
+      <option name="startDate" value="1663957800000" />
+      <option name="dayCount" value="146" />
+      <option name="lastDate" value="1757442600000" />
+    </fixesStatsTag>
+  </component>
+</application>

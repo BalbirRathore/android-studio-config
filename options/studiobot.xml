@@ -1,0 +1,456 @@
+<application>
+  <component name="StudioBotSettings">
+    <option name="acceptedTermsVersion" value="3" />
+    <option name="contextSharingModeV2" value="AlwaysShare" />
+    <option name="onboardedVersion" value="3" />
+    <option name="queryHistory">
+      <list>
+        <historyEntry timestamp="1757037018758">selected = currentDestination?.hierarchy?.any
+        { it.route == screen.screen::class.qualifiedName } == true
+This is code to decide the selection of BottomTab Bar when screen open as per BottomTab but it has BottomTab selection for Parent screen related to that tab but if we opened any child screen for that tab then BottomTab  Selection become disable</historyEntry>
+        <historyEntry timestamp="1756379874035">Explain this log entry: Invalid resource ID 0x00000000. with tag tjetpackcompose</historyEntry>
+        <historyEntry timestamp="1755358503914">what is the issue to render preview for TabLayoutWithHorizontalPager</historyEntry>
+        <historyEntry timestamp="1755358433668">what is the issue to render preview for this</historyEntry>
+        <historyEntry timestamp="1755357564858">why preview is not dispalying for this screeen</historyEntry>
+        <historyEntry timestamp="1755323346359">Make suggestions to improve this code:
+```kotlin
+every { fusedClient.removeLocationUpdates(capture(callbackSlot)) } returns Unit
+```</historyEntry>
+        <historyEntry timestamp="1755310080525">Make suggestions to improve this code:
+```kotlin
+locationRepository.fusedLocationFlow().first()
+```</historyEntry>
+        <historyEntry timestamp="1755309991757">Make suggestions to improve this code:
+```kotlin
+every { fusedClient.removeLocationUpdates(any()) } returns   mockTask
+```</historyEntry>
+        <historyEntry timestamp="1755309955660">every { fusedClient.removeLocationUpdates(any()) } returns   mockTask</historyEntry>
+        <historyEntry timestamp="1755258669267">In this screen when I clicked on any radio button then all screen item render again. I want only selected and unselcted item should be render</historyEntry>
+        <historyEntry timestamp="1755232003414">I am not able to see preview window for this screen</historyEntry>
+        <historyEntry timestamp="1755230923365">fix selected error</historyEntry>
+        <historyEntry timestamp="1755230483841">Change compose state in StateFLow in this open viewmodel</historyEntry>
+        <historyEntry timestamp="1755230440178">Change compose state in StateFLow in this open viewmodel</historyEntry>
+        <historyEntry timestamp="1755086021248">java.lang.IllegalStateException: Expected an activity context for creating a HiltViewModelFactory but instead found: com.android.layoutlib.bridge.android.BridgeContext@3f9816e2
+	at androidx.hilt.navigation.HiltViewModelFactory.create(HiltNavBackStackEntry.kt:70)
+	at androidx.hilt.navigation.compose.HiltViewModelKt.createHiltViewModelFactory(HiltViewModel.kt:95)
+	at com.myfirstjetpackcompose.ui.navGraph.MainNavGraphKt.MainNavGraph$lambda$5$lambda$4$lambda$0(MainNavGraph.kt:143)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:142)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:51)
+	at androidx.navigation.compose.NavHostKt$NavHost$32$1.invoke(NavHost.kt:703)
+	at androidx.navigation.compose.NavHostKt$NavHost$32$1.invoke(NavHost.kt:702)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:121)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:51)
+	at androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:384)
+	at androidx.compose.runtime.saveable.SaveableStateHolderImpl.SaveableStateProvider(SaveableStateHolder.kt:79)
+	at androidx.navigation.compose.NavBackStackEntryProviderKt.SaveableStateProvider(NavBackStackEntryProvider.kt:69)
+	at androidx.navigation.compose.NavBackStackEntryProviderKt.access$SaveableStateProvider(NavBackStackEntryProvider.kt:1)
+	at androidx.navigation.compose.NavBackStackEntryProviderKt$LocalOwnersProvider$1.invoke(NavBackStackEntryProvider.kt:56)
+	at androidx.navigation.compose.NavBackStackEntryProviderKt$LocalOwnersProvider$1.invoke(NavBackStackEntryProvider.kt:55)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:121)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:51)
+	at androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:364)
+	at androidx.navigation.compose.NavBackStackEntryProviderKt.LocalOwnersProvider(NavBackStackEntryProvider.kt:51)
+	at androidx.navigation.compose.NavHostKt$NavHost$32.invoke(NavHost.kt:702)
+	at androidx.navigation.compose.NavHostKt$NavHost$32.invoke(NavHost.kt:682)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:142)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:51)
+	at androidx.compose.animation.AnimatedContentKt$AnimatedContent$6$1$5.invoke(AnimatedContent.kt:862)
+	at androidx.compose.animation.AnimatedContentKt$AnimatedContent$6$1$5.invoke(AnimatedContent.kt:852)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:130)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:51)
+	at androidx.compose.animation.AnimatedVisibilityKt.AnimatedEnterExitImpl(AnimatedVisibility.kt:755)
+	at androidx.compose.animation.AnimatedContentKt$AnimatedContent$6$1.invoke(AnimatedContent.kt:834)
+	at androidx.compose.animation.AnimatedContentKt$AnimatedContent$6$1.invoke(AnimatedContent.kt:817)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:121)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:51)
+	at androidx.compose.animation.AnimatedContentKt.AnimatedContent(AnimatedContent.kt:872)
+	at androidx.navigation.compose.NavHostKt.NavHost(NavHost.kt:654)
+	at androidx.navigation.compose.NavHostKt.NavHost(NavHost.kt:357)
+	at com.myfirstjetpackcompose.ui.navGraph.MainNavGraphKt.MainNavGraph(MainNavGraph.kt:31)
+	at com.myfirstjetpackcompose.ui.screens.TopAndBottomBarScreenKt.TopAndBottomBarScreen$lambda$5(TopAndBottomBarScreen.kt:75)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:130)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:51)
+	at androidx.compose.material3.ScaffoldKt$ScaffoldLayout$1$1$bodyContentPlaceables$1.invoke(Scaffold.kt:261)
+	at androidx.compose.material3.ScaffoldKt$ScaffoldLayout$1$1$bodyContentPlaceables$1.invoke(Scaffold.kt:238)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:121)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:51)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState$subcompose$3$1$1.invoke(SubcomposeLayout.kt:1042)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState$subcompose$3$1$1.invoke(SubcomposeLayout.kt:523)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:121)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:51)
+	at androidx.compose.runtime.internal.Utils_jvmKt.invokeComposable(Utils.jvm.kt:27)
+	at androidx.compose.runtime.ComposerImpl.doCompose-aFTiNEg(Composer.kt:3694)
+	at androidx.compose.runtime.ComposerImpl.composeContent--ZbOJvo$runtime_release(Composer.kt:3616)
+	at androidx.compose.runtime.CompositionImpl.composeContent(Composition.kt:792)
+	at androidx.compose.runtime.Recomposer.composeInitial$runtime_release(Recomposer.kt:1132)
+	at androidx.compose.runtime.ComposerImpl$CompositionContextImpl.composeInitial$runtime_release(Composer.kt:4034)
+	at androidx.compose.runtime.CompositionImpl.composeInitial(Composition.kt:677)
+	at androidx.compose.runtime.CompositionImpl.setContent(Composition.kt:616)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState.subcomposeInto(SubcomposeLayout.kt:544)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState.subcompose(SubcomposeLayout.kt:514)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState.subcompose(SubcomposeLayout.kt:504)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState.subcompose(SubcomposeLayout.kt:490)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState$Scope.subcompose(SubcomposeLayout.kt:926)
+	at androidx.compose.material3.ScaffoldKt$ScaffoldLayout$1$1.invoke-0kLqBqw(Scaffold.kt:238)
+	at androidx.compose.material3.ScaffoldKt$ScaffoldLayout$1$1.invoke(Scaffold.kt:140)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState$createMeasurePolicy$1.measure-3p2s80s(SubcomposeLayout.kt:754)
+	at androidx.compose.ui.node.InnerNodeCoordinator.measure-BRTryo0(InnerNodeCoordinator.kt:128)
+	at androidx.compose.ui.node.MeasurePassDelegate$performMeasureBlock$1.invoke(MeasurePassDelegate.kt:171)
+	at androidx.compose.ui.node.MeasurePassDelegate$performMeasureBlock$1.invoke(MeasurePassDelegate.kt:170)
+	at androidx.compose.runtime.snapshots.Snapshot$Companion.observe(Snapshot.kt:501)
+	at androidx.compose.runtime.snapshots.SnapshotStateObserver$ObservedScopeMap.observe(SnapshotStateObserver.kt:460)
+	at androidx.compose.runtime.snapshots.SnapshotStateObserver.observeReads(SnapshotStateObserver.kt:244)
+	at androidx.compose.ui.node.OwnerSnapshotObserver.observeReads$ui_release(OwnerSnapshotObserver.kt:124)
+	at androidx.compose.ui.node.OwnerSnapshotObserver.observeMeasureSnapshotReads$ui_release(OwnerSnapshotObserver.kt:107)
+	at androidx.compose.ui.node.MeasurePassDelegate.performMeasure-BRTryo0$ui_release(MeasurePassDelegate.kt:424)
+	at androidx.compose.ui.node.MeasurePassDelegate.remeasure-BRTryo0(MeasurePassDelegate.kt:472)
+	at androidx.compose.ui.node.MeasurePassDelegate.measure-BRTryo0(MeasurePassDelegate.kt:452)
+	at androidx.compose.foundation.layout.BoxMeasurePolicy.measure-3p2s80s(Box.kt:145)
+	at androidx.compose.ui.node.InnerNodeCoordinator.measure-BRTryo0(InnerNodeCoordinator.kt:128)
+	at androidx.compose.ui.graphics.SimpleGraphicsLayerModifier.measure-3p2s80s(GraphicsLayerModifier.kt:642)
+	at androidx.compose.ui.node.LayoutModifierNodeCoordinator.measure-BRTryo0(LayoutModifierNodeCoordinator.kt:190)
+	at androidx.compose.ui.node.MeasurePassDelegate$performMeasureBlock$1.invoke(MeasurePassDelegate.kt:171)
+	at androidx.compose.ui.node.MeasurePassDelegate$performMeasureBlock$1.invoke(MeasurePassDelegate.kt:170)
+	at androidx.compose.runtime.snapshots.Snapshot$Companion.observe(Snapshot.kt:501)
+	at androidx.compose.runtime.snapshots.SnapshotStateObserver$ObservedScopeMap.observe(SnapshotStateObserver.kt:460)
+	at androidx.compose.runtime.snapshots.SnapshotStateObserver.observeReads(SnapshotStateObserver.kt:244)
+	at androidx.compose.ui.node.OwnerSnapshotObserver.observeReads$ui_release(OwnerSnapshotObserver.kt:124)
+	at androidx.compose.ui.node.OwnerSnapshotObserver.observeMeasureSnapshotReads$ui_release(OwnerSnapshotObserver.kt:107)
+	at androidx.compose.ui.node.MeasurePassDelegate.performMeasure-BRTryo0$ui_release(MeasurePassDelegate.kt:424)
+	at androidx.compose.ui.node.MeasurePassDelegate.remeasure-BRTryo0(MeasurePassDelegate.kt:472)
+	at androidx.compose.ui.node.MeasurePassDelegate.measure-BRTryo0(MeasurePassDelegate.kt:452)
+	at androidx.compose.ui.layout.RootMeasurePolicy.measure-3p2s80s(RootMeasurePolicy.kt:37)
+	at androidx.compose.ui.node.InnerNodeCoordinator.measure-BRTryo0(InnerNodeCoordinator.kt:128)
+	at androidx.compose.ui.node.MeasurePassDelegate$performMeasureBlock$1.invoke(MeasurePassDelegate.kt:171)
+	at androidx.compose.ui.node.MeasurePassDelegate$performMeasureBlock$1.invoke(MeasurePassDelegate.kt:170)
+	at androidx.compose.runtime.snapshots.Snapshot$Companion.observe(Snapshot.kt:2496)
+	at androidx.compose.runtime.snapshots.SnapshotStateObserver$ObservedScopeMap.observe(SnapshotStateObserver.kt:460)
+	at androidx.compose.runtime.snapshots.SnapshotStateObserver.observeReads(SnapshotStateObserver.kt:244)
+	at androidx.compose.ui.node.OwnerSnapshotObserver.observeReads$ui_release(OwnerSnapshotObserver.kt:124)
+	at androidx.compose.ui.node.OwnerSnapshotObserver.observeMeasureSnapshotReads$ui_release(OwnerSnapshotObserver.kt:107)
+	at androidx.compose.ui.node.MeasurePassDelegate.performMeasure-BRTryo0$ui_release(MeasurePassDelegate.kt:424)
+	at androidx.compose.ui.node.MeasurePassDelegate.remeasure-BRTryo0(MeasurePassDelegate.kt:472)
+	at androidx.compose.ui.node.LayoutNode.remeasure-_Sx5XlM$ui_release(LayoutNode.kt:1212)
+	at androidx.compose.ui.node.MeasureAndLayoutDelegate.doRemeasure-sdFAvZA(MeasureAndLayoutDelegate.kt:367)
+	at androidx.compose.ui.node.MeasureAndLayoutDelegate.remeasureOnly(MeasureAndLayoutDelegate.kt:632)
+	at androidx.compose.ui.node.MeasureAndLayoutDelegate.measureOnly(MeasureAndLayoutDelegate.kt:422)
+	at androidx.compose.ui.platform.AndroidComposeView.onMeasure_Original(AndroidComposeView.android.kt:1656)
+	at androidx.compose.ui.platform.AndroidComposeView.onMeasure(AndroidComposeView.android.kt)
+	at android.view.View.measure_Original(View.java:28389)
+	at android.view.View_Delegate.measure(View_Delegate.java:80)
+	at android.view.View.measure(View.java:28335)
+	at androidx.compose.ui.platform.AbstractComposeView.internalOnMeasure$ui_release(ComposeView.android.kt:299)
+	at androidx.compose.ui.platform.AbstractComposeView.onMeasure_Original(ComposeView.android.kt:286)
+	at androidx.compose.ui.platform.AbstractComposeView.onMeasure(ComposeView.android.kt)
+	at android.view.View.measure_Original(View.java:28389)
+	at android.view.View_Delegate.measure(View_Delegate.java:80)
+	at android.view.View.measure(View.java:28335)
+	at android.view.ViewGroup.measureChildWithMargins(ViewGroup.java:7026)
+	at android.widget.FrameLayout.onMeasure(FrameLayout.java:194)
+	at android.view.View.measure_Original(View.java:28389)
+	at android.view.View_Delegate.measure(View_Delegate.java:80)
+	at android.view.View.measure(View.java:28335)
+	at android.view.ViewGroup.measureChildWithMargins(ViewGroup.java:7026)
+	at android.widget.FrameLayout.onMeasure(FrameLayout.java:194)
+	at android.view.View.measure_Original(View.java:28389)
+	at android.view.View_Delegate.measure(View_Delegate.java:80)
+	at android.view.View.measure(View.java:28335)
+	at android.widget.RelativeLayout.measureChildHorizontal(RelativeLayout.java:735)
+	at android.widget.RelativeLayout.onMeasure(RelativeLayout.java:481)
+	at android.view.View.measure_Original(View.java:28389)
+	at android.view.View_Delegate.measure(View_Delegate.java:80)
+	at android.view.View.measure(View.java:28335)
+	at android.view.ViewGroup.measureChildWithMargins(ViewGroup.java:7026)
+	at android.widget.FrameLayout.onMeasure(FrameLayout.java:194)
+	at android.view.View.measure_Original(View.java:28389)
+	at android.view.View_Delegate.measure(View_Delegate.java:80)
+	at android.view.View.measure(View.java:28335)
+	at com.android.layoutlib.bridge.impl.RenderSessionImpl.measureView(RenderSessionImpl.java:633)
+	at com.android.layoutlib.bridge.impl.RenderSessionImpl.measureLayout(RenderSessionImpl.java:251)
+	at com.android.layoutlib.bridge.impl.RenderSessionImpl.inflate(RenderSessionImpl.java:370)
+	at com.android.layoutlib.bridge.Bridge.createSession(Bridge.java:462)
+	at com.android.tools.idea.layoutlib.LayoutLibrary.createSession(LayoutLibrary.java:125)
+	at com.android.tools.rendering.RenderTask.createRenderSession(RenderTask.java:829)
+	at com.android.tools.rendering.RenderTask.lambda$inflate$7(RenderTask.java:977)
+	at com.android.tools.rendering.RenderExecutor.runAsyncActionWithTimeout$lambda$12(RenderExecutor.kt:217)
+	at com.android.tools.rendering.RenderExecutor$PriorityRunnable.run(RenderExecutor.kt:338)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)</historyEntry>
+        <historyEntry timestamp="1755079243739">How can we write code effiencitly for this file to see preview for this screen</historyEntry>
+        <historyEntry timestamp="1755079144369">how can we write efficiently code for this file so we can see preview</historyEntry>
+        <historyEntry timestamp="1754914245064">fix select code</historyEntry>
+        <historyEntry timestamp="1754913985996">Yes</historyEntry>
+        <historyEntry timestamp="1754913855094">please replace all Log.d with Timber.tag</historyEntry>
+        <historyEntry timestamp="1754913323009">just complete for ui package</historyEntry>
+        <historyEntry timestamp="1754913102032">Yes</historyEntry>
+        <historyEntry timestamp="1754913010182">Yes</historyEntry>
+        <historyEntry timestamp="1754912953147">Please  correct the package directive for kotiln files and classes</historyEntry>
+        <historyEntry timestamp="1754912737100">Remove unused imports from all Kotlin files in the project.</historyEntry>
+        <historyEntry timestamp="1754912520753">how can check rest file as it is reached to exceeded maxiumu number</historyEntry>
+        <historyEntry timestamp="1754912418808">please check in ui/screens and it's sub folder as well</historyEntry>
+        <historyEntry timestamp="1754912135788">Update all Composables in the ui package to use Material3 instead of Material.</historyEntry>
+        <historyEntry timestamp="1754902877267">Extract all hardcoded strings from all class and move them into strings.xml</historyEntry>
+        <historyEntry timestamp="1754893842806">Explain: FATAL EXCEPTION: main
+Process: com.myfirstjetpackcompose, PID: 16587
+java.lang.IllegalArgumentException: Key &quot;United States&quot; was already used. If you are using LazyColumn/Row please make sure you provide a unique key for each item.
+at androidx.compose.ui.internal.InlineClassHelperKt.throwIllegalArgumentException(InlineClassHelper.kt:36)
+at androidx.compose.ui.layout.LayoutNodeSubcompositionsState.subcompose(SubcomposeLayout.kt:1055) with tag AndroidRuntime</historyEntry>
+        <historyEntry timestamp="1754893842806">Explain: FATAL EXCEPTION: main
+Process: com.myfirstjetpackcompose, PID: 16587
+java.lang.IllegalArgumentException: Key &quot;United States&quot; was already used. If you are using LazyColumn/Row please make sure you provide a unique key for each item.
+at androidx.compose.ui.internal.InlineClassHelperKt.throwIllegalArgumentException(InlineClassHelper.kt:36)
+at androidx.compose.ui.layout.LayoutNodeSubcompositionsState.subcompose(SubcomposeLayout.kt:1055) with tag AndroidRuntime</historyEntry>
+        <historyEntry timestamp="1754893572837">$USER_HOME$/AndroidStudioProjects/MyFirstJetpackCompose/app/src/main/res/values/strings.xml</historyEntry>
+        <historyEntry timestamp="1754893410287">Reach to Top</historyEntry>
+        <historyEntry timestamp="1754893328266">Extract all hardcoded strings from this class and move them into strings.xml</historyEntry>
+        <historyEntry timestamp="1754476215059">I'm getting the following error while syncing my project. The error is: Unresolved reference: compilerOptions
+```
+e: file:///Users/balbirsingh/AndroidStudioProjects/MyFirstJetpackCompose/app/build.gradle.kts:49:9: Unresolved reference: compilerOptions
+```
+How do I fix this?</historyEntry>
+        <historyEntry timestamp="1754474285368">I'm getting the following error while building my project. The error is: Unresolved reference 'assertIsDisplayed'.
+```
+$ ./gradlew :app:compileDebugAndroidTestKotlin
+e: file:///Users/balbirsingh/AndroidStudioProjects/MyFirstJetpackCompose/app/src/androidTest/java/com/myfirstjetpackcompose/ui/signup/UserFormScreenTest.kt:4:33 Unresolved reference 'assertIsDisplayed'.
+```
+How do I fix this?</historyEntry>
+        <historyEntry timestamp="1754406870344">I'm getting the following error while building my project. The error is: Unresolved reference 'CoroutineScope'.
+```
+$ ./gradlew :app:compileDebugKotlin
+e: file:///Users/balbirsingh/AndroidStudioProjects/MyFirstJetpackCompose/app/src/main/java/com/myfirstjetpackcompose/ui/screens/activitylistwithtablayout/TabViewModel.kt:22:24 Unresolved reference 'CoroutineScope'.
+```
+How do I fix this?</historyEntry>
+        <historyEntry timestamp="1754230957479">I'm getting the following error while building my project. The error is: [Dagger/MissingBinding] com.myfirstjetpackcompose.experiment.coroutine.FinanceRepository cannot be provided without an @Provides-annotated method.
+
+com.myfirstjetpackcompose.experiment.coroutine.FinanceRepository is injected at
+[com.myfirstjetpackcompose.app.JetpackComposeApplication_HiltComponents.ViewModelC] com.myfirstjetpackcompose.experiment.coroutine.PortfolioViewModel(repo)
+com.myfirstjetpackcompose.experiment.coroutine.PortfolioViewModel is injected at
+[com.myfirstjetpackcompose.app.Jetp
+```
+$ ./gradlew :app:hiltJavaCompileDebug
+/Users/balbirsingh/AndroidStudioProjects/MyFirstJetpackCompose/app/build/generated/hilt/component_sources/debug/com/myfirstjetpackcompose/app/JetpackComposeApplication_HiltComponents.java:142: error: [Dagger/MissingBinding] com.myfirstjetpackcompose.experiment.coroutine.FinanceRepository cannot be provided without an @Provides-annotated method.
+  public abstract static class SingletonC implements JetpackComposeApplication_GeneratedInjector,
+                         ^
+  
+      com.myfirstjetpackcompose.experiment.coroutine.FinanceRepository is injected at
+          [com.myfirstjetpackcompose.app.JetpackComposeApplication_HiltComponents.ViewModelC] com.myfirstjetpackcompose.experiment.coroutine.PortfolioViewModel(repo)
+      com.myfirstjetpackcompose.experiment.coroutine.PortfolioViewModel is injected at
+          [com.myfirstjetpackcompose.app.JetpackComposeApplication_HiltComponents.ViewModelC] com.myfirstjetpackcompose.experiment.coroutine.PortfolioViewModel_HiltModules.BindsModule.binds(arg0)
+      @dagger.hilt.android.internal.lifecycle.HiltViewModelMap java.util.Map&lt;java.lang.Class&lt;?&gt;,javax.inject.Provider&lt;androidx.lifecycle.ViewModel&gt;&gt; is requested at
+          [com.myfirstjetpackcompose.app.JetpackComposeApplication_HiltComponents.ViewModelC] dagger.hilt.android.internal.lifecycle.HiltViewModelFactory.ViewModelFactoriesEntryPoint.getHiltViewModelMap() [com.myfirstjetpackcompose.app.JetpackComposeApplication_HiltComponents.SingletonC → com.myfirstjetpackcompose.app.JetpackComposeApplication_HiltComponents.ActivityRetainedC → com.myfirstjetpackcompose.app.JetpackComposeApplication_HiltComponents.ViewModelC]
+```
+How do I fix this?</historyEntry>
+        <historyEntry timestamp="1753094753560">I'm getting the following error while building my project. The error is: [Dagger/MissingBinding] com.corelibrary.eventbus.ComposeEventBus&lt;com.myfirstjetpackcompose.ui.event.GenericUiEvent&gt; cannot be provided without an @Provides-annotated method.
+
+com.corelibrary.eventbus.ComposeEventBus&lt;com.myfirstjetpackcompose.ui.event.GenericUiEvent&gt; is injected at
+[com.myfirstjetpackcompose.app.JetpackComposeApplication_HiltComponents.ViewModelC] com.myfirstjetpackcompose.viewmodel.UiEventViewModel.uiEventBus
+com.myfirstjetpackcompose.viewmodel.UiEventViewModel is injected at
+[c
+```
+$ ./gradlew :app:hiltJavaCompileDebug
+/Users/balbirsingh/AndroidStudioProjects/MyFirstJetpackCompose/app/build/generated/hilt/component_sources/debug/com/myfirstjetpackcompose/app/JetpackComposeApplication_HiltComponents.java:141: error: [Dagger/MissingBinding] com.corelibrary.eventbus.ComposeEventBus&lt;com.myfirstjetpackcompose.ui.event.GenericUiEvent&gt; cannot be provided without an @Provides-annotated method.
+  public abstract static class SingletonC implements JetpackComposeApplication_GeneratedInjector,
+                         ^
+  
+      com.corelibrary.eventbus.ComposeEventBus&lt;com.myfirstjetpackcompose.ui.event.GenericUiEvent&gt; is injected at
+          [com.myfirstjetpackcompose.app.JetpackComposeApplication_HiltComponents.ViewModelC] com.myfirstjetpackcompose.viewmodel.UiEventViewModel.uiEventBus
+      com.myfirstjetpackcompose.viewmodel.UiEventViewModel is injected at
+          [com.myfirstjetpackcompose.app.JetpackComposeApplication_HiltComponents.ViewModelC] com.myfirstjetpackcompose.viewmodel.UiEventViewModel_HiltModules.BindsModule.binds(arg0)
+      @dagger.hilt.android.internal.lifecycle.HiltViewModelMap java.util.Map&lt;java.lang.Class&lt;?&gt;,javax.inject.Provider&lt;androidx.lifecycle.ViewModel&gt;&gt; is requested at
+          [com.myfirstjetpackcompose.app.JetpackComposeApplication_HiltComponents.ViewModelC] dagger.hilt.android.internal.lifecycle.HiltViewModelFactory.ViewModelFactoriesEntryPoint.getHiltViewModelMap() [com.myfirstjetpackcompose.app.JetpackComposeApplication_HiltComponents.SingletonC → com.myfirstjetpackcompose.app.JetpackComposeApplication_HiltComponents.ActivityRetainedC → com.myfirstjetpackcompose.app.JetpackComposeApplication_HiltComponents.ViewModelC]
+```
+How do I fix this?</historyEntry>
+        <historyEntry timestamp="1752984822165">Explain this crash: at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1570)
+at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1579)
+at android.view.Choreographer.doCallbacks(Choreographer.java:1179)
+at android.view.Choreographer.doFrame(Choreographer.java:1108)
+at android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1553) with tag ComposeInternal</historyEntry>
+        <historyEntry timestamp="1752293118857">I'm getting the following error while syncing my project. The error is: Failed to resolve: androidx.arch.core:core-testing:2.5.0
+How do I fix this?</historyEntry>
+        <historyEntry timestamp="1752292444749">I'm getting the following error while syncing my project. The error is: Failed to resolve: androidx.arch.core:core-testing:2.5.0
+How do I fix this?</historyEntry>
+        <historyEntry timestamp="1752292170903">I'm getting the following error while syncing my project. The error is: Failed to resolve: io.mockk:mockk-agent-jvm
+How do I fix this?</historyEntry>
+        <historyEntry timestamp="1752291888823">I'm getting the following error while syncing my project. The error is: Failed to resolve: org.junit.jupiter:junit-jupiter-params
+How do I fix this?</historyEntry>
+        <historyEntry timestamp="1752290783841">Write unit test cases for this</historyEntry>
+        <historyEntry timestamp="1752281256456">I'm getting the following error while building my project. The error is: 6 files found with path 'META-INF/LICENSE.md' from inputs:
+```
+Execution failed for task ':app:mergeDebugAndroidTestJavaResource'.
+&gt; A failure occurred while executing com.android.build.gradle.internal.tasks.MergeJavaResWorkAction
+   &gt; 6 files found with path 'META-INF/LICENSE.md' from inputs:
+      - org.junit.jupiter:junit-jupiter-params:5.8.2/junit-jupiter-params-5.8.2.jar
+      - org.junit.jupiter:junit-jupiter-engine:5.8.2/junit-jupiter-engine-5.8.2.jar
+      - org.junit.jupiter:junit-jupiter-api:5.8.2/junit-jupiter-api-5.8.2.jar
+      - org.junit.platform:junit-platform-engine:1.8.2/junit-platform-engine-1.8.2.jar
+      - org.junit.platform:junit-platform-commons:1.8.2/junit-platform-commons-1.8.2.jar
+      - org.junit.jupiter:junit-jupiter:5.8.2/junit-jupiter-5.8.2.jar
+     Adding a packaging block may help, please refer to
+```
+How do I fix this?</historyEntry>
+        <historyEntry timestamp="1752281072725">I'm getting the following error while syncing my project. The error is: The option setting 'android.defaults.buildfeatures.buildconfig=true' is deprecated.
+The current default is 'false'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+To keep using this feature, add the following to your module-level build.gradle files:
+    android.buildFeatures.buildConfig = true
+or from Android Studio, click: `Refactor` &gt; `Migrate BuildConfig to Gradle Build Files`.
+How do I fix this?</historyEntry>
+        <historyEntry timestamp="1752279855493">use mockk for mockito</historyEntry>
+        <historyEntry timestamp="1752279813564">Write Ui Test cases for SignUpScreen</historyEntry>
+        <historyEntry timestamp="1752279285943">val isContinueEnabled = firstName.isNotBlank() &amp;&amp; lastName.isNotBlank() &amp;&amp; email.isNotBlank()
+Above logic return in viewModel with stateflow and combine function</historyEntry>
+        <historyEntry timestamp="1752240486489">write ui test case for this screen</historyEntry>
+        <historyEntry timestamp="1752239236122">on  Button click recomposition has two time</historyEntry>
+        <historyEntry timestamp="1751968314606">I'm getting the following error while syncing my project. The error is: org.codehaus.groovy.control.MultipleCompilationErrorsException: startup failed:
+```
+Caused by: org.codehaus.groovy.control.MultipleCompilationErrorsException: startup failed:
+...
+Caused by: org.codehaus.groovy.control.MultipleCompilationErrorsException: startup failed:
+```
+How do I fix this?</historyEntry>
+        <historyEntry timestamp="1751949762825">&gt; class org.jetbrains.kotlin.gradle.plugin.mpp.KotlinJvmAndroidCompilation_Decorated cannot be cast to class</historyEntry>
+        <historyEntry timestamp="1751947416676">I'm getting the following error while building my project. The error is: org.gradle.api.GradleException: Internal compiler error. See log for more details
+```
+$ ./gradlew :app:mergeExtDexDebug
+Caused by: org.gradle.api.GradleException: Internal compiler error. See log for more details
+...
+Caused by: org.gradle.api.GradleException: Internal compiler error. See log for more details
+```
+How do I fix this?</historyEntry>
+        <historyEntry timestamp="1751947406158">I'm getting the following error while building my project. The error is: org.gradle.api.InvalidUserCodeException: Invocation of 'Task.project' by task ':common:kaptGenerateStubsDebugKotlin' at execution time is unsupported.
+```
+$ ./gradlew :app:mergeExtDexDebug
+Caused by: org.gradle.api.InvalidUserCodeException: Invocation of 'Task.project' by task ':common:kaptGenerateStubsDebugKotlin' at execution time is unsupported.
+...
+Caused by: org.gradle.api.InvalidUserCodeException: Invocation of 'Task.project' by task ':common:kaptGenerateStubsDebugKotlin' at execution time is unsupported.
+```
+How do I fix this?</historyEntry>
+        <historyEntry timestamp="1751947332069">I'm getting the following error while building my project. The error is: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionException: A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+```
+$ ./gradlew :app:mergeExtDexDebug
+Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionException: A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+...
+Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionException: A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+```
+How do I fix this?</historyEntry>
+        <historyEntry timestamp="1751947042105">I'm getting the following error while syncing my project. The error is: No value passed for parameter 'providers'
+
+[Incubating] Problems report is available at: file:///Users/balbirsingh/AndroidStudioProjects/MultiModuleMovies/build/reports/problems/problems-report.html
+```
+e: file:///Users/balbirsingh/AndroidStudioProjects/MultiModuleMovies/data/impl/build.gradle.kts:19:48: No value passed for parameter 'providers'
+
+[Incubating] Problems report is available at: file:///Users/balbirsingh/AndroidStudioProjects/MultiModuleMovies/build/reports/problems/problems-report.html
+
+```
+How do I fix this?</historyEntry>
+        <historyEntry timestamp="1751946614539">I'm getting the following error while building my project. The error is: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionException: A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+```
+$ ./gradlew :app:mergeExtDexDebug
+Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionException: A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+...
+Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionException: A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+```
+How do I fix this?</historyEntry>
+        <historyEntry timestamp="1751107767071">Write code to show expand and collapse behaviour in List and at a time only should be expand and it should be work for landscape as well in Jetpack compose</historyEntry>
+        <historyEntry timestamp="1748689196329">Explain this log entry: DisposableEffect launched for id: Second with tag ChildComposable</historyEntry>
+        <historyEntry timestamp="1742986016953">Explain this log entry: createUnique: call with tag HostConnection</historyEntry>
+        <historyEntry timestamp="1742632429966">Plugin [id: 'de.undercouch.download'] was not found in any of the following sources:</historyEntry>
+        <historyEntry timestamp="1742631854621">I'm getting the following error while syncing my project. The error is: org.codehaus.groovy.control.MultipleCompilationErrorsException: startup failed:
+```
+Caused by: org.codehaus.groovy.control.MultipleCompilationErrorsException: startup failed:
+...
+Caused by: org.codehaus.groovy.control.MultipleCompilationErrorsException: startup failed:
+```
+How do I fix this?</historyEntry>
+        <historyEntry timestamp="1742631770563">Make suggestions to improve this code:
+```groovy
+plugins {
+    id 'com.android.application' version '7.1.2' apply false
+    id 'com.android.library' version '7.1.2' apply false
+    id 'org.jetbrains.kotlin.android' version '1.5.30' apply false
+}
+```</historyEntry>
+        <historyEntry timestamp="1742630660369">Could not create task ':app:compileDebugKotlin'.
+Cannot use @TaskAction annotation on method AbstractKotlinCompile.execute() because interface org.gradle.api.tasks.incremental.IncrementalTaskInputs is not a valid parameter to an action method.</historyEntry>
+        <historyEntry timestamp="1742630631980">Could not create task ':app:compileDebugKotlin'.
+Cannot use @TaskAction annotation on method AbstractKotlinCompile.execute() because interface org.gradle.api.tasks.incremental.IncrementalTaskInputs is not a valid parameter to an action method.</historyEntry>
+        <historyEntry timestamp="1742628028145">I'm getting the following error while syncing my project. The error is: org.codehaus.groovy.control.MultipleCompilationErrorsException: startup failed:
+```
+Caused by: org.codehaus.groovy.control.MultipleCompilationErrorsException: startup failed:
+...
+Caused by: org.codehaus.groovy.control.MultipleCompilationErrorsException: startup failed:
+```
+How do I fix this?</historyEntry>
+        <historyEntry timestamp="1740931323122">Channel and sharedflow uses</historyEntry>
+        <historyEntry timestamp="1740930284016">SSharedFlow with Multiple receivers</historyEntry>
+        <historyEntry timestamp="1740929209905">kotlin channel with for loop</historyEntry>
+        <historyEntry timestamp="1739597643439">state in compose ?</historyEntry>
+        <historyEntry timestamp="1739595913574">• What are Composable functions?</historyEntry>
+        <historyEntry timestamp="1739594381610">• Declarative UI vs Imperative UI.</historyEntry>
+        <historyEntry timestamp="1739593973423">Android Jetpack compose Android View System</historyEntry>
+        <historyEntry timestamp="1739445787566">what issue if we will pass parent job object to all child corotine while launching new coroutine</historyEntry>
+        <historyEntry timestamp="1738639490361">run more then one coroutine parallely and once all execute then run  other coroutine</historyEntry>
+        <historyEntry timestamp="1738411681744">Explain this log entry: ---------------------------- PROCESS ENDED (16261) for package com.example.demoactivity ---------------------------- with tag</historyEntry>
+        <historyEntry timestamp="1738153912755">Explain this log entry: first child coroutine with tag AppLogger</historyEntry>
+        <historyEntry timestamp="1738153902876">Explain this log entry: first child coroutine with tag AppLogger</historyEntry>
+        <historyEntry timestamp="1738153710913">Explain this log entry: first child coroutine with tag Tag1</historyEntry>
+        <historyEntry timestamp="1738153390807">Explain this log entry: --------- beginning of kernel with tag</historyEntry>
+        <historyEntry timestamp="1738153202227">Explain this log entry: FirstFragment Running 764 with tag AppLogger</historyEntry>
+        <historyEntry timestamp="1738153089901">Explain this log entry: lazy init with tag AppLogger</historyEntry>
+        <historyEntry timestamp="1738149154237">Explain this log entry: --------- beginning of crash with tag</historyEntry>
+        <historyEntry timestamp="1738149036220">Explain this log entry: FirstFragment Running 7 with tag AppLogger</historyEntry>
+        <historyEntry timestamp="1738149020535">Explain this log entry: FirstFragment Running 5 with tag AppLogger</historyEntry>
+        <historyEntry timestamp="1738134517105">Explain this log entry: ---------------------------- PROCESS ENDED (7449) for package com.example.demoactivity ---------------------------- with tag</historyEntry>
+        <historyEntry timestamp="1738132315793">Explain build error: Plugin [id: 'androidx.navigation.safeargs'] was not found in any of the following sources:</historyEntry>
+        <historyEntry timestamp="1738131436291">I'm getting the following error while building my project. The error is: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionException: A failure occurred while executing com.android.build.gradle.internal.tasks.CheckDuplicatesRunnable
+```
+$ ./gradlew :app:mergeDebugJavaResource
+Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionException: A failure occurred while executing com.android.build.gradle.internal.tasks.CheckDuplicatesRunnable
+...
+Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionException: A failure occurred while executing com.android.build.gradle.internal.tasks.CheckDuplicatesRunnable
+```
+How do I fix this?</historyEntry>
+        <historyEntry timestamp="1738130123159">Explain this log entry: Hello from FirstFragment Running with tag AppLogger</historyEntry>
+        <historyEntry timestamp="1738130084075">Explain this crash: FATAL EXCEPTION: main
+Process: com.example.demoactivity, PID: 6240
+java.lang.RuntimeException: Unable to start activity ComponentInfo{com.example.demoactivity/com.example.demoactivity.MainActivity}: android.view.InflateException: Binary XML file line #13 in com.example.demoactivity:layout/activity_main: Binary XML file line #13 in com.example.demoactivity:layout/activity_main: Error inflating class androidx.fragment.app.FragmentContainerView
+at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3449)
+at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3601) with tag AndroidRuntime</historyEntry>
+        <historyEntry timestamp="1738129979973">Explain this crash: FATAL EXCEPTION: main
+Process: com.example.demoactivity, PID: 6240
+java.lang.RuntimeException: Unable to start activity ComponentInfo{com.example.demoactivity/com.example.demoactivity.MainActivity}: android.view.InflateException: Binary XML file line #13 in com.example.demoactivity:layout/activity_main: Binary XML file line #13 in com.example.demoactivity:layout/activity_main: Error inflating class androidx.fragment.app.FragmentContainerView
+at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3449)
+at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3601) with tag AndroidRuntime</historyEntry>
+        <historyEntry timestamp="1738129599895">Explain this crash: FATAL EXCEPTION: main
+Process: com.example.demoactivity, PID: 6022
+java.lang.RuntimeException: Unable to start activity ComponentInfo{com.example.demoactivity/com.example.demoactivity.MainActivity}: android.view.InflateException: Binary XML file line #13 in com.example.demoactivity:layout/activity_main: Binary XML file line #13 in com.example.demoactivity:layout/activity_main: Error inflating class androidx.fragment.app.FragmentContainerView
+at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3449)
+at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3601) with tag AndroidRuntime</historyEntry>
+        <historyEntry timestamp="1738129546055">Explain this crash: FATAL EXCEPTION: main
+Process: com.example.demoactivity, PID: 6022
+java.lang.RuntimeException: Unable to start activity ComponentInfo{com.example.demoactivity/com.example.demoactivity.MainActivity}: android.view.InflateException: Binary XML file line #13 in com.example.demoactivity:layout/activity_main: Binary XML file line #13 in com.example.demoactivity:layout/activity_main: Error inflating class androidx.fragment.app.FragmentContainerView
+at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3449)
+at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3601) with tag AndroidRuntime</historyEntry>
+        <historyEntry timestamp="1738129530258">Explain this crash: FATAL EXCEPTION: main
+Process: com.example.demoactivity, PID: 6022
+java.lang.RuntimeException: Unable to start activity ComponentInfo{com.example.demoactivity/com.example.demoactivity.MainActivity}: android.view.InflateException: Binary XML file line #13 in com.example.demoactivity:layout/activity_main: Binary XML file line #13 in com.example.demoactivity:layout/activity_main: Error inflating class androidx.fragment.app.FragmentContainerView
+at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3449)
+at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3601) with tag AndroidRuntime</historyEntry>
+        <historyEntry timestamp="1738129510011">Explain this crash: FATAL EXCEPTION: main
+Process: com.example.demoactivity, PID: 5790
+java.lang.RuntimeException: Unable to start activity ComponentInfo{com.example.demoactivity/com.example.demoactivity.MainActivity}: android.view.InflateException: Binary XML file line #13 in com.example.demoactivity:layout/activity_main: Binary XML file line #13 in com.example.demoactivity:layout/activity_main: Error inflating class androidx.fragment.app.FragmentContainerView
+at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3449)
+at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3601) with tag AndroidRuntime</historyEntry>
+        <historyEntry timestamp="1738129495286">Explain: Caused by: java.lang.UnsupportedOperationException: FragmentContainerView must be within a FragmentActivity to use android:name=&quot;androidx.navigation.fragment.NavHostFragment&quot;
+at androidx.fragment.app.FragmentContainerView.&lt;init&gt;(FragmentContainerView.kt:119)
+at androidx.fragment.app.FragmentContainerView.&lt;init&gt;(FragmentContainerView.kt:104)
+at androidx.fragment.app.FragmentContainerView.&lt;init&gt;(Unknown Source:11)
+... 29 more with tag AndroidRuntime</historyEntry>
+        <historyEntry timestamp="1728737450874">Create a Map in Kotlin</historyEntry>
+        <historyEntry timestamp="1725503009687">I just want to do more search</historyEntry>
+        <historyEntry timestamp="1725502953992">What’s the equivalent of RecyclerView in Compose?</historyEntry>
+      </list>
+    </option>
+  </component>
+</application>

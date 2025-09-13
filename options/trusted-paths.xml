@@ -1,0 +1,52 @@
+<application>
+  <component name="Trusted.Paths">
+    <option name="TRUSTED_PROJECT_PATHS">
+      <map>
+        <entry key="$USER_HOME$/AndroidStudioProjects/AndroidNews" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/AndroidUiCompnentSession" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/BarcodeScannerApp-MLKit" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/Content-Resolver-test" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/DataLoadingExample" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/DemoActivity" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/DemoActivity1" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/DeviceContactsUnitTesting" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/Hilt-MVVM-Compose-Movie" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/KMMApplication" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/Kotlin-Flow-Experiment" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/Learn-Kotlin-Flow" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/MultiModuleMovies" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/MyApplication" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/MyApplication2" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/MyApplication3" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/MyApplication4" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/MyFirstJetpackCompose" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/NewPhotoPickerAndroid13" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/News_MultiModule_YT" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/QR-CODE-SCANNER" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/RoomchckerNew" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/SDKExtensions" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/Search-Recipe-App" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/SearchWidgetDemo" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/Type-Safe-Compose-Navigation" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/android_permission_manager" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/jetpack_compose_animations" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/mediapipe-samples/examples/text_classification/android" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/my_first_flutter_project" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/roomchecker_git" value="true" />
+        <entry key="$USER_HOME$/AndroidStudioProjects/roomchecker_git/android" value="true" />
+        <entry key="$USER_HOME$/Desktop/MyFirstJetpackCompose" value="true" />
+        <entry key="$USER_HOME$/Documents/Android Project/Search-Recipe-App-main" value="true" />
+        <entry key="$USER_HOME$/Documents/Android Project/fruityvice-sample-main" value="true" />
+        <entry key="$USER_HOME$/Documents/Android Project/roomchecker" value="true" />
+        <entry key="$USER_HOME$/gaied-u-ai-enthusiasts/code/src/DocumentExtractionHackathon2025" value="true" />
+      </map>
+    </option>
+  </component>
+  <component name="Trusted.Paths.Settings">
+    <option name="TRUSTED_PATHS">
+      <list>
+        <option value="$USER_HOME$/AndroidStudioProjects" />
+      </list>
+    </option>
+  </component>
+</application>

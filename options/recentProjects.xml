@@ -1,0 +1,266 @@
+<application>
+  <component name="RecentProjectsManager">
+    <option name="additionalInfo">
+      <map>
+        <entry key="$USER_HOME$/AndroidStudioProjects/jetpack_compose_animations">
+          <value>
+            <RecentProjectMetaInfo frameTitle="compose – BottomNavItem.kt [compose.app.main]" projectWorkspaceId="2IfkkpUhwv8UZ9ubb45D11Cjpn3">
+              <option name="activationTimestamp" value="1709373800155" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="AI-232.10227.8.2321.11479570" />
+              <option name="buildTimestamp" value="1708548377659" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="1" />
+              </option>
+              <frame x="0" y="25" width="1440" height="806" extendedState="6" />
+              <option name="productionCode" value="AI" />
+              <option name="projectOpenTimestamp" value="1709367636075" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/AndroidStudioProjects/DataLoadingExample">
+          <value>
+            <RecentProjectMetaInfo frameTitle="DataLoading – SnapshotFlow.kt [Gradle: androidx.compose.runtime:runtime-android:1.6.8@aar]" projectWorkspaceId="2lbQ6Ea7kMEhJUqU4c5OLscBDDy">
+              <option name="activationTimestamp" value="1726161223565" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="AI-241.18034.62.2411.12169540" />
+              <option name="buildTimestamp" value="1722497100000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="5" />
+              </option>
+              <frame x="0" y="25" width="1440" height="814" extendedState="6" />
+              <option name="productionCode" value="AI" />
+              <option name="projectOpenTimestamp" value="1726140610530" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/AndroidStudioProjects/MyApplication4">
+          <value>
+            <RecentProjectMetaInfo frameTitle="My Application – build.gradle.kts (:app)" projectWorkspaceId="2mE9WU5PtrSgoXUASBnnHhXjSt2">
+              <option name="activationTimestamp" value="1726847773607" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="AI-241.18034.62.2411.12169540" />
+              <option name="buildTimestamp" value="1722497100000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="6" />
+              </option>
+              <frame x="0" y="25" width="1440" height="814" extendedState="6" />
+              <option name="productionCode" value="AI" />
+              <option name="projectOpenTimestamp" value="1726758159403" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/AndroidStudioProjects/Hilt-MVVM-Compose-Movie">
+          <value>
+            <RecentProjectMetaInfo frameTitle="Hilt-MVVM-Compose-Movie – NavGraph.kt [Hilt-MVVM-Compose-Movie.app.main]" projectWorkspaceId="2n3qwBJ7XSqg6YTDENYoSKKqARz">
+              <option name="activationTimestamp" value="1728228000971" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="AI-242.21829.142.2421.12409432" />
+              <option name="buildTimestamp" value="1727206200000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="7" />
+              </option>
+              <frame x="18" y="43" width="1404" height="778" extendedState="6" />
+              <option name="productionCode" value="AI" />
+              <option name="projectOpenTimestamp" value="1728212343038" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/AndroidStudioProjects/Type-Safe-Compose-Navigation">
+          <value>
+            <RecentProjectMetaInfo frameTitle="Compose Navigation – AuthModule.kt [Compose_Navigation.feature.auth.ui.main]" projectWorkspaceId="2nL16P6MafW9abepv5GJ3do4kLi">
+              <option name="activationTimestamp" value="1728821781333" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="AI-242.21829.142.2421.12409432" />
+              <option name="buildTimestamp" value="1727206200000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="8" />
+              </option>
+              <frame x="7" y="32" width="1426" height="800" extendedState="6" />
+              <option name="productionCode" value="AI" />
+              <option name="projectOpenTimestamp" value="1728737366084" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/AndroidStudioProjects/BarcodeScannerApp-MLKit">
+          <value>
+            <RecentProjectMetaInfo frameTitle="Barcode Scanner – DriverLicense.kt [Barcode_Scanner.app.main]" projectWorkspaceId="2ne3Pmt8lglNQTS3FrPwiWO8CeG">
+              <option name="activationTimestamp" value="1730469827529" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="AI-242.23339.11.2421.12550806" />
+              <option name="buildTimestamp" value="1729790820000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="1" />
+              </option>
+              <frame x="19" y="44" width="1402" height="776" extendedState="6" />
+              <option name="productionCode" value="AI" />
+              <option name="projectOpenTimestamp" value="1730469829164" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/AndroidStudioProjects/QR-CODE-SCANNER">
+          <value>
+            <RecentProjectMetaInfo frameTitle="Code Scanner" projectWorkspaceId="2neXRTeJS8og9lJzWWdi9Qp3N3e">
+              <option name="activationTimestamp" value="1730470442267" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="AI-242.23339.11.2421.12550806" />
+              <option name="buildTimestamp" value="1729790820000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="2" />
+              </option>
+              <frame x="0" y="15" width="1430" height="804" extendedState="6" />
+              <option name="productionCode" value="AI" />
+              <option name="projectOpenTimestamp" value="1730470442419" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/AndroidStudioProjects/android_permission_manager">
+          <value>
+            <RecentProjectMetaInfo frameTitle="Permissions – strings.xml [Permissions.app.main]" projectWorkspaceId="2nxDwih7cxlswD7BLY7KKG3BSFy">
+              <option name="activationTimestamp" value="1731603536645" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="AI-242.23339.11.2421.12550806" />
+              <option name="buildTimestamp" value="1729790820000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="3" />
+              </option>
+              <frame x="0" y="0" width="1433" height="813" extendedState="6" />
+              <option name="productionCode" value="AI" />
+              <option name="projectOpenTimestamp" value="1731563079544" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/AndroidStudioProjects/roomchecker_git/android">
+          <value>
+            <RecentProjectMetaInfo frameTitle="Roomchcker – MainActivity.java [Roomchcker.app.main]" projectWorkspaceId="2ZprwVr8thSH24SwlQqNskprv0u">
+              <option name="activationTimestamp" value="1732111186313" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="AI-242.23339.11.2421.12550806" />
+              <option name="buildTimestamp" value="1729790820000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="8" />
+              </option>
+              <frame x="0" y="25" width="1440" height="814" extendedState="6" />
+              <option name="productionCode" value="AI" />
+              <option name="projectOpenTimestamp" value="1732111099422" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/AndroidStudioProjects/Search-Recipe-App">
+          <value>
+            <RecentProjectMetaInfo frameTitle="Search Recipe App – RecipeDetailsScreen.kt [Search_Recipe_App.feature.search.ui.main]" projectWorkspaceId="2t6hobBBkTtjYZWAtuk6Peir3Hg">
+              <option name="activationTimestamp" value="1740059979332" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="AI-242.23726.103.2422.12816248" />
+              <option name="buildTimestamp" value="1734485580000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="8" />
+              </option>
+              <frame x="0" y="0" width="1436" height="810" extendedState="6" />
+              <option name="productionCode" value="AI" />
+              <option name="projectOpenTimestamp" value="1739678607019" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/AndroidStudioProjects/mediapipe-samples/examples/text_classification/android">
+          <value>
+            <RecentProjectMetaInfo frameTitle="android – TextClassifierHelper.kt [MP_Text_Classifier.app.main]" projectWorkspaceId="2uf7rvJkY87XRVO4ujh4QFiD1ip">
+              <option name="activationTimestamp" value="1742658284919" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="AI-243.22562.218.2431.13114758" />
+              <option name="buildTimestamp" value="1740446100000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="0" />
+              </option>
+              <frame x="0" y="0" width="1440" height="811" extendedState="6" />
+              <option name="productionCode" value="AI" />
+              <option name="projectOpenTimestamp" value="1742627977662" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/gaied-u-ai-enthusiasts/code/src/DocumentExtractionHackathon2025">
+          <value>
+            <RecentProjectMetaInfo frameTitle="DocumentExtractionHackathon2025 – PdfExtractorFragment.kt [DocumentExtractionHackathon2025.app.main]" projectWorkspaceId="2uqlkWg6mhPtVxmtsAKBQ2w9js6">
+              <option name="activationTimestamp" value="1746882545735" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="AI-243.24978.46.2431.13363775" />
+              <option name="buildTimestamp" value="1744755540000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="1" />
+              </option>
+              <frame x="17" y="25" width="1423" height="813" extendedState="6" />
+              <option name="productionCode" value="AI" />
+              <option name="projectOpenTimestamp" value="1746842918030" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/AndroidStudioProjects/MultiModuleMovies">
+          <value>
+            <RecentProjectMetaInfo frameTitle="movies-compose-multi-module – local.properties [movies-compose-multi-module]" projectWorkspaceId="2zRIeRbxYGpjehkA6qCM3Vndpn6">
+              <option name="activationTimestamp" value="1751968271226" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="AI-243.26053.27.2432.13536105" />
+              <option name="buildTimestamp" value="1747898760000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="3" />
+              </option>
+              <frame x="0" y="25" width="1440" height="813" extendedState="6" />
+              <option name="productionCode" value="AI" />
+              <option name="projectOpenTimestamp" value="1751949636418" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/AndroidStudioProjects/DemoActivity1">
+          <value>
+            <RecentProjectMetaInfo frameTitle="DemoActivity – FirstFragment.kt [DemoActivity.app.main]" projectWorkspaceId="2sIG9DS5iuiQAoePeYreA8KNhIA">
+              <option name="activationTimestamp" value="1756045431888" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="AI-251.26094.121.2512.13840223" />
+              <option name="buildTimestamp" value="1753544640000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="5" />
+              </option>
+              <frame x="0" y="25" width="1440" height="813" extendedState="6" />
+              <option name="productionCode" value="AI" />
+              <option name="projectOpenTimestamp" value="1755999435784" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/Desktop/MyFirstJetpackCompose">
+          <value>
+            <RecentProjectMetaInfo frameTitle="MyFirstJetpackCompose [~/Desktop/MyFirstJetpackCompose] – JetpackComposeApplication.kt [MyFirstJetpackCompose.app.main]" projectWorkspaceId="32SlPmxvytMZVC6QKuKLbexPm4c">
+              <option name="activationTimestamp" value="1757432158248" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="AI-251.26094.121.2513.14007798" />
+              <option name="buildTimestamp" value="1756360680000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="4" />
+              </option>
+              <frame x="0" y="15" width="1436" height="809" extendedState="6" />
+              <option name="productionCode" value="AI" />
+              <option name="projectOpenTimestamp" value="1757428754930" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/AndroidStudioProjects/MyFirstJetpackCompose">
+          <value>
+            <RecentProjectMetaInfo frameTitle="MyFirstJetpackCompose – Collect.kt [Gradle: org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.9.0]" projectWorkspaceId="2HOJo3sTssGCztbQy30sRYv4pyb">
+              <option name="activationTimestamp" value="1757693175279" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="AI-251.26094.121.2513.14007798" />
+              <option name="buildTimestamp" value="1756360680000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="7" />
+              </option>
+              <frame x="0" y="25" width="1440" height="813" extendedState="6" />
+              <option name="productionCode" value="AI" />
+              <option name="projectOpenTimestamp" value="1757471184536" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="lastOpenedProject" value="$USER_HOME$/AndroidStudioProjects/MyFirstJetpackCompose" />
+    <option name="lastProjectLocation" value="$USER_HOME$/AndroidStudioProjects" />
+  </component>
+</application>

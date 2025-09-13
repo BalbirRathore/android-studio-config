@@ -1,0 +1,8 @@
+<application>
+  <component name="LafManager">
+    <laf themeId="Darcula" />
+    <lafs-to-previous-schemes>
+      <laf-to-scheme laf="64bac2a8-9558-4b8a-a0e0-a4017ec91151" scheme="_@user_Gerry Storm" />
+    </lafs-to-previous-schemes>
+  </component>
+</application>

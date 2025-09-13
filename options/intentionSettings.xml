@@ -1,0 +1,25 @@
+<application>
+  <component name="IntentionManagerSettings">
+    <ignoreAction name="C and C++/Declarations/Split into declaration and assignment" />
+    <ignoreAction name="Java/Control flow/Expand boolean" />
+    <ignoreAction name="Java/Declaration/Assign parameter to field" />
+    <ignoreAction name="Java/Declaration/Bind parameters to fields" />
+    <ignoreAction name="Java/Declaration/Split declaration" />
+    <ignoreAction name="Java/Expressions/Replace assignment with postfix expression" />
+    <ignoreAction name="Java/Expressions/Replace operator assignment with assignment" />
+    <ignoreAction name="Java/Expressions/Replace operator assignment with postfix expression" />
+    <ignoreAction name="Java/Expressions/Replace postfix expression with assignment" />
+    <ignoreAction name="Java/Expressions/Replace postfix expression with operator assignment" />
+    <ignoreAction name="Kotlin/Converts the assignment statement to an expression" />
+    <ignoreAction name="Kotlin/Join declaration and assignment" />
+    <ignoreAction name="Kotlin/Replace assignment with 'if' expression" />
+    <ignoreAction name="Kotlin/Replace assignment with 'when' expression" />
+    <ignoreAction name="Kotlin/Replace property initializer with 'if' expression" />
+    <ignoreAction name="Kotlin/Replace property initializer with 'when' expression" />
+    <ignoreAction name="Kotlin/Replace with ordinary assignment" />
+    <ignoreAction name="Kotlin/Split property declaration" />
+    <ignoreAction name="Kotlin/Remove all argument names" />
+    <ignoreAction name="Kotlin/Introduce import alias" />
+    <ignoreAction name="Kotlin/Add full qualifier" />
+  </component>
+</application>

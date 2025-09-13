@@ -1,0 +1,10 @@
+<application>
+  <component name="KeyPromoterXSettings">
+    <option name="menusEnabled" value="false" />
+    <option name="toolbarButtonsEnabled" value="false" />
+    <option name="toolWindowButtonsEnabled" value="false" />
+    <option name="editorPopupEnabled" value="false" />
+    <option name="allButtonsEnabled" value="false" />
+    <option name="installedVersion" value="2024.2.2" />
+  </component>
+</application>

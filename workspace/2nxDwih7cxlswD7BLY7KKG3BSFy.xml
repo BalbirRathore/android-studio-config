@@ -1,0 +1,754 @@
+<project version="4">
+  <component name="BookmarksManager">
+    <option name="groups">
+      <GroupState>
+        <option name="name" value="android_permission_manager" />
+      </GroupState>
+    </option>
+  </component>
+  <component name="FileEditorManager">
+    <leaf ideFingerprint="249p0qafxisu" SIDE_TABS_SIZE_LIMIT_KEY="-1">
+      <file>
+        <entry file="file://$PROJECT_DIR$/app/src/main/java/com/tksk/permission/PermissionsApp.kt">
+          <provider editor-type-id="android-source-code" selected="true">
+            <state>
+              <editor-state>
+                <caret column="27" selection-start-column="27" selection-end-column="27" />
+              </editor-state>
+            </state>
+          </provider>
+        </entry>
+        <tab><![CDATA[{"tabTitle":"PermissionsApp.kt","foregroundColor":-4473925,"textAttributes":{"name":"a"},"icon":[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,-122,1,10,47,111,114,103,47,106,101,116,98,114,97,105,110,115,47,107,111,116,108,105,110,47,105,100,101,97,47,105,99,111,110,115,47,99,108,97,115,115,75,111,116,108,105,110,46,115,118,103,18,53,111,114,103,47,106,101,116,98,114,97,105,110,115,47,107,111,116,108,105,110,47,105,100,101,97,47,105,99,111,110,115,47,101,120,112,117,105,47,99,108,97,115,115,75,111,116,108,105,110,46,115,118,103,26,20,111,114,103,46,106,101,116,98,114,97,105,110,115,46,107,111,116,108,105,110,40,-106,-84,-64,-79,4,48,0]}]]></tab>
+      </file>
+      <file>
+        <entry file="file://$PROJECT_DIR$/app/src/main/java/com/tksk/permission/MainActivity.kt">
+          <provider editor-type-id="android-source-code" selected="true">
+            <state>
+              <editor-state relative-caret-position="315">
+                <caret line="29" column="25" selection-start-line="29" selection-start-column="25" selection-end-line="29" selection-end-column="25" />
+              </editor-state>
+            </state>
+          </provider>
+        </entry>
+        <tab><![CDATA[{"tabTitle":"MainActivity.kt","foregroundColor":-9922629,"textAttributes":{"name":"a","children":[{"name":"option","attributes":{"name":"FOREGROUND","value":"6897bb"}}]},"icon":[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,-122,1,10,47,111,114,103,47,106,101,116,98,114,97,105,110,115,47,107,111,116,108,105,110,47,105,100,101,97,47,105,99,111,110,115,47,99,108,97,115,115,75,111,116,108,105,110,46,115,118,103,18,53,111,114,103,47,106,101,116,98,114,97,105,110,115,47,107,111,116,108,105,110,47,105,100,101,97,47,105,99,111,110,115,47,101,120,112,117,105,47,99,108,97,115,115,75,111,116,108,105,110,46,115,118,103,26,20,111,114,103,46,106,101,116,98,114,97,105,110,115,46,107,111,116,108,105,110,40,-106,-84,-64,-79,4,48,0]}]]></tab>
+      </file>
+      <file>
+        <entry file="file://$PROJECT_DIR$/app/src/main/java/com/tksk/permission/permission_manager/PermissionManager.kt">
+          <provider editor-type-id="android-source-code" selected="true">
+            <state>
+              <editor-state relative-caret-position="6942">
+                <caret line="306" column="21" selection-end-line="311" selection-end-column="1" />
+                <folding>
+                  <element signature="e#49#848#0" expanded="true" />
+                  <element signature="e#2725#3983#0" />
+                  <element signature="e#4067#4111#0" expanded="true" />
+                  <element signature="e#4466#4522#0" />
+                  <element signature="e#4612#4772#0" />
+                  <element signature="e#4702#4744#0" expanded="true" />
+                  <element signature="e#4837#4911#0" />
+                  <element signature="e#4997#5079#0" />
+                  <element signature="e#6745#6798#0" expanded="true" />
+                  <element signature="e#6865#6992#0" expanded="true" />
+                  <element signature="e#7071#7102#1" expanded="true" />
+                  <element signature="e#7223#7260#1" expanded="true" />
+                  <element signature="e#7475#7528#1" expanded="true" />
+                  <element signature="e#7603#7687#0" expanded="true" />
+                  <element signature="e#7791#7822#1" expanded="true" />
+                  <element signature="e#7943#7986#1" expanded="true" />
+                  <element signature="e#11866#11903#0" expanded="true" />
+                  <element signature="e#11940#11971#0" expanded="true" />
+                  <element signature="e#12066#12100#0" expanded="true" />
+                  <element signature="e#12185#12221#0" expanded="true" />
+                  <element signature="e#12316#12358#0" expanded="true" />
+                </folding>
+              </editor-state>
+            </state>
+          </provider>
+        </entry>
+        <tab><![CDATA[{"tabTitle":"PermissionManager.kt","foregroundColor":-9922629,"textAttributes":{"name":"a","children":[{"name":"option","attributes":{"name":"FOREGROUND","value":"6897bb"}}]},"icon":[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,-122,1,10,47,111,114,103,47,106,101,116,98,114,97,105,110,115,47,107,111,116,108,105,110,47,105,100,101,97,47,105,99,111,110,115,47,99,108,97,115,115,75,111,116,108,105,110,46,115,118,103,18,53,111,114,103,47,106,101,116,98,114,97,105,110,115,47,107,111,116,108,105,110,47,105,100,101,97,47,105,99,111,110,115,47,101,120,112,117,105,47,99,108,97,115,115,75,111,116,108,105,110,46,115,118,103,26,20,111,114,103,46,106,101,116,98,114,97,105,110,115,46,107,111,116,108,105,110,40,-106,-84,-64,-79,4,48,0]}]]></tab>
+      </file>
+      <file current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/app/src/main/res/values/strings.xml">
+          <provider editor-type-id="text-editor" selected="true">
+            <state relative-caret-position="234">
+              <caret line="9" column="54" selection-start-line="9" selection-end-line="10" />
+            </state>
+          </provider>
+        </entry>
+        <tab><![CDATA[{"tabTitle":"strings.xml","foregroundColor":-9922629,"textAttributes":{"name":"a","children":[{"name":"option","attributes":{"name":"FOREGROUND","value":"6897bb"}}]},"icon":[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,66,10,17,102,105,108,101,84,121,112,101,115,47,120,109,108,46,115,118,103,18,23,101,120,112,117,105,47,102,105,108,101,84,121,112,101,115,47,120,109,108,46,115,118,103,26,12,99,111,109,46,105,110,116,101,108,108,105,106,40,-33,-3,-24,-123,1,48,0]}]]></tab>
+      </file>
+      <file>
+        <entry file="file://$USER_HOME$/Library/Android/sdk/sources/android-34/android/app/Activity.java">
+          <provider editor-type-id="android-source-code" selected="true">
+            <state>
+              <editor-state relative-caret-position="194">
+                <caret line="5529" column="19" selection-start-line="5529" selection-start-column="19" selection-end-line="5529" selection-end-column="19" />
+                <folding>
+                  <element signature="e#238952#239519#0" expanded="true" />
+                </folding>
+              </editor-state>
+            </state>
+          </provider>
+        </entry>
+        <tab><![CDATA[{"tabTitle":"Activity.java","foregroundColor":-4473925,"textAttributes":{"name":"a"},"icon":[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,62,10,15,110,111,100,101,115,47,99,108,97,115,115,46,115,118,103,18,21,101,120,112,117,105,47,110,111,100,101,115,47,99,108,97,115,115,46,115,118,103,26,12,99,111,109,46,105,110,116,101,108,108,105,106,40,-63,-37,-81,-57,4,48,0]}]]></tab>
+      </file>
+      <file>
+        <entry file="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/1.9.20/e986a95d49898518c4e736748455e3eacddb2e7e/kotlin-stdlib-1.9.20-sources.jar!/commonMain/generated/_Arrays.kt">
+          <provider editor-type-id="android-source-code" selected="true">
+            <state>
+              <editor-state relative-caret-position="139">
+                <caret line="9224" column="38" selection-start-line="9224" selection-start-column="38" selection-end-line="9224" selection-end-column="38" />
+              </editor-state>
+            </state>
+          </provider>
+        </entry>
+        <tab><![CDATA[{"tabTitle":"_Arrays.kt","foregroundColor":-4473925,"textAttributes":{"name":"a"},"icon":[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,-122,1,10,47,111,114,103,47,106,101,116,98,114,97,105,110,115,47,107,111,116,108,105,110,47,105,100,101,97,47,105,99,111,110,115,47,107,111,116,108,105,110,95,102,105,108,101,46,115,118,103,18,48,111,114,103,47,106,101,116,98,114,97,105,110,115,47,107,111,116,108,105,110,47,105,100,101,97,47,105,99,111,110,115,47,101,120,112,117,105,47,107,111,116,108,105,110,46,115,118,103,26,20,111,114,103,46,106,101,116,98,114,97,105,110,115,46,107,111,116,108,105,110,40,-27,-65,-59,-113,-1,-1,-1,-1,-1,1,48,0]}]]></tab>
+      </file>
+      <file>
+        <entry file="file://$PROJECT_DIR$/app/src/main/java/com/tksk/permission/permission_manager/Permissions.kt">
+          <provider editor-type-id="android-source-code" selected="true">
+            <state>
+              <editor-state relative-caret-position="-2777">
+                <caret line="14" column="45" selection-start-line="14" selection-start-column="45" selection-end-line="14" selection-end-column="45" />
+              </editor-state>
+            </state>
+          </provider>
+        </entry>
+        <tab><![CDATA[{"tabTitle":"Permissions.kt","foregroundColor":-9922629,"textAttributes":{"name":"a","children":[{"name":"option","attributes":{"name":"FOREGROUND","value":"6897bb"}}]},"icon":[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,-122,1,10,47,111,114,103,47,106,101,116,98,114,97,105,110,115,47,107,111,116,108,105,110,47,105,100,101,97,47,105,99,111,110,115,47,99,108,97,115,115,75,111,116,108,105,110,46,115,118,103,18,53,111,114,103,47,106,101,116,98,114,97,105,110,115,47,107,111,116,108,105,110,47,105,100,101,97,47,105,99,111,110,115,47,101,120,112,117,105,47,99,108,97,115,115,75,111,116,108,105,110,46,115,118,103,26,20,111,114,103,46,106,101,116,98,114,97,105,110,115,46,107,111,116,108,105,110,40,-106,-84,-64,-79,4,48,0]}]]></tab>
+      </file>
+      <file>
+        <entry file="file://$PROJECT_DIR$/app/src/main/AndroidManifest.xml">
+          <provider editor-type-id="text-editor" selected="true">
+            <state relative-caret-position="360">
+              <caret line="14" column="77" selection-start-line="14" selection-start-column="77" selection-end-line="14" selection-end-column="77" />
+            </state>
+          </provider>
+          <provider editor-type-id="android-manifest" />
+        </entry>
+        <tab><![CDATA[{"tabTitle":"AndroidManifest.xml","foregroundColor":-9922629,"textAttributes":{"name":"a","children":[{"name":"option","attributes":{"name":"FOREGROUND","value":"6897bb"}}]},"icon":[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,124,10,45,115,116,117,100,105,111,47,105,99,111,110,115,47,115,104,101,108,108,47,102,105,108,101,116,114,101,101,47,109,97,110,105,102,101,115,116,45,102,105,108,101,46,115,118,103,18,44,105,110,116,117,105,47,105,99,111,110,115,47,115,104,101,108,108,47,102,105,108,101,116,114,101,101,47,109,97,110,105,102,101,115,116,45,102,105,108,101,46,115,118,103,26,21,111,114,103,46,106,101,116,98,114,97,105,110,115,46,97,110,100,114,111,105,100,40,-82,-90,-3,-60,2,48,2]}]]></tab>
+      </file>
+    </leaf>
+  </component>
+  <component name="FileTypeUsageLocalSummary"><![CDATA[{
+  "data": {
+    "XML": {
+      "usageCount": 9,
+      "lastUsed": 1731586651331
+    },
+    "Properties": {
+      "usageCount": 3,
+      "lastUsed": 1731563079376
+    },
+    "Markdown": {
+      "usageCount": 3,
+      "lastUsed": 1731563079486
+    },
+    "Kotlin": {
+      "usageCount": 17,
+      "lastUsed": 1731575083519
+    },
+    "DIFF": {
+      "usageCount": 4,
+      "lastUsed": 1729962793448
+    },
+    "JAVA": {
+      "usageCount": 2,
+      "lastUsed": 1731586152712
+    },
+    "CLASS": {
+      "usageCount": 1,
+      "lastUsed": 1731571851204
+    }
+  }
+}]]></component>
+  <component name="FindInProjectRecents">
+    <findStrings>
+      <find>checkDetailedPermissionsAndAccessFeature</find>
+      <find>checkPermissionsAndAccessFeature</find>
+      <find>permissionCheck</find>
+      <find>callback</find>
+      <find>deniedList</find>
+      <find>request</find>
+      <find>requiredPermissions</find>
+      <find>rationaleDescription</find>
+    </findStrings>
+    <replaceStrings>
+      <replace />
+    </replaceStrings>
+    <dirStrings>
+      <dir>$PROJECT_DIR$/app/src/main/java/com/tksk/permission</dir>
+    </dirStrings>
+  </component>
+  <component name="FindInProjectScope">
+    <option name="isProjectScope" value="true" />
+  </component>
+  <component name="GitBranchesPopupTreeState">
+    <expand>
+      <path>
+        <item name="TreeRoot" type="41d8a9c2:GitBranchesTreeModel$TreeRoot" />
+        <item name="LOCAL" type="ae103dac:GitBranchType" />
+      </path>
+    </expand>
+    <select />
+  </component>
+  <component name="GitSEFilterConfiguration"><![CDATA[{}]]></component>
+  <component name="IdeDocumentHistory">
+    <changedPaths>
+      <option value="$PROJECT_DIR$/app/src/main/AndroidManifest.xml" />
+      <option value="$PROJECT_DIR$/app/src/main/java/com/tksk/permission/MainActivity.kt" />
+      <option value="$PROJECT_DIR$/app/src/main/res/values/strings.xml" />
+      <option value="$PROJECT_DIR$/app/src/main/java/com/tksk/permission/permission_manager/Permissions.kt" />
+      <option value="$PROJECT_DIR$/app/src/main/java/com/tksk/permission/permission_manager/PermissionManager.kt" />
+    </changedPaths>
+  </component>
+  <component name="IgnoredFileRootStore">
+    <option name="generatedRoots">
+      <set>
+        <option value="$PROJECT_DIR$/.idea" />
+      </set>
+    </option>
+  </component>
+  <component name="LanguageUsageStatistics">
+    <language id="JAVA">
+      <summary usageCount="2" lastUsage="1731586152712" />
+    </language>
+    <language id="Markdown">
+      <summary usageCount="3" lastUsage="1731563079486" />
+    </language>
+    <language id="Properties">
+      <summary usageCount="3" lastUsage="1731563079376" />
+    </language>
+    <language id="XML">
+      <summary usageCount="9" lastUsage="1731586651331" />
+    </language>
+    <language id="kotlin">
+      <summary usageCount="17" lastUsage="1731575083519" />
+    </language>
+  </component>
+  <component name="ProjectView">
+    <navigator currentView="AndroidView" proportions="" version="1" />
+    <panes>
+      <pane id="PackagesPane" />
+      <pane id="ProjectPane" />
+      <pane id="Scope" />
+      <pane id="AndroidView">
+        <subPane>
+          <expand>
+            <path>
+              <item name="Permissions" type="1abcf292:AndroidViewProjectNode" />
+              <item name="app" type="feadf853:AndroidModuleNode" />
+            </path>
+            <path>
+              <item name="Permissions" type="1abcf292:AndroidViewProjectNode" />
+              <item name="app" type="feadf853:AndroidModuleNode" />
+              <item name="manifests" type="f94875db:AndroidManifestsGroupNode" />
+            </path>
+            <path>
+              <item name="Permissions" type="1abcf292:AndroidViewProjectNode" />
+              <item name="app" type="feadf853:AndroidModuleNode" />
+              <item name="kotlin+java" type="edd41e36:AndroidSourceTypeNode" />
+            </path>
+            <path>
+              <item name="Permissions" type="1abcf292:AndroidViewProjectNode" />
+              <item name="app" type="feadf853:AndroidModuleNode" />
+              <item name="kotlin+java" type="edd41e36:AndroidSourceTypeNode" />
+              <item name="dir{file:///Users/balbirsingh/AndroidStudioProjects/android_permission_manager/app/src/main/java/com/tksk/permission}" type="cbb59c9e:AndroidPsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="Permissions" type="1abcf292:AndroidViewProjectNode" />
+              <item name="app" type="feadf853:AndroidModuleNode" />
+              <item name="kotlin+java" type="edd41e36:AndroidSourceTypeNode" />
+              <item name="dir{file:///Users/balbirsingh/AndroidStudioProjects/android_permission_manager/app/src/main/java/com/tksk/permission}" type="cbb59c9e:AndroidPsiDirectoryNode" />
+              <item name="dir{file:///Users/balbirsingh/AndroidStudioProjects/android_permission_manager/app/src/main/java/com/tksk/permission/permission_manager}" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="Permissions" type="1abcf292:AndroidViewProjectNode" />
+              <item name="app" type="feadf853:AndroidModuleNode" />
+              <item name="res" type="d4f16f75:AndroidResFolderNode" />
+            </path>
+            <path>
+              <item name="Permissions" type="1abcf292:AndroidViewProjectNode" />
+              <item name="app" type="feadf853:AndroidModuleNode" />
+              <item name="res" type="d4f16f75:AndroidResFolderNode" />
+              <item name="values" type="ddeffd01:AndroidResFolderTypeNode" />
+            </path>
+          </expand>
+          <select />
+          <presentation>
+            <attributes />
+            <data iconPath="expui/toolwindows/project.svg" iconPlugin="com.intellij" isLeaf="false" text="Permissions" />
+            <item name="Permissions" type="1abcf292:AndroidViewProjectNode" />
+            <presentation>
+              <attributes />
+              <data iconPath="intui/icons/shell/filetree/android-module.svg" iconPlugin="org.jetbrains.android" isLeaf="false" text="app" />
+              <item name="app" type="feadf853:AndroidModuleNode" />
+              <presentation>
+                <attributes />
+                <data iconPath="expui/nodes/sourceRoot.svg" iconPlugin="com.intellij" isLeaf="false" text="manifests" />
+                <item name="manifests" type="f94875db:AndroidManifestsGroupNode" />
+                <presentation>
+                  <attributes>
+                    <map>
+                      <entry key="filePath" value="$PROJECT_DIR$/app/src/main/AndroidManifest.xml" />
+                    </map>
+                  </attributes>
+                  <data iconPath="intui/icons/shell/filetree/manifest-file.svg" iconPlugin="org.jetbrains.android" isLeaf="true" text="AndroidManifest.xml" />
+                  <item name="AndroidManifest.xml" type="7792704b:AndroidManifestFileNode" />
+                </presentation>
+              </presentation>
+              <presentation>
+                <attributes />
+                <data iconPath="expui/nodes/sourceRoot.svg" iconPlugin="com.intellij" isLeaf="false" text="kotlin+java" />
+                <item name="kotlin+java" type="edd41e36:AndroidSourceTypeNode" />
+                <presentation>
+                  <attributes>
+                    <map>
+                      <entry key="filePath" value="$PROJECT_DIR$/app/src/main/java/com/tksk/permission" />
+                    </map>
+                  </attributes>
+                  <data iconPath="expui/nodes/package.svg" iconPlugin="com.intellij" isLeaf="false" text="com.tksk.permission" />
+                  <item name="dir{file:///Users/balbirsingh/AndroidStudioProjects/android_permission_manager/app/src/main/java/com/tksk/permission}" type="cbb59c9e:AndroidPsiDirectoryNode" />
+                  <presentation>
+                    <attributes>
+                      <map>
+                        <entry key="filePath" value="$PROJECT_DIR$/app/src/main/java/com/tksk/permission/permission_manager" />
+                      </map>
+                    </attributes>
+                    <data iconPath="expui/nodes/package.svg" iconPlugin="com.intellij" isLeaf="false" text="permission_manager" />
+                    <item name="dir{file:///Users/balbirsingh/AndroidStudioProjects/android_permission_manager/app/src/main/java/com/tksk/permission/permission_manager}" type="462c0819:PsiDirectoryNode" />
+                    <presentation>
+                      <attributes>
+                        <map>
+                          <entry key="filePath" value="$PROJECT_DIR$/app/src/main/java/com/tksk/permission/permission_manager/extensions.kt" />
+                        </map>
+                      </attributes>
+                      <data iconPath="org/jetbrains/kotlin/idea/icons/expui/kotlin.svg" iconPlugin="org.jetbrains.kotlin" isLeaf="true" text="extensions.kt" />
+                      <item name="extensions.kt" type="24436e51:KtFileTreeNode" />
+                    </presentation>
+                    <presentation>
+                      <attributes>
+                        <map>
+                          <entry key="filePath" value="$PROJECT_DIR$/app/src/main/java/com/tksk/permission/permission_manager/PermissionConstants.kt" />
+                        </map>
+                      </attributes>
+                      <data iconPath="org/jetbrains/kotlin/idea/icons/expui/objectKotlin.svg" iconPlugin="org.jetbrains.kotlin" isLeaf="true" text="PermissionConstants" />
+                      <item name="PermissionConstants" type="2c5a2ef7:KtClassOrObjectTreeNode" />
+                    </presentation>
+                    <presentation>
+                      <attributes>
+                        <map>
+                          <entry key="filePath" value="$PROJECT_DIR$/app/src/main/java/com/tksk/permission/permission_manager/PermissionManager.kt" />
+                        </map>
+                      </attributes>
+                      <data iconPath="org/jetbrains/kotlin/idea/icons/expui/classKotlin.svg" iconPlugin="org.jetbrains.kotlin" isLeaf="true" text="PermissionManager" />
+                      <item name="PermissionManager" type="2c5a2ef7:KtClassOrObjectTreeNode" />
+                    </presentation>
+                    <presentation>
+                      <attributes>
+                        <map>
+                          <entry key="filePath" value="$PROJECT_DIR$/app/src/main/java/com/tksk/permission/permission_manager/Permissions.kt" />
+                        </map>
+                      </attributes>
+                      <data iconPath="org/jetbrains/kotlin/idea/icons/expui/classKotlin.svg" iconPlugin="org.jetbrains.kotlin" isLeaf="true" text="Permissions" />
+                      <item name="Permissions" type="2c5a2ef7:KtClassOrObjectTreeNode" />
+                    </presentation>
+                    <presentation>
+                      <attributes>
+                        <map>
+                          <entry key="filePath" value="$PROJECT_DIR$/app/src/main/java/com/tksk/permission/permission_manager/PermissionsPreferences.kt" />
+                        </map>
+                      </attributes>
+                      <data iconPath="org/jetbrains/kotlin/idea/icons/expui/objectKotlin.svg" iconPlugin="org.jetbrains.kotlin" isLeaf="true" text="PermissionsPreferences" />
+                      <item name="PermissionsPreferences" type="2c5a2ef7:KtClassOrObjectTreeNode" />
+                    </presentation>
+                  </presentation>
+                  <presentation>
+                    <attributes>
+                      <map>
+                        <entry key="filePath" value="$PROJECT_DIR$/app/src/main/java/com/tksk/permission/MainActivity.kt" />
+                      </map>
+                    </attributes>
+                    <data iconPath="org/jetbrains/kotlin/idea/icons/expui/classKotlin.svg" iconPlugin="org.jetbrains.kotlin" isLeaf="true" text="MainActivity" />
+                    <item name="MainActivity" type="2c5a2ef7:KtClassOrObjectTreeNode" />
+                  </presentation>
+                  <presentation>
+                    <attributes>
+                      <map>
+                        <entry key="filePath" value="$PROJECT_DIR$/app/src/main/java/com/tksk/permission/PermissionsApp.kt" />
+                      </map>
+                    </attributes>
+                    <data iconPath="org/jetbrains/kotlin/idea/icons/expui/classKotlin.svg" iconPlugin="org.jetbrains.kotlin" isLeaf="true" text="PermissionsApp" />
+                    <item name="PermissionsApp" type="2c5a2ef7:KtClassOrObjectTreeNode" />
+                  </presentation>
+                </presentation>
+                <presentation>
+                  <attributes>
+                    <map>
+                      <entry key="filePath" value="$PROJECT_DIR$/app/src/androidTest/java/com/tksk/permission" />
+                    </map>
+                  </attributes>
+                  <data iconPath="expui/nodes/package.svg" iconPlugin="com.intellij" isLeaf="false" text="com.tksk.permission" />
+                  <item name="dir{file:///Users/balbirsingh/AndroidStudioProjects/android_permission_manager/app/src/androidTest/java/com/tksk/permission}" type="cbb59c9e:AndroidPsiDirectoryNode" />
+                </presentation>
+                <presentation>
+                  <attributes>
+                    <map>
+                      <entry key="filePath" value="$PROJECT_DIR$/app/src/test/java/com/tksk/permission" />
+                    </map>
+                  </attributes>
+                  <data iconPath="expui/nodes/package.svg" iconPlugin="com.intellij" isLeaf="false" text="com.tksk.permission" />
+                  <item name="dir{file:///Users/balbirsingh/AndroidStudioProjects/android_permission_manager/app/src/test/java/com/tksk/permission}" type="cbb59c9e:AndroidPsiDirectoryNode" />
+                </presentation>
+              </presentation>
+              <presentation>
+                <attributes />
+                <data iconPath="expui/nodes/generatedSource.svg" iconPlugin="com.intellij" isLeaf="false" text="java (generated)" />
+                <item name="java (generated)" type="edd41e36:AndroidSourceTypeNode" />
+              </presentation>
+              <presentation>
+                <attributes />
+                <data iconPath="expui/nodes/resourcesRoot.svg" iconPlugin="com.intellij" isLeaf="false" text="res" />
+                <item name="res" type="d4f16f75:AndroidResFolderNode" />
+                <presentation>
+                  <attributes />
+                  <data iconPath="expui/nodes/package.svg" iconPlugin="com.intellij" isLeaf="false" text="drawable" />
+                  <item name="drawable" type="ddeffd01:AndroidResFolderTypeNode" />
+                </presentation>
+                <presentation>
+                  <attributes />
+                  <data iconPath="expui/nodes/package.svg" iconPlugin="com.intellij" isLeaf="false" text="layout" />
+                  <item name="layout" type="ddeffd01:AndroidResFolderTypeNode" />
+                </presentation>
+                <presentation>
+                  <attributes />
+                  <data iconPath="expui/nodes/package.svg" iconPlugin="com.intellij" isLeaf="false" text="mipmap" />
+                  <item name="mipmap" type="ddeffd01:AndroidResFolderTypeNode" />
+                </presentation>
+                <presentation>
+                  <attributes />
+                  <data iconPath="expui/nodes/package.svg" iconPlugin="com.intellij" isLeaf="false" text="values" />
+                  <item name="values" type="ddeffd01:AndroidResFolderTypeNode" />
+                  <presentation>
+                    <attributes>
+                      <map>
+                        <entry key="filePath" value="$PROJECT_DIR$/app/src/main/res/values/colors.xml" />
+                      </map>
+                    </attributes>
+                    <data iconPath="expui/fileTypes/xml.svg" iconPlugin="com.intellij" isLeaf="true" text="colors.xml" />
+                    <item name="colors.xml" type="49fa4d93:AndroidResFileNode" />
+                  </presentation>
+                  <presentation>
+                    <attributes>
+                      <map>
+                        <entry key="filePath" value="$PROJECT_DIR$/app/src/main/res/values/strings.xml" />
+                      </map>
+                    </attributes>
+                    <data iconPath="expui/fileTypes/xml.svg" iconPlugin="com.intellij" isLeaf="true" text="strings.xml" />
+                    <item name="strings.xml" type="49fa4d93:AndroidResFileNode" />
+                  </presentation>
+                  <presentation>
+                    <attributes />
+                    <data iconPath="expui/nodes/package.svg" iconPlugin="com.intellij" isLeaf="false" text="themes" />
+                    <item name="themes" type="c431d0b8:AndroidResGroupNode" />
+                  </presentation>
+                </presentation>
+                <presentation>
+                  <attributes />
+                  <data iconPath="expui/nodes/package.svg" iconPlugin="com.intellij" isLeaf="false" text="xml" />
+                  <item name="xml" type="ddeffd01:AndroidResFolderTypeNode" />
+                </presentation>
+              </presentation>
+              <presentation>
+                <attributes />
+                <data iconPath="expui/nodes/resourcesRoot.svg" iconPlugin="com.intellij" isLeaf="true" text="res (generated)" />
+                <item name="res (generated)" type="d4f16f75:AndroidResFolderNode" />
+              </presentation>
+            </presentation>
+            <presentation>
+              <attributes />
+              <data iconPath="icons/expui/gradle.svg" iconPlugin="com.intellij.gradle" isLeaf="false" text="Gradle Scripts" />
+              <item name="Gradle Scripts" type="ae0cef3a:AndroidBuildScriptsGroupNode" />
+            </presentation>
+          </presentation>
+        </subPane>
+      </pane>
+    </panes>
+  </component>
+  <component name="ReaderModeSettings">
+    <option name="enableVisualFormatting" value="false" />
+  </component>
+  <component name="RunConfigurationStartHistory">
+    <history>
+      <element setting="Android App.app" />
+    </history>
+  </component>
+  <component name="TerminalArrangementManager">
+    <option name="myTabStates">
+      <TerminalTabState tabName="Local" currentWorkingDirectory="$PROJECT_DIR$">
+        <shellCommand>
+          <arg value="/bin/zsh" />
+          <arg value="--login" />
+          <arg value="-i" />
+        </shellCommand>
+      </TerminalTabState>
+    </option>
+  </component>
+  <component name="ToolWindowManager">
+    <layoutV2>
+      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.27604166" />
+      <window_info id="Commit" order="1" weight="0.20520833" />
+      <window_info id="Resources Explorer" order="2" weight="0.25" />
+      <window_info id="Welcome to GitHub Copilot" order="3" />
+      <window_info anchor="bottom" id="Version Control" order="0" />
+      <window_info anchor="bottom" id="Terminal" order="1" weight="0.20356703" />
+      <window_info anchor="bottom" id="Problems" order="2" />
+      <window_info anchor="bottom" id="Problems View" order="3" />
+      <window_info anchor="bottom" id="Logcat" order="4" />
+      <window_info anchor="bottom" id="App Quality Insights" order="5" />
+      <window_info anchor="bottom" id="Run" order="6" show_stripe_button="false" />
+      <window_info anchor="bottom" id="Build" order="7" visible="true" weight="0.19840294" />
+      <window_info anchor="bottom" id="Debug" order="8" show_stripe_button="false" weight="0.18634686" />
+      <window_info anchor="bottom" id="Upgrade Assistant" order="8" weight="0.2503075" />
+      <window_info anchor="right" content_ui="combo" id="Notifications" order="0" weight="0.25" />
+      <window_info anchor="right" id="Gradle" order="1" weight="0.25034723" />
+      <window_info anchor="right" id="Device Manager" order="2" weight="0.25" />
+      <window_info anchor="right" id="Device Manager 2" order="3" weight="0.26979166" />
+      <window_info anchor="right" id="Running Devices" order="4" visible="true" weight="0.14965278" />
+      <window_info anchor="right" id="StudioBot" order="5" show_stripe_button="false" weight="0.25034723" />
+      <window_info anchor="right" id="Key Promoter X" order="6" show_stripe_button="false" />
+      <window_info anchor="right" id="github.copilotToolWindow" order="7" show_stripe_button="false" />
+      <window_info anchor="right" id="Json Helper" order="8" weight="0.25034723" />
+      <window_info anchor="right" id="GitHub Copilot Chat" order="9" show_stripe_button="false" weight="0.25034723" />
+      <window_info anchor="right" id="Assistant" order="10" weight="0.33020833" />
+      <unified_weights bottom="0.18634686" left="0.27604166" right="0.14965278" />
+    </layoutV2>
+    <recentWindows>
+      <value>Project</value>
+      <value>Debug</value>
+      <value>Running Devices</value>
+      <value>Device Manager 2</value>
+      <value>Upgrade Assistant</value>
+      <value>Terminal</value>
+      <value>Commit</value>
+      <value>Assistant</value>
+      <value>Gradle</value>
+      <value>StudioBot</value>
+      <value>GitHub Copilot Chat</value>
+      <value>Json Helper</value>
+      <value>Build</value>
+    </recentWindows>
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="245" y="167" key="#PSD" timestamp="1729945665208">
+      <screen x="0" y="25" width="1440" height="814" />
+    </state>
+    <state x="245" y="167" key="#PSD/0.25.1440.814@0.25.1440.814" timestamp="1729945665208" />
+    <state x="491" y="180" key="AndroidProcessChooserDialog" timestamp="1731569845191">
+      <screen x="0" y="25" width="1440" height="814" />
+    </state>
+    <state x="491" y="180" key="AndroidProcessChooserDialog/0.25.1440.814@0.25.1440.814" timestamp="1731569845191" />
+    <state width="608" height="123" key="DebuggerActiveHint" timestamp="1731569943214">
+      <screen x="0" y="25" width="1440" height="814" />
+    </state>
+    <state width="608" height="123" key="DebuggerActiveHint/0.25.1440.814@0.25.1440.814" timestamp="1731569943214" />
+    <state width="1374" height="118" key="GridCell.Tab.0.bottom" timestamp="1731603541348">
+      <screen x="0" y="25" width="1440" height="814" />
+    </state>
+    <state width="1374" height="118" key="GridCell.Tab.0.bottom/0.25.1440.814@0.25.1440.814" timestamp="1731603541348" />
+    <state width="1374" height="118" key="GridCell.Tab.0.center" timestamp="1731603541348">
+      <screen x="0" y="25" width="1440" height="814" />
+    </state>
+    <state width="1374" height="118" key="GridCell.Tab.0.center/0.25.1440.814@0.25.1440.814" timestamp="1731603541348" />
+    <state width="1374" height="118" key="GridCell.Tab.0.left" timestamp="1731603541348">
+      <screen x="0" y="25" width="1440" height="814" />
+    </state>
+    <state width="1374" height="118" key="GridCell.Tab.0.left/0.25.1440.814@0.25.1440.814" timestamp="1731603541348" />
+    <state width="1374" height="118" key="GridCell.Tab.0.right" timestamp="1731603541348">
+      <screen x="0" y="25" width="1440" height="814" />
+    </state>
+    <state width="1374" height="118" key="GridCell.Tab.0.right/0.25.1440.814@0.25.1440.814" timestamp="1731603541348" />
+    <state x="229" y="76" key="SettingsEditor" timestamp="1729945615568">
+      <screen x="0" y="25" width="1440" height="814" />
+    </state>
+    <state x="229" y="76" key="SettingsEditor/0.25.1440.814@0.25.1440.814" timestamp="1729945615568" />
+    <state x="320" y="168" key="Vcs.Push.Dialog.v2" timestamp="1729962860815">
+      <screen x="0" y="25" width="1440" height="814" />
+    </state>
+    <state x="320" y="168" key="Vcs.Push.Dialog.v2/0.25.1440.814@0.25.1440.814" timestamp="1729962860815" />
+    <state width="720" height="406" key="XDebugger.FullValuePopup" timestamp="1731563810201">
+      <screen x="0" y="25" width="1440" height="814" />
+    </state>
+    <state width="720" height="406" key="XDebugger.FullValuePopup/0.25.1440.814@0.25.1440.814" timestamp="1731563810201" />
+    <state x="483" y="267" key="com.developerphil.adbidea.ui.DeviceChooserDialog" timestamp="1731569739176">
+      <screen x="0" y="25" width="1440" height="814" />
+    </state>
+    <state x="483" y="267" key="com.developerphil.adbidea.ui.DeviceChooserDialog/0.25.1440.814@0.25.1440.814" timestamp="1731569739176" />
+    <state x="249" y="115" width="643" height="492" key="find.popup" timestamp="1729945091915">
+      <screen x="0" y="25" width="1440" height="814" />
+    </state>
+    <state x="249" y="115" width="643" height="492" key="find.popup/0.25.1440.814@0.25.1440.814" timestamp="1729945091915" />
+    <state x="385" y="160" width="694" height="696" key="search.everywhere.popup" timestamp="1731586375959">
+      <screen x="0" y="25" width="1440" height="814" />
+    </state>
+    <state x="385" y="160" width="694" height="696" key="search.everywhere.popup/0.25.1440.814@0.25.1440.814" timestamp="1731586375959" />
+  </component>
+  <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.properties">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/README.md">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/java/com/tksk/permission/permission_manager/extensions.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="286">
+            <caret line="13" column="5" selection-start-line="13" selection-start-column="5" selection-end-line="13" selection-end-column="5" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.activity/activity/1.8.0/d56176e5b2b55654d898039f3c3685cc9c221af7/activity-1.8.0-sources.jar!/androidx/activity/result/ActivityResultLauncher.java">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="109">
+            <caret line="45" column="16" selection-start-line="45" selection-start-column="16" selection-end-line="45" selection-end-column="16" />
+            <folding>
+              <element signature="e#1640#1641#0" expanded="true" />
+              <element signature="e#1675#1676#0" expanded="true" />
+            </folding>
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/1.9.20/e986a95d49898518c4e736748455e3eacddb2e7e/kotlin-stdlib-1.9.20-sources.jar!/jvmMain/kotlin/collections/ArraysJVM.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="58">
+            <caret line="34" column="51" selection-start-line="34" selection-start-column="51" selection-end-line="34" selection-end-column="51" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/java/com/tksk/permission/PermissionsApp.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state>
+            <caret column="27" lean-forward="true" selection-start-column="27" selection-end-column="27" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="jar://$USER_HOME$/Library/Android/sdk/platforms/android-34/android.jar!/android/Manifest.class">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="167">
+          <caret line="277" column="35" selection-start-line="277" selection-start-column="35" selection-end-line="277" selection-end-column="35" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/1.9.20/e986a95d49898518c4e736748455e3eacddb2e7e/kotlin-stdlib-1.9.20-sources.jar!/jvmMain/kotlin/Collections.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state>
+            <caret line="361" column="19" selection-start-line="361" selection-start-column="19" selection-end-line="361" selection-end-column="19" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/1.9.20/e986a95d49898518c4e736748455e3eacddb2e7e/kotlin-stdlib-1.9.20-sources.jar!/commonMain/kotlin/collections/MutableCollections.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="185">
+            <caret line="137" column="39" selection-start-line="137" selection-start-column="39" selection-end-line="137" selection-end-column="39" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/AndroidManifest.xml">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="360">
+          <caret line="14" column="77" selection-start-line="14" selection-start-column="77" selection-end-line="14" selection-end-column="77" />
+        </state>
+      </provider>
+      <provider editor-type-id="android-manifest" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/java/com/tksk/permission/MainActivity.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="315">
+            <caret line="29" column="25" lean-forward="true" selection-start-line="29" selection-start-column="25" selection-end-line="29" selection-end-column="25" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/java/com/tksk/permission/permission_manager/Permissions.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="-2777">
+            <caret line="14" column="45" selection-start-line="14" selection-start-column="45" selection-end-line="14" selection-end-column="45" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/1.9.20/e986a95d49898518c4e736748455e3eacddb2e7e/kotlin-stdlib-1.9.20-sources.jar!/commonMain/generated/_Arrays.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="139">
+            <caret line="9224" column="38" selection-start-line="9224" selection-start-column="38" selection-end-line="9224" selection-end-column="38" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$USER_HOME$/Library/Android/sdk/sources/android-34/android/app/Activity.java">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="194">
+            <caret line="5529" column="19" selection-start-line="5529" selection-start-column="19" selection-end-line="5529" selection-end-column="19" />
+            <folding>
+              <element signature="e#238952#239519#0" expanded="true" />
+            </folding>
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/java/com/tksk/permission/permission_manager/PermissionManager.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="6942">
+            <caret line="306" column="21" lean-forward="true" selection-end-line="311" selection-end-column="1" />
+            <folding>
+              <element signature="e#49#848#0" expanded="true" />
+              <element signature="e#2725#3983#0" />
+              <element signature="e#4067#4111#0" expanded="true" />
+              <element signature="e#4466#4522#0" />
+              <element signature="e#4612#4772#0" />
+              <element signature="e#4702#4744#0" expanded="true" />
+              <element signature="e#4837#4911#0" />
+              <element signature="e#4997#5079#0" />
+              <element signature="e#6745#6798#0" expanded="true" />
+              <element signature="e#6865#6992#0" expanded="true" />
+              <element signature="e#7071#7102#1" expanded="true" />
+              <element signature="e#7223#7260#1" expanded="true" />
+              <element signature="e#7475#7528#1" expanded="true" />
+              <element signature="e#7603#7687#0" expanded="true" />
+              <element signature="e#7791#7822#1" expanded="true" />
+              <element signature="e#7943#7986#1" expanded="true" />
+              <element signature="e#11866#11903#0" expanded="true" />
+              <element signature="e#11940#11971#0" expanded="true" />
+              <element signature="e#12066#12100#0" expanded="true" />
+              <element signature="e#12185#12221#0" expanded="true" />
+              <element signature="e#12316#12358#0" expanded="true" />
+            </folding>
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/res/values/strings.xml">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="234">
+          <caret line="9" column="54" selection-start-line="9" selection-end-line="10" />
+        </state>
+      </provider>
+    </entry>
+  </component>
+</project>

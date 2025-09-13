@@ -1,0 +1,247 @@
+<application>
+  <component name="AcceptanceRateFactors">
+    <option name="lastSelectionTime" value="1757473079007" />
+    <option name="lastShowUpTime" value="1757513662168" />
+    <selectionCounts>
+      <entry key="1" value="1.3133194228560114" />
+      <entry key="24" value="2.917881002158226" />
+      <entry key="168" value="39.52863917664747" />
+    </selectionCounts>
+    <showUpCounts>
+      <entry key="1" value="1.0232038783730064" />
+      <entry key="24" value="18.22732693246974" />
+      <entry key="168" value="162.8828063620598" />
+    </showUpCounts>
+  </component>
+  <component name="CompletionFinishedType">
+    <dailyDataMap>
+      <entry key="2025-08-29">
+        <DailyData>
+          <option name="explicitCancel" value="8" />
+          <option name="invalidated" value="3" />
+          <option name="other" value="8" />
+          <option name="selected" value="7" />
+        </DailyData>
+      </entry>
+      <entry key="2025-08-30">
+        <DailyData>
+          <option name="explicitCancel" value="3" />
+          <option name="other" value="1" />
+        </DailyData>
+      </entry>
+      <entry key="2025-08-31">
+        <DailyData>
+          <option name="explicitCancel" value="2" />
+          <option name="invalidated" value="3" />
+          <option name="other" value="1" />
+          <option name="selected" value="5" />
+        </DailyData>
+      </entry>
+      <entry key="2025-09-02">
+        <DailyData>
+          <option name="explicitCancel" value="8" />
+          <option name="invalidated" value="10" />
+          <option name="other" value="6" />
+          <option name="selected" value="6" />
+        </DailyData>
+      </entry>
+      <entry key="2025-09-03">
+        <DailyData>
+          <option name="explicitCancel" value="11" />
+          <option name="invalidated" value="15" />
+          <option name="other" value="10" />
+          <option name="selected" value="21" />
+        </DailyData>
+      </entry>
+      <entry key="2025-09-04">
+        <DailyData>
+          <option name="explicitCancel" value="8" />
+          <option name="invalidated" value="10" />
+          <option name="other" value="10" />
+          <option name="selected" value="5" />
+        </DailyData>
+      </entry>
+      <entry key="2025-09-05">
+        <DailyData>
+          <option name="explicitCancel" value="3" />
+          <option name="invalidated" value="9" />
+          <option name="other" value="18" />
+          <option name="selected" value="5" />
+        </DailyData>
+      </entry>
+      <entry key="2025-09-06">
+        <DailyData>
+          <option name="explicitCancel" value="8" />
+          <option name="invalidated" value="5" />
+          <option name="other" value="4" />
+          <option name="selected" value="5" />
+        </DailyData>
+      </entry>
+      <entry key="2025-09-07">
+        <DailyData>
+          <option name="explicitCancel" value="1" />
+          <option name="other" value="1" />
+          <option name="selected" value="1" />
+        </DailyData>
+      </entry>
+      <entry key="2025-09-10">
+        <DailyData>
+          <option name="explicitCancel" value="2" />
+          <option name="invalidated" value="4" />
+          <option name="other" value="12" />
+          <option name="selected" value="2" />
+        </DailyData>
+      </entry>
+    </dailyDataMap>
+  </component>
+  <component name="PrefixLength">
+    <dailyDataMap>
+      <entry key="2025-08-28">
+        <DailyData>
+          <prefixLengths>
+            <entry key="3" value="1" />
+          </prefixLengths>
+        </DailyData>
+      </entry>
+      <entry key="2025-08-29">
+        <DailyData>
+          <prefixLengths>
+            <entry key="1" value="5" />
+            <entry key="21" value="1" />
+            <entry key="29" value="1" />
+          </prefixLengths>
+        </DailyData>
+      </entry>
+      <entry key="2025-08-31">
+        <DailyData>
+          <prefixLengths>
+            <entry key="1" value="4" />
+            <entry key="2" value="1" />
+          </prefixLengths>
+        </DailyData>
+      </entry>
+      <entry key="2025-09-02">
+        <DailyData>
+          <prefixLengths>
+            <entry key="1" value="3" />
+            <entry key="2" value="1" />
+            <entry key="3" value="1" />
+            <entry key="13" value="1" />
+          </prefixLengths>
+        </DailyData>
+      </entry>
+      <entry key="2025-09-03">
+        <DailyData>
+          <prefixLengths>
+            <entry key="1" value="18" />
+            <entry key="5" value="1" />
+            <entry key="14" value="1" />
+            <entry key="27" value="1" />
+          </prefixLengths>
+        </DailyData>
+      </entry>
+      <entry key="2025-09-04">
+        <DailyData>
+          <prefixLengths>
+            <entry key="1" value="5" />
+          </prefixLengths>
+        </DailyData>
+      </entry>
+      <entry key="2025-09-05">
+        <DailyData>
+          <prefixLengths>
+            <entry key="1" value="5" />
+          </prefixLengths>
+        </DailyData>
+      </entry>
+      <entry key="2025-09-06">
+        <DailyData>
+          <prefixLengths>
+            <entry key="1" value="3" />
+            <entry key="9" value="1" />
+            <entry key="13" value="1" />
+          </prefixLengths>
+        </DailyData>
+      </entry>
+      <entry key="2025-09-07">
+        <DailyData>
+          <prefixLengths>
+            <entry key="1" value="1" />
+          </prefixLengths>
+        </DailyData>
+      </entry>
+      <entry key="2025-09-10">
+        <DailyData>
+          <prefixLengths>
+            <entry key="1" value="1" />
+            <entry key="6" value="1" />
+          </prefixLengths>
+        </DailyData>
+      </entry>
+    </dailyDataMap>
+  </component>
+  <component name="TimeBetweenTyping">
+    <dailyDataMap>
+      <entry key="2025-08-31">
+        <DailyData>
+          <option name="count" value="212" />
+          <option name="totalTime" value="293520" />
+        </DailyData>
+      </entry>
+      <entry key="2025-09-02">
+        <DailyData>
+          <option name="count" value="730" />
+          <option name="totalTime" value="867250" />
+        </DailyData>
+      </entry>
+      <entry key="2025-09-03">
+        <DailyData>
+          <option name="count" value="989" />
+          <option name="totalTime" value="1322904" />
+        </DailyData>
+      </entry>
+      <entry key="2025-09-04">
+        <DailyData>
+          <option name="count" value="772" />
+          <option name="totalTime" value="1183181" />
+        </DailyData>
+      </entry>
+      <entry key="2025-09-05">
+        <DailyData>
+          <option name="count" value="284" />
+          <option name="totalTime" value="264230" />
+        </DailyData>
+      </entry>
+      <entry key="2025-09-06">
+        <DailyData>
+          <option name="count" value="683" />
+          <option name="totalTime" value="925153" />
+        </DailyData>
+      </entry>
+      <entry key="2025-09-07">
+        <DailyData>
+          <option name="count" value="158" />
+          <option name="totalTime" value="178262" />
+        </DailyData>
+      </entry>
+      <entry key="2025-09-09">
+        <DailyData>
+          <option name="count" value="11" />
+          <option name="totalTime" value="36303" />
+        </DailyData>
+      </entry>
+      <entry key="2025-09-10">
+        <DailyData>
+          <option name="count" value="327" />
+          <option name="totalTime" value="544393" />
+        </DailyData>
+      </entry>
+      <entry key="2025-09-11">
+        <DailyData>
+          <option name="count" value="76" />
+          <option name="totalTime" value="111794" />
+        </DailyData>
+      </entry>
+    </dailyDataMap>
+  </component>
+</application>

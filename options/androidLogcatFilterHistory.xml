@@ -1,0 +1,29 @@
+<application>
+  <component name="AndroidLogcatFilterHistory">
+    <option name="mostRecentlyUsed" value="NavDestinationTag" />
+    <option name="nonFavorites">
+      <list>
+        <option value="NavDestinationTag" />
+        <option value="package:mine level:error " />
+        <option value="PermissionHandlerTAG" />
+        <option value="package:com.myfirstjetpackcompose" />
+        <option value="package:com.PermissionHandlerTAG" />
+        <option value="COUNTRY_LIST_TAG" />
+        <option value="SignUpFormViewModel" />
+        <option value="AppLogger" />
+        <option value="package:com.example.demoactivity" />
+        <option value="AB" />
+        <option value="FLOW_TESTING_TAG" />
+        <option value="package:mine " />
+        <option value="OneTimeLog" />
+        <option value="startOffset" />
+        <option value="package:mine level:verbose  Crashlytics" />
+        <option value="package:mine level:verbose " />
+        <option value="FirebaseCrashlytics" />
+        <option value="VIEWMODEL_TAG" />
+        <option value=" fun printData() {     val id = savedStateHandle[&quot;id&quot;] ?: &quot;&quot;     val name = savedStateHandle[&quot;name&quot;] ?: &quot;&quot;     Timber.tag(VIEWMODEL_TAG).d(&quot;id==$id&quot;)     Timber.tag(VIEWMODEL_TAG).d(&quot;name==$name&quot;) }" />
+        <option value="ARGUEMNT_TRACKING" />
+      </list>
+    </option>
+  </component>
+</application>

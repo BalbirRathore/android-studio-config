@@ -1,0 +1,544 @@
+<project version="4">
+  <component name="BookmarksManager">
+    <option name="groups">
+      <GroupState>
+        <option name="name" value="RoomchckerNew" />
+      </GroupState>
+    </option>
+  </component>
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="app/src/main/res/layout/item_detail.xml" value="0.5075239398084815" />
+      </map>
+    </option>
+  </component>
+  <component name="FileEditorManager">
+    <leaf SIDE_TABS_SIZE_LIMIT_KEY="-1">
+      <file current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/app/build.gradle">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="44">
+              <caret line="2" column="27" selection-start-line="2" selection-start-column="27" selection-end-line="2" selection-end-column="27" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/app/src/main/java/com/Main/roomchecker/ui/activity/MenuInterface.java">
+          <provider selected="true" editor-type-id="android-source-code">
+            <state>
+              <editor-state relative-caret-position="176">
+                <caret line="8" column="17" selection-start-line="8" selection-start-column="17" selection-end-line="8" selection-end-column="17" />
+              </editor-state>
+              <multi-preview-state selected="">
+                <representations>
+                  <list />
+                </representations>
+              </multi-preview-state>
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/app/src/main/java/com/Main/roomchecker/ui/activity/MainActivity.java">
+          <provider selected="true" editor-type-id="android-source-code">
+            <state>
+              <editor-state relative-caret-position="1804">
+                <caret line="421" column="48" selection-start-line="421" selection-start-column="48" selection-end-line="421" selection-end-column="48" />
+              </editor-state>
+              <multi-preview-state selected="">
+                <representations>
+                  <list />
+                </representations>
+              </multi-preview-state>
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/app/src/main/java/com/Main/roomchecker/ui/fragment/ItemDetailFragment.java">
+          <provider selected="true" editor-type-id="android-source-code">
+            <state>
+              <editor-state relative-caret-position="198">
+                <caret line="77" column="18" selection-start-line="77" selection-start-column="18" selection-end-line="77" selection-end-column="18" />
+              </editor-state>
+              <multi-preview-state selected="">
+                <representations>
+                  <list />
+                </representations>
+              </multi-preview-state>
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file>
+        <entry file="file://$PROJECT_DIR$/local.properties">
+          <provider selected="true" editor-type-id="text-editor" />
+        </entry>
+      </file>
+      <file current-in-tab="false">
+        <entry file="file://$USER_HOME$/Library/Android/sdk/sources/android-33/android/view/View.java">
+          <provider selected="true" editor-type-id="android-source-code">
+            <state selected-layout="SHOW_EDITOR">
+              <editor-state relative-caret-position="57429">
+                <caret line="7292" column="16" selection-start-line="7292" selection-start-column="16" selection-end-line="7292" selection-end-column="16" />
+              </editor-state>
+              <multi-preview-state selected="Custom views">
+                <representations>
+                  <list />
+                </representations>
+              </multi-preview-state>
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/gradlew">
+          <provider selected="true" editor-type-id="text-editor" />
+        </entry>
+      </file>
+      <file current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/settings.gradle">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="88">
+              <caret line="4" column="28" selection-start-line="4" selection-start-column="28" selection-end-line="4" selection-end-column="28" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/build.gradle">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="88">
+              <caret line="4" selection-start-line="4" selection-end-line="4" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+    </leaf>
+  </component>
+  <component name="FileTypeUsageLocalSummary">
+    <fileType name="CLASS">
+      <summary usageCount="1" lastUsed="1702809633234" />
+    </fileType>
+    <fileType name="GitIgnore file">
+      <summary usageCount="2" lastUsed="1702983925826" />
+    </fileType>
+    <fileType name="Gradle">
+      <summary usageCount="27" lastUsed="1707231545920" />
+    </fileType>
+    <fileType name="JAVA">
+      <summary usageCount="33" lastUsed="1707231545873" />
+    </fileType>
+    <fileType name="Kotlin">
+      <summary usageCount="2" lastUsed="1702805957647" />
+    </fileType>
+    <fileType name="Properties">
+      <summary usageCount="16" lastUsed="1707231545837" />
+    </fileType>
+    <fileType name="Shell Script">
+      <summary usageCount="6" lastUsed="1707231545880" />
+    </fileType>
+    <fileType name="XML">
+      <summary usageCount="6" lastUsed="1703129275012" />
+    </fileType>
+  </component>
+  <component name="FindInProjectRecents">
+    <findStrings>
+      <find>onClick</find>
+      <find>gallery</find>
+    </findStrings>
+  </component>
+  <component name="IdeDocumentHistory">
+    <changedPaths>
+      <option value="$PROJECT_DIR$/app/src/main/java/com/Main/roomchecker/ui/fragment/OpenIssuesFragment.java" />
+      <option value="$PROJECT_DIR$/app/src/main/AndroidManifest.xml" />
+      <option value="$PROJECT_DIR$/app/src/main/java/com/Main/roomchecker/ui/fragment/InspectedRoomsFragment.java" />
+      <option value="$PROJECT_DIR$/app/src/main/java/com/Main/roomchecker/application/RoomCheckerApplication.java" />
+      <option value="$PROJECT_DIR$/.gitignore" />
+      <option value="$PROJECT_DIR$/settings.gradle" />
+      <option value="$PROJECT_DIR$/build.gradle" />
+      <option value="$PROJECT_DIR$/app/build.gradle" />
+      <option value="$PROJECT_DIR$/app/src/main/java/com/Main/roomchecker/ui/activity/MainActivity.java" />
+    </changedPaths>
+  </component>
+  <component name="IgnoredFileRootStore">
+    <option name="generatedRoots">
+      <set>
+        <option value="$PROJECT_DIR$/.idea" />
+      </set>
+    </option>
+  </component>
+  <component name="LanguageUsageStatistics">
+    <language id="GitIgnore">
+      <summary usageCount="2" lastUsage="1702983925826" />
+    </language>
+    <language id="Groovy">
+      <summary usageCount="27" lastUsage="1707231545920" />
+    </language>
+    <language id="JAVA">
+      <summary usageCount="33" lastUsage="1707231545873" />
+    </language>
+    <language id="Properties">
+      <summary usageCount="16" lastUsage="1707231545837" />
+    </language>
+    <language id="Shell Script">
+      <summary usageCount="6" lastUsage="1707231545880" />
+    </language>
+    <language id="XML">
+      <summary usageCount="6" lastUsage="1703129275012" />
+    </language>
+    <language id="kotlin">
+      <summary usageCount="2" lastUsage="1702805957647" />
+    </language>
+  </component>
+  <component name="ProjectView">
+    <navigator currentView="ProjectPane" proportions="" version="1" />
+    <panes>
+      <pane id="ProjectPane">
+        <subPane>
+          <expand>
+            <path>
+              <item name="RoomchckerNew" type="b2602c69:ProjectViewProjectNode" />
+              <item name="dir{file:///Users/balbirsingh/AndroidStudioProjects/RoomchckerNew}" type="8a07ba80:GradleTreeStructureProvider$GradleModuleDirectoryNode" />
+            </path>
+          </expand>
+          <select />
+        </subPane>
+      </pane>
+      <pane id="AndroidView" />
+      <pane id="PackagesPane" />
+      <pane id="Scope" />
+    </panes>
+  </component>
+  <component name="RunConfigurationStartHistory">
+    <history>
+      <element setting="Android App.app" />
+    </history>
+  </component>
+  <component name="SplittingTabsState">
+    <tool-windows>
+      <tool-window id="Logcat" selected-tab="0">
+        <tabs>
+          <tab name="Logcat">
+            <content>
+              <panel>{'device':{'deviceId':'Nexus_6_API_30','name':'Nexus 6 API 30','serialNumber':'emulator-5554','isOnline':false,'release':'11','sdk':30,'model':'','isEmulator':true},'formattingConfig':{'preset':'STANDARD'},'filter':'package:mine ','filterMatchCase':false,'isSoftWrap':false}</panel>
+            </content>
+          </tab>
+        </tabs>
+      </tool-window>
+    </tool-windows>
+  </component>
+  <component name="TerminalArrangementManager">
+    <option name="myTabStates">
+      <TerminalTabState tabName="Local" currentWorkingDirectory="$PROJECT_DIR$">
+        <shellCommand>
+          <arg value="/bin/zsh" />
+          <arg value="--login" />
+          <arg value="-i" />
+        </shellCommand>
+      </TerminalTabState>
+    </option>
+  </component>
+  <component name="ToolWindowManager">
+    <editor active="true" />
+    <layoutV2>
+      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.14409722" />
+      <window_info id="Commit" order="1" weight="0.25" />
+      <window_info id="Resources Explorer" order="2" weight="0.25" />
+      <window_info id="Welcome to GitHub Copilot" order="2" show_stripe_button="false" />
+      <window_info anchor="bottom" id="Version Control" order="0" />
+      <window_info active="true" anchor="bottom" id="Terminal" order="1" visible="true" weight="0.24503723" />
+      <window_info anchor="bottom" id="App Quality Insights" order="2" />
+      <window_info anchor="bottom" id="Problems View" order="3" weight="0.29218364" />
+      <window_info anchor="bottom" id="Logcat" order="4" weight="0.25868487" />
+      <window_info anchor="bottom" id="Run" order="5" show_stripe_button="false" weight="0.37903225" />
+      <window_info anchor="bottom" id="Build" order="6" weight="0.29218364" />
+      <window_info anchor="bottom" id="Upgrade Assistant" order="7" weight="0.31079406" />
+      <window_info anchor="right" id="Layout Validation" show_stripe_button="false" />
+      <window_info anchor="right" content_ui="combo" id="Notifications" order="0" weight="0.25" />
+      <window_info anchor="right" id="Gradle" order="1" weight="0.25" />
+      <window_info anchor="right" id="Device Manager" order="2" weight="0.25" />
+      <window_info anchor="right" id="Device Manager 2" order="3" weight="0.25" />
+      <window_info anchor="right" id="Json Helper" order="4" show_stripe_button="false" />
+      <window_info anchor="right" id="github.copilotToolWindow" order="5" show_stripe_button="false" />
+      <window_info anchor="right" id="GitHub Copilot Chat" order="5" show_stripe_button="false" />
+      <window_info anchor="right" id="Compose Hammer" order="5" show_stripe_button="false" />
+      <window_info anchor="right" id="Running Devices" order="5" visible="true" weight="0.15590277" />
+      <unified_weights bottom="0.24503723" left="0.14409722" right="0.15590277" />
+    </layoutV2>
+    <recentWindows>
+      <value>Terminal</value>
+      <value>Project</value>
+      <value>Run</value>
+      <value>Running Devices</value>
+      <value>Build</value>
+      <value>Problems View</value>
+      <value>Logcat</value>
+      <value>Upgrade Assistant</value>
+    </recentWindows>
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="392" y="208" key="#com.intellij.fileTypes.FileTypeChooser" timestamp="1702811304072">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state x="392" y="208" key="#com.intellij.fileTypes.FileTypeChooser/0.25.1440.806@0.25.1440.806" timestamp="1702811304072" />
+    <state x="527" y="121" key="#com.intellij.ide.util.MemberChooser" timestamp="1702984338477">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state x="527" y="121" key="#com.intellij.ide.util.MemberChooser/0.25.1440.806@0.25.1440.806" timestamp="1702984338477" />
+    <state x="481" y="209" key="AndroidCreateXmlResourceDialog" timestamp="1702809780598">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state x="481" y="209" key="AndroidCreateXmlResourceDialog/0.25.1440.806@0.25.1440.806" timestamp="1702809780598" />
+    <state width="1358" height="263" key="GridCell.Tab.0.bottom" timestamp="1703167024219">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state width="1358" height="263" key="GridCell.Tab.0.bottom/0.25.1440.806@0.25.1440.806" timestamp="1703167024219" />
+    <state width="1358" height="263" key="GridCell.Tab.0.center" timestamp="1703167024219">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state width="1358" height="263" key="GridCell.Tab.0.center/0.25.1440.806@0.25.1440.806" timestamp="1703167024219" />
+    <state width="1358" height="263" key="GridCell.Tab.0.left" timestamp="1703167024219">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state width="1358" height="263" key="GridCell.Tab.0.left/0.25.1440.806@0.25.1440.806" timestamp="1703167024219" />
+    <state width="1358" height="263" key="GridCell.Tab.0.right" timestamp="1703167024219">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state width="1358" height="263" key="GridCell.Tab.0.right/0.25.1440.806@0.25.1440.806" timestamp="1703167024219" />
+    <state x="385" y="135" width="670" height="696" key="search.everywhere.popup" timestamp="1702984186925">
+      <screen x="0" y="25" width="1440" height="806" />
+    </state>
+    <state x="385" y="135" width="670" height="696" key="search.everywhere.popup/0.25.1440.806@0.25.1440.806" timestamp="1702984186925" />
+  </component>
+  <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/app/src/main/java/com/example/roomchckernew/MainActivity.kt" />
+    <entry file="file://$PROJECT_DIR$/app/fabric.properties">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/java/com/Main/roomchecker/ui/fragment/OpenIssuesFragment.java">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="6380">
+            <caret line="340" column="139" selection-start-line="340" selection-start-column="139" selection-end-line="340" selection-end-column="139" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/res/values/dimens.xml">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="176">
+          <caret line="8" column="46" selection-start-line="8" selection-start-column="46" selection-end-line="8" selection-end-column="46" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/java/com/Main/roomchecker/ui/fragment/AllRoomFragment.java">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="100">
+            <caret line="346" column="126" selection-start-line="346" selection-start-column="120" selection-end-line="346" selection-end-column="126" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/java/com/Main/roomchecker/ui/fragment/AssignedRoomFragment.java">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="99">
+            <caret line="275" column="119" selection-start-line="275" selection-start-column="119" selection-end-line="275" selection-end-column="119" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/java/com/Main/roomchecker/ui/fragment/InspectedRoomsFragment.java">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="134">
+            <caret line="210" column="126" selection-start-line="210" selection-start-column="120" selection-end-line="210" selection-end-column="126" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="jar://$PROJECT_DIR$/app/libs/aws-android-sdk-kinesis-2.4.6.jar!/com/amazonaws/mobileconnectors/kinesis/kinesisrecorder/KinesisFirehoseRecorder.class">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="253">
+          <caret line="23" column="11" selection-start-line="23" selection-start-column="11" selection-end-line="23" selection-end-column="11" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$USER_HOME$/Library/Android/sdk/sources/android-33/android/graphics/Typeface.java">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="157">
+            <caret line="1034" column="27" selection-start-line="1034" selection-start-column="27" selection-end-line="1034" selection-end-column="27" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/AndroidManifest.xml">
+      <provider editor-type-id="android-manifest" />
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="-433">
+          <caret line="4" lean-forward="true" selection-start-line="4" selection-end-line="4" />
+          <folding>
+            <element signature="e#2017#2035#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.properties">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/java/com/Main/roomchecker/application/RoomCheckerApplication.java">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="7898">
+            <caret line="1221" column="4" selection-start-line="1221" selection-start-column="4" selection-end-line="1221" selection-end-column="46" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/.gitignore">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="154">
+          <caret line="7" column="16" selection-start-line="7" selection-start-column="16" selection-end-line="7" selection-end-column="16" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/gradle.properties">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/build.gradle">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="88">
+          <caret line="4" selection-start-line="4" selection-end-line="4" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/settings.gradle">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="88">
+          <caret line="4" column="28" selection-start-line="4" selection-start-column="28" selection-end-line="4" selection-end-column="28" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/gradlew">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/build.gradle">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="44">
+          <caret line="2" column="27" selection-start-line="2" selection-start-column="27" selection-end-line="2" selection-end-column="27" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/java/com/Main/roomchecker/ui/activity/MenuInterface.java">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="176">
+            <caret line="8" column="17" selection-start-line="8" selection-start-column="17" selection-end-line="8" selection-end-column="17" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$USER_HOME$/Library/Android/sdk/sources/android-33/android/view/View.java">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state selected-layout="SHOW_EDITOR">
+          <editor-state relative-caret-position="57429">
+            <caret line="7292" column="16" selection-start-line="7292" selection-start-column="16" selection-end-line="7292" selection-end-column="16" />
+          </editor-state>
+          <multi-preview-state selected="Custom views">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/java/com/Main/roomchecker/ui/activity/MainActivity.java">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="1804">
+            <caret line="421" column="48" selection-start-line="421" selection-start-column="48" selection-end-line="421" selection-end-column="48" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/java/com/Main/roomchecker/ui/fragment/ItemListFragment.java">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="292">
+            <caret line="780" column="13" lean-forward="true" selection-start-line="780" selection-start-column="13" selection-end-line="780" selection-end-column="13" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/res/layout/item_detail.xml">
+      <provider selected="true" editor-type-id="android-designer2" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/src/main/java/com/Main/roomchecker/ui/fragment/ItemDetailFragment.java">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="198">
+            <caret line="77" column="18" selection-start-line="77" selection-start-column="18" selection-end-line="77" selection-end-column="18" />
+          </editor-state>
+          <multi-preview-state selected="">
+            <representations>
+              <list />
+            </representations>
+          </multi-preview-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/local.properties">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+  </component>
+</project>

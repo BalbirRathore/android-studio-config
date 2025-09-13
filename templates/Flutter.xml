@@ -1,0 +1,19 @@
+<templateSet group="Flutter">
+  <template name="flistvbuilder" value="ListView.builder(&#10;  itemCount: $COUNT$,&#10;  itemBuilder: (BuildContext context, int index) {&#10;    return $WIDGET$;&#10;  },&#10;)$END$" shortcut="SPACE" description="New ListView.builder widget" toReformat="true" toShortenFQNames="true">
+    <variable name="COUNT" expression="&quot;future&quot;" defaultValue="" alwaysStopAt="true" />
+    <variable name="WIDGET" expression="&quot;widget&quot;" defaultValue="" alwaysStopAt="true" />
+    <context />
+  </template>
+  <template name="fless" value="&#10;class $name$ extends StatelessWidget {&#10;const $name$({super.key});&#10;  @override&#10;  Widget build(BuildContext context) {&#10;    return Container(&#10;      &#10;    );&#10;  }&#10;}" description="state less widget" toReformat="true" toShortenFQNames="true">
+    <variable name="name" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="DART" value="true" />
+    </context>
+  </template>
+  <template name="sfull" value="class $name$ extends StatefulWidget {&#10;  const $name$({super.key});&#10;&#10;  @override&#10;  State&lt;$name$&gt; createState() =&gt; _$name$State();&#10;}&#10;&#10;class _$name$State extends State&lt;$name$&gt; {&#10;  @override&#10;  Widget build(BuildContext context) {&#10;    return Container();&#10;  }&#10;}" description="state full widget" toReformat="false" toShortenFQNames="true">
+    <variable name="name" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="DART" value="true" />
+    </context>
+  </template>
+</templateSet>

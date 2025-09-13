@@ -1,0 +1,855 @@
+<application>
+  <component name="ActionHistoryManager">
+    <ids>
+      <option value="template.create.FragmentLogin Fragment" />
+      <option value="RunContextPopupGroup" />
+      <option value="template.create.ActivityBottom Navigation Views Activity" />
+    </ids>
+  </component>
+  <component name="DynamicPluginEnabler">
+    <trackers>
+      <map>
+        <entry key="2DUS9ZMsFlSSueemqOX4TlBIwik">
+          <value>
+            <ProjectPluginTracker />
+          </value>
+        </entry>
+        <entry key="2DXIY0girGgXXVc0p36xomhtPk7">
+          <value>
+            <ProjectPluginTracker />
+          </value>
+        </entry>
+        <entry key="2H77G9hoOU1s0ahUCWSANoSA56a">
+          <value>
+            <ProjectPluginTracker />
+          </value>
+        </entry>
+        <entry key="2HOJo3sTssGCztbQy30sRYv4pyb">
+          <value>
+            <ProjectPluginTracker />
+          </value>
+        </entry>
+        <entry key="2Hcre2f7dx35HTlGPcSCvmLuJsZ">
+          <value>
+            <ProjectPluginTracker />
+          </value>
+        </entry>
+        <entry key="2IfkkpUhwv8UZ9ubb45D11Cjpn3">
+          <value>
+            <ProjectPluginTracker />
+          </value>
+        </entry>
+        <entry key="2IrR4SuTiyGaOF1B6kmGXCArOu9">
+          <value>
+            <ProjectPluginTracker />
+          </value>
+        </entry>
+        <entry key="2JH9TDg7gNwEyLber8ftBUTE9dJ">
+          <value>
+            <ProjectPluginTracker />
+          </value>
+        </entry>
+        <entry key="2JHCJDGhiLoMl8EExOU6yX83EHy">
+          <value>
+            <ProjectPluginTracker />
+          </value>
+        </entry>
+        <entry key="2JIiWYeIWX0t09VHWiNaf0vLHiJ">
+          <value>
+            <ProjectPluginTracker />
+          </value>
+        </entry>
+        <entry key="2PmIuEzx9Q9qGVPdEqNpGB6GJov">
+          <value>
+            <ProjectPluginTracker />
+          </value>
+        </entry>
+        <entry key="2Sej24RIhH633dFTBJr6oOsGUyF">
+          <value>
+            <ProjectPluginTracker />
+          </value>
+        </entry>
+      </map>
+    </trackers>
+  </component>
+  <component name="FileEditorProviderManager">{
+  &quot;selectedProviders&quot;: {
+    &quot;text-editor,android-source-code&quot;: &quot;text-editor&quot;,
+    &quot;text-editor,android-manifest&quot;: &quot;text-editor&quot;,
+    &quot;text-editor,android-manifest,android-manifest&quot;: &quot;text-editor&quot;
+  }
+}</component>
+  <component name="GradleJvmSupportMatrix">
+    <option name="compatibility">
+      <list>
+        <VersionMapping>
+          <option name="gradleVersionInfo" value="INF-5.0" />
+          <option name="javaVersionInfo" value="6-8" />
+        </VersionMapping>
+        <VersionMapping>
+          <option name="gradleVersionInfo" value="INF-INF" />
+          <option name="javaVersionInfo" value="8-9" />
+        </VersionMapping>
+        <VersionMapping>
+          <option name="gradleVersionInfo" value="4.3-INF" />
+          <option name="javaVersionInfo" value="9-10" />
+        </VersionMapping>
+        <VersionMapping>
+          <option name="gradleVersionInfo" value="4.7-INF" />
+          <option name="javaVersionInfo" value="10-11" />
+        </VersionMapping>
+        <VersionMapping>
+          <option name="gradleVersionInfo" value="5.0-INF" />
+          <option name="javaVersionInfo" value="11-12" />
+        </VersionMapping>
+        <VersionMapping>
+          <option name="gradleVersionInfo" value="5.4-INF" />
+          <option name="javaVersionInfo" value="12-13" />
+        </VersionMapping>
+        <VersionMapping>
+          <option name="gradleVersionInfo" value="6.0-INF" />
+          <option name="javaVersionInfo" value="13-14" />
+        </VersionMapping>
+        <VersionMapping>
+          <option name="gradleVersionInfo" value="6.3-INF" />
+          <option name="javaVersionInfo" value="14-15" />
+        </VersionMapping>
+        <VersionMapping>
+          <option name="gradleVersionInfo" value="6.7-INF" />
+          <option name="javaVersionInfo" value="15-16" />
+        </VersionMapping>
+        <VersionMapping>
+          <option name="gradleVersionInfo" value="7.0-INF" />
+          <option name="javaVersionInfo" value="16-17" />
+        </VersionMapping>
+        <VersionMapping>
+          <option name="gradleVersionInfo" value="7.2-INF" />
+          <option name="javaVersionInfo" value="17-18" />
+        </VersionMapping>
+        <VersionMapping>
+          <option name="gradleVersionInfo" value="7.5-INF" />
+          <option name="javaVersionInfo" value="18-19" />
+        </VersionMapping>
+        <VersionMapping>
+          <option name="gradleVersionInfo" value="7.6-INF" />
+          <option name="javaVersionInfo" value="19-20" />
+        </VersionMapping>
+        <VersionMapping>
+          <option name="gradleVersionInfo" value="8.3-INF" />
+          <option name="javaVersionInfo" value="20-21" />
+        </VersionMapping>
+        <VersionMapping>
+          <option name="gradleVersionInfo" value="8.5-INF" />
+          <option name="javaVersionInfo" value="21-22" />
+        </VersionMapping>
+      </list>
+    </option>
+    <option name="ideVersion" value="Iguana | 2023.2.1" />
+    <option name="supportedGradleVersions">
+      <list>
+        <option value="3.0" />
+        <option value="3.1" />
+        <option value="3.2" />
+        <option value="3.3" />
+        <option value="3.4" />
+        <option value="3.5" />
+        <option value="4.0" />
+        <option value="4.1" />
+        <option value="4.2" />
+        <option value="4.3" />
+        <option value="4.4" />
+        <option value="4.5" />
+        <option value="4.5.1" />
+        <option value="4.6" />
+        <option value="4.7" />
+        <option value="4.8" />
+        <option value="4.9" />
+        <option value="4.10" />
+        <option value="4.10.3" />
+        <option value="5.0" />
+        <option value="5.1" />
+        <option value="5.2" />
+        <option value="5.3" />
+        <option value="5.3.1" />
+        <option value="5.4" />
+        <option value="5.4.1" />
+        <option value="5.5" />
+        <option value="5.5.1" />
+        <option value="5.6" />
+        <option value="5.6.2" />
+        <option value="6.0" />
+        <option value="6.0.1" />
+        <option value="6.1" />
+        <option value="6.2" />
+        <option value="6.3" />
+        <option value="6.4" />
+        <option value="6.5" />
+        <option value="6.6" />
+        <option value="6.7" />
+        <option value="6.8" />
+        <option value="6.8.3" />
+        <option value="6.9" />
+        <option value="7.0" />
+        <option value="7.1" />
+        <option value="7.2" />
+        <option value="7.3" />
+        <option value="7.4" />
+        <option value="7.5" />
+        <option value="7.5.1" />
+        <option value="7.6" />
+        <option value="8.0" />
+        <option value="8.1" />
+        <option value="8.2" />
+      </list>
+    </option>
+    <option name="supportedJavaVersions">
+      <list>
+        <option value="8" />
+        <option value="9" />
+        <option value="10" />
+        <option value="11" />
+        <option value="12" />
+        <option value="13" />
+        <option value="14" />
+        <option value="15" />
+        <option value="16" />
+        <option value="17" />
+        <option value="18" />
+        <option value="19" />
+        <option value="20" />
+        <option value="21" />
+      </list>
+    </option>
+  </component>
+  <component name="JdkInstallerHistory">
+    <option name="installedItems">
+      <installed-jdk>
+        <option name="fullText" value="Amazon Corretto 17.0.7 (aarch64)" />
+        <option name="installDir" value="$USER_HOME$/Library/Java/JavaVirtualMachines/corretto-17.0.7" />
+        <option name="sha256" value="d2410941ee1a8910412511c18a5ff954bc4bd1e4412cb4260a7f138be3a791dd" />
+        <option name="url" value="https://corretto.aws/downloads/resources/17.0.7.7.1/amazon-corretto-17.0.7.7.1-macosx-aarch64.tar.gz" />
+        <option name="versionText" value="17.0.7" />
+      </installed-jdk>
+    </option>
+  </component>
+  <component name="LiveEditConfiguration">
+    <option name="leTriggerMode" value="LE_TRIGGER_AUTOMATIC" />
+  </component>
+  <component name="NotRoamableUiSettings">
+    <option name="fontSize" value="13.0" />
+    <option name="presentationModeIdeScale" value="1.75" />
+    <option name="overrideLafFontsWasMigrated" value="true" />
+  </component>
+  <component name="ProjectPluginTrackerManager">
+    <trackers>
+      <map>
+        <entry key="2DUS9ZMsFlSSueemqOX4TlBIwik">
+          <value>
+            <ProjectPluginTracker />
+          </value>
+        </entry>
+        <entry key="2DXIY0girGgXXVc0p36xomhtPk7">
+          <value>
+            <ProjectPluginTracker />
+          </value>
+        </entry>
+        <entry key="Default (Template) Project">
+          <value>
+            <ProjectPluginTracker />
+          </value>
+        </entry>
+      </map>
+    </trackers>
+  </component>
+  <component name="PropertiesComponent">
+    <property name="AFTER.DISTRACTION.MODE.ARE_GUTTER_ICONS_SHOWN" value="false" />
+    <property name="AFTER.DISTRACTION.MODE.ARE_LINE_NUMBERS_SHOWN" value="false" />
+    <property name="AFTER.DISTRACTION.MODE.EDITOR_TAB_PLACEMENT" value="0" />
+    <property name="AFTER.DISTRACTION.MODE.HIDE_TOOL_STRIPES" value="true" />
+    <property name="AFTER.DISTRACTION.MODE.IS_FOLDING_OUTLINE_SHOWN" value="false" />
+    <property name="AFTER.DISTRACTION.MODE.IS_INDENT_GUIDES_SHOWN" value="false" />
+    <property name="AFTER.DISTRACTION.MODE.IS_RIGHT_MARGIN_SHOWN" value="false" />
+    <property name="AFTER.DISTRACTION.MODE.IS_WHITESPACES_SHOWN" value="false" />
+    <property name="AFTER.DISTRACTION.MODE.SHOW_BREADCRUMBS" value="false" />
+    <property name="AFTER.DISTRACTION.MODE.SHOW_MAIN_TOOLBAR" value="false" />
+    <property name="AFTER.DISTRACTION.MODE.SHOW_METHOD_SEPARATORS" value="false" />
+    <property name="AFTER.DISTRACTION.MODE.SHOW_NAVIGATION_BAR" value="false" />
+    <property name="AFTER.DISTRACTION.MODE.SHOW_NEW_MAIN_TOOLBAR" value="false" />
+    <property name="AFTER.DISTRACTION.MODE.SHOW_STATUS_BAR" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.Compose Preview.TOOL_ORDER" value="" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.Compose Preview.TOOL_ORDER" value="" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector.PROPERTIES.AUTO_HIDE" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector.PROPERTIES.LEFT" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector.PROPERTIES.MINIMIZED" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector.PROPERTIES.SPLIT" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector.TOOL_ORDER" value="TREE,PROPERTIES" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector.TREE.AUTO_HIDE" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector.TREE.LEFT" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector.TREE.MINIMIZED" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector.TREE.SPLIT" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.Main Preview.TOOL_ORDER" value="" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.HOSTS.DEACTIVATED.AUTO_HIDE" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.HOSTS.DEACTIVATED.LEFT" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.HOSTS.DEACTIVATED.MINIMIZED" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.HOSTS.DEACTIVATED.SPLIT" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.HOSTS.FULL.AUTO_HIDE" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.HOSTS.FULL.LEFT" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.HOSTS.FULL.MINIMIZED" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.HOSTS.FULL.SPLIT" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.PROPERTIES.DEACTIVATED.AUTO_HIDE" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.PROPERTIES.DEACTIVATED.LEFT" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.PROPERTIES.DEACTIVATED.MINIMIZED" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.PROPERTIES.DEACTIVATED.SPLIT" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.PROPERTIES.FULL.AUTO_HIDE" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.PROPERTIES.FULL.LEFT" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.PROPERTIES.FULL.MINIMIZED" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.PROPERTIES.FULL.SPLIT" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TOOL_ORDER" value="PROPERTIES,TREE,HOSTS" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TREE.DEACTIVATED.AUTO_HIDE" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TREE.DEACTIVATED.LEFT" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TREE.DEACTIVATED.MINIMIZED" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TREE.DEACTIVATED.SPLIT" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TREE.FULL.AUTO_HIDE" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TREE.FULL.LEFT" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TREE.FULL.MINIMIZED" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TREE.FULL.SPLIT" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.COMPONENT_TREE.FULL.AUTO_HIDE" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.COMPONENT_TREE.FULL.LEFT" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.COMPONENT_TREE.FULL.MINIMIZED" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.COMPONENT_TREE.FULL.SPLIT" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PALETTE.FULL.AUTO_HIDE" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PALETTE.FULL.LEFT" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PALETTE.FULL.MINIMIZED" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PALETTE.FULL.SPLIT" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PROPERTIES.FULL.AUTO_HIDE" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PROPERTIES.FULL.LEFT" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PROPERTIES.FULL.MINIMIZED" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PROPERTIES.FULL.SPLIT" value="false" />
+    <property name="ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.TOOL_ORDER" value="PALETTE,PROPERTIES,COMPONENT_TREE" />
+    <property name="ATTACHED_TOOL_WINDOW.Layout Inspector.LEFT.UNSCALED.WIDTH" value="316" />
+    <property name="ATTACHED_TOOL_WINDOW.Layout Inspector.PROPERTIES.MINIMIZED" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.Layout Inspector.RIGHT.UNSCALED.WIDTH" value="225" />
+    <property name="ATTACHED_TOOL_WINDOW.Layout Inspector.TOOL_ORDER" value="TREE,PROPERTIES" />
+    <property name="ATTACHED_TOOL_WINDOW.Layout Inspector.TREE.LEFT" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.Layout Inspector.TREE.MINIMIZED" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.Main Preview.TOOL_ORDER" value="" />
+    <property name="ATTACHED_TOOL_WINDOW.NAV_EDITOR.HOSTS.DEACTIVATED.LEFT" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.NAV_EDITOR.HOSTS.FULL.LEFT" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.NAV_EDITOR.TOOL_ORDER" value="PROPERTIES,TREE,HOSTS" />
+    <property name="ATTACHED_TOOL_WINDOW.NAV_EDITOR.TREE.DEACTIVATED.LEFT" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.NAV_EDITOR.TREE.DEACTIVATED.SPLIT" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.NAV_EDITOR.TREE.FULL.LEFT" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.NAV_EDITOR.TREE.FULL.SPLIT" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.NELE_EDITOR.COMPONENT_TREE.FULL.LEFT" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.NELE_EDITOR.COMPONENT_TREE.FULL.SPLIT" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.NELE_EDITOR.PALETTE.FULL.LEFT" value="true" />
+    <property name="ATTACHED_TOOL_WINDOW.NELE_EDITOR.TOOL_ORDER" value="PALETTE,PROPERTIES,COMPONENT_TREE" />
+    <property name="AndroidInitConfigurator.V1" value="true" />
+    <property name="AndroidInitConfigurator.V3" value="true" />
+    <property name="AndroidInitConfigurator.V5" value="true" />
+    <property name="BEFORE.DISTRACTION.MODE.ARE_GUTTER_ICONS_SHOWN" value="true" />
+    <property name="BEFORE.DISTRACTION.MODE.ARE_LINE_NUMBERS_SHOWN" value="true" />
+    <property name="BEFORE.DISTRACTION.MODE.EDITOR_TAB_PLACEMENT" value="1" />
+    <property name="BEFORE.DISTRACTION.MODE.HIDE_TOOL_STRIPES" value="false" />
+    <property name="BEFORE.DISTRACTION.MODE.IS_FOLDING_OUTLINE_SHOWN" value="true" />
+    <property name="BEFORE.DISTRACTION.MODE.IS_INDENT_GUIDES_SHOWN" value="true" />
+    <property name="BEFORE.DISTRACTION.MODE.IS_RIGHT_MARGIN_SHOWN" value="true" />
+    <property name="BEFORE.DISTRACTION.MODE.IS_WHITESPACES_SHOWN" value="false" />
+    <property name="BEFORE.DISTRACTION.MODE.SHOW_BREADCRUMBS" value="true" />
+    <property name="BEFORE.DISTRACTION.MODE.SHOW_MAIN_TOOLBAR" value="true" />
+    <property name="BEFORE.DISTRACTION.MODE.SHOW_METHOD_SEPARATORS" value="false" />
+    <property name="BEFORE.DISTRACTION.MODE.SHOW_NAVIGATION_BAR" value="true" />
+    <property name="BEFORE.DISTRACTION.MODE.SHOW_NEW_MAIN_TOOLBAR" value="false" />
+    <property name="BEFORE.DISTRACTION.MODE.SHOW_STATUS_BAR" value="false" />
+    <property name="BuildView.Splitter.Proportion" value="0.23682009" />
+    <property name="CommitChangeListDialog.DETAILS_SPLITTER_PROPORTION_2" value="0.6045198" />
+    <property name="Copy.OpenInEditor" value="true" />
+    <property name="ExpandBeforeRunStepsPanel" value="true" />
+    <property name="FindSplitterProportion" value="0.35971224" />
+    <property name="Gradle.Splitter.Proportion" value="0.18316832" />
+    <property name="GradleSupport.hideIgnoredTests" value="false" />
+    <property name="GradleSupport.hidePassedTests" value="false" />
+    <property name="GradleSupport.showInternalTestNodes" value="false" />
+    <property name="InstalledPluginsSearchHistory" value="KMM&#10;KM&#10;K&#10;N&#10;Nl" />
+    <property name="LOG_FILTER_HISTORY" value="com.myfirstjetpackcompose" />
+    <property name="LayoutCode.optimizeImports" value="false" />
+    <property name="LayoutCode.processChangedText" value="false" />
+    <property name="LayoutCode.rearrangeEntriesKotlin" value="false" />
+    <property name="MarketplacePluginsSearchHistory" value="Kotlin&#10;Kotli&#10;Kotl&#10;Kot&#10;Ko" />
+    <property name="MemberChooser.copyJavadoc" value="false" />
+    <property name="MemberChooser.showClasses" value="true" />
+    <property name="NextRunPlatformUpdateBuild" value="AI-222.4459.24.2221.9971841/Flamingo | 2022.2.1 Patch 1" />
+    <property name="NextRunPlatformUpdateVersion" value="Flamingo | 2022.2.1 Patch 1" />
+    <property name="NonModalCommitCustomization.IsApplied" value="true" />
+    <property name="SAVED_ANDROID_NPW_ASKED_LANGUAGE" value="true" />
+    <property name="SAVED_ANDROID_NPW_LANGUAGE" value="Kotlin" />
+    <property name="SAVED_ANDROID_PACKAGE" value="com.lolkek" />
+    <property name="SAVED_RENDER_LANGUAGE" value="Kotlin" />
+    <property name="SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/Content-Resolver-test/app/src/main/res/layout/activity_main.xml" value="DEACTIVATED" />
+    <property name="SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/Content-Resolver-test/app/src/main/res/layout/list_item.xml" value="DEACTIVATED" />
+    <property name="SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/MyApplication/app/src/main/res/navigation/nav_graph.xml" value="DEACTIVATED" />
+    <property name="Source Code Editor With PreviewLayout" value="Editor only" />
+    <property name="TextEditorWithPreview.SplitterProportionKey" value="0.85" />
+    <property name="android.sdk.path" value="$USER_HOME$/Library/Android/sdk" />
+    <property name="appcds.runOnSecondStart" value="AI-213.7172.25.2113.9014738-d733025669241be10f03cca5cc95b25e300bf306b1ea7ae8fe76aa96555778ed" />
+    <property name="ask.about.ctrl.y.shortcut.v2" value="true" />
+    <property name="build.toolwindow.Build Output.selection.state" value="com.intellij.build.BuildTreeConsoleView" />
+    <property name="build.toolwindow.Sync.selection.state" value="com.intellij.build.BuildTreeConsoleView" />
+    <property name="build.toolwindow.run.selection.state" value="consoleView" />
+    <property name="build.toolwindow.show.successful.steps.selection.state" value="true" />
+    <property name="bundled.plugins.list.saved.version" value="AI-213.7172.25.2113.9014738" />
+    <property name="completion.ml.enabled.notification.shown" value="true" />
+    <property name="debugger.kotlin.variable.view" value="true" />
+    <property name="decompiler.legal.notice.accepted" value="true" />
+    <property name="defaultJdkConfigured" value="true" />
+    <property name="file.gist.reindex.count" value="536" />
+    <property name="fileTypeChangedCounter" value="5" />
+    <property name="fileTypeDetectors" value="com.android.tools.idea.profilers.capture.MemoryCaptureFileType$Detector:com.android.tools.idea.sqlite.fileType.SqliteFileTypeDetector:com.intellij.ide.scratch.ScratchFileServiceImpl$Detector:com.jetbrains.cidr.lang.OCHeaderFileTypeDetector:org.jetbrains.plugins.textmate.TextMateFileType$TextMateFileDetector" />
+    <property name="got.it.tooltip.reader.mode.got.it" value="1" />
+    <property name="ide.updates.previous.build.number" value="AI-212.5712.43.2112.8815526" />
+    <property name="installed.kotlin.plugin.version" value="213-1.7.10-release-for-android-studio-AS6777.52" />
+    <property name="kmm.lastRequestTime" value="1667624170860" />
+    <property name="kotlin-gradle-user-dirs" value="$USER_HOME$/.gradle" />
+    <property name="kotlin.lastUpdateCheck" value="1675409747343" />
+    <property name="live.layout.inspector.capturing" value="false" />
+    <property name="newly.installed.api.level" value="32" />
+    <property name="registry.to.advanced.settings.migration.build" value="AI-213.7172.25.2113.9014738" />
+    <property name="tasks.pass.word.conversion.enforced" value="true" />
+    <property name="terminalCustomCommandExecutionTurnOff" value="false" />
+    <property name="updater.configure.platform.details.checkbox.selected" value="true" />
+    <property name="vcs.branch.view.splitter.proportion" value="0.16529681" />
+  </component>
+  <component name="PropertyService"><![CDATA[{
+  "keyToString": {
+    "AFTER.DISTRACTION.MODE.ARE_GUTTER_ICONS_SHOWN": "false",
+    "AFTER.DISTRACTION.MODE.ARE_LINE_NUMBERS_SHOWN": "false",
+    "AFTER.DISTRACTION.MODE.EDITOR_TAB_PLACEMENT": "0",
+    "AFTER.DISTRACTION.MODE.HIDE_TOOL_STRIPES": "true",
+    "AFTER.DISTRACTION.MODE.IS_FOLDING_OUTLINE_SHOWN": "false",
+    "AFTER.DISTRACTION.MODE.IS_INDENT_GUIDES_SHOWN": "false",
+    "AFTER.DISTRACTION.MODE.IS_RIGHT_MARGIN_SHOWN": "false",
+    "AFTER.DISTRACTION.MODE.IS_WHITESPACES_SHOWN": "false",
+    "AFTER.DISTRACTION.MODE.SHOW_BREADCRUMBS": "false",
+    "AFTER.DISTRACTION.MODE.SHOW_MAIN_TOOLBAR": "false",
+    "AFTER.DISTRACTION.MODE.SHOW_METHOD_SEPARATORS": "false",
+    "AFTER.DISTRACTION.MODE.SHOW_NAVIGATION_BAR": "false",
+    "AFTER.DISTRACTION.MODE.SHOW_NEW_MAIN_TOOLBAR": "false",
+    "AFTER.DISTRACTION.MODE.SHOW_STATUS_BAR": "false",
+    "AGENT_PREVIEW_BANNER_DISMISSED": "true",
+    "AQI_CRASHLYTICS.workbench.toolwindow.order.updated": "true",
+    "AQI_VITALS.workbench.toolwindow.order.updated": "true",
+    "ATTACHED_TOOL_WINDOW.AQI_CRASHLYTICS.APP_INSIGHTS_NOTES.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.AQI_CRASHLYTICS.AQI_CRASHLYTICS.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.AQI_CRASHLYTICS.LEFT.UNSCALED.WIDTH": "225",
+    "ATTACHED_TOOL_WINDOW.AQI_CRASHLYTICS.RIGHT.UNSCALED.WIDTH": "451",
+    "ATTACHED_TOOL_WINDOW.AQI_CRASHLYTICS.TOOL_ORDER": "AQI_CRASHLYTICS,APP_INSIGHTS_NOTES",
+    "ATTACHED_TOOL_WINDOW.AQI_VITALS.AQI_VITALS.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.AQI_VITALS.TOOL_ORDER": "AQI_VITALS",
+    "ATTACHED_TOOL_WINDOW.Compose Preview.TOOL_ORDER": "",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_CRASHLYTICS.APP_INSIGHTS_INSIGHTS.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_CRASHLYTICS.APP_INSIGHTS_INSIGHTS.LEFT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_CRASHLYTICS.APP_INSIGHTS_INSIGHTS.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_CRASHLYTICS.APP_INSIGHTS_INSIGHTS.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_CRASHLYTICS.APP_INSIGHTS_NOTES.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_CRASHLYTICS.APP_INSIGHTS_NOTES.LEFT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_CRASHLYTICS.APP_INSIGHTS_NOTES.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_CRASHLYTICS.APP_INSIGHTS_NOTES.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_CRASHLYTICS.AQI_CRASHLYTICS.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_CRASHLYTICS.AQI_CRASHLYTICS.LEFT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_CRASHLYTICS.AQI_CRASHLYTICS.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_CRASHLYTICS.AQI_CRASHLYTICS.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_CRASHLYTICS.TOOL_ORDER": "AQI_CRASHLYTICS,APP_INSIGHTS_NOTES",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_VITALS.APP_INSIGHTS_INSIGHTS.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_VITALS.APP_INSIGHTS_INSIGHTS.LEFT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_VITALS.APP_INSIGHTS_INSIGHTS.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_VITALS.APP_INSIGHTS_INSIGHTS.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_VITALS.AQI_VITALS.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_VITALS.AQI_VITALS.LEFT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_VITALS.AQI_VITALS.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_VITALS.AQI_VITALS.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.AQI_VITALS.TOOL_ORDER": "AQI_VITALS",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Compose Preview.TOOL_ORDER": "",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.DESIGN_FILES_PREVIEW_EDITOR.TOOL_ORDER": "",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Database Inspector.DATABASES.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Database Inspector.DATABASES.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Database Inspector.DATABASES.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Database Inspector.DATABASES.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Database Inspector.TOOL_ORDER": "DATABASES",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector Snapshot.PROPERTIES.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector Snapshot.PROPERTIES.LEFT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector Snapshot.PROPERTIES.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector Snapshot.PROPERTIES.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector Snapshot.TOOL_ORDER": "TREE,PROPERTIES",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector Snapshot.TREE.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector Snapshot.TREE.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector Snapshot.TREE.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector Snapshot.TREE.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector.PROPERTIES.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector.PROPERTIES.LEFT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector.PROPERTIES.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector.PROPERTIES.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector.TOOL_ORDER": "TREE,PROPERTIES",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector.TREE.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector.TREE.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector.TREE.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Layout Inspector.TREE.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Main Preview.TOOL_ORDER": "",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.HOSTS.DEACTIVATED.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.HOSTS.DEACTIVATED.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.HOSTS.DEACTIVATED.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.HOSTS.DEACTIVATED.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.HOSTS.FULL.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.HOSTS.FULL.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.HOSTS.FULL.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.HOSTS.FULL.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.HOSTS.SPLIT.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.HOSTS.SPLIT.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.HOSTS.SPLIT.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.HOSTS.SPLIT.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.PROPERTIES.DEACTIVATED.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.PROPERTIES.DEACTIVATED.LEFT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.PROPERTIES.DEACTIVATED.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.PROPERTIES.DEACTIVATED.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.PROPERTIES.FULL.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.PROPERTIES.FULL.LEFT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.PROPERTIES.FULL.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.PROPERTIES.FULL.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.PROPERTIES.SPLIT.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.PROPERTIES.SPLIT.LEFT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.PROPERTIES.SPLIT.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.PROPERTIES.SPLIT.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TOOL_ORDER": "PROPERTIES,TREE,HOSTS",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TREE.DEACTIVATED.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TREE.DEACTIVATED.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TREE.DEACTIVATED.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TREE.DEACTIVATED.SPLIT": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TREE.FULL.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TREE.FULL.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TREE.FULL.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TREE.FULL.SPLIT": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TREE.SPLIT.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TREE.SPLIT.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TREE.SPLIT.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NAV_EDITOR.TREE.SPLIT.SPLIT": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.COMPONENT_TREE.DEACTIVATED.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.COMPONENT_TREE.DEACTIVATED.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.COMPONENT_TREE.DEACTIVATED.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.COMPONENT_TREE.DEACTIVATED.SPLIT": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.COMPONENT_TREE.FULL.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.COMPONENT_TREE.FULL.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.COMPONENT_TREE.FULL.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.COMPONENT_TREE.FULL.SPLIT": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.COMPONENT_TREE.SPLIT.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.COMPONENT_TREE.SPLIT.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.COMPONENT_TREE.SPLIT.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.COMPONENT_TREE.SPLIT.SPLIT": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PALETTE.DEACTIVATED.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PALETTE.DEACTIVATED.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PALETTE.DEACTIVATED.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PALETTE.DEACTIVATED.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PALETTE.FULL.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PALETTE.FULL.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PALETTE.FULL.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PALETTE.FULL.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PALETTE.SPLIT.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PALETTE.SPLIT.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PALETTE.SPLIT.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PALETTE.SPLIT.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PROPERTIES.DEACTIVATED.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PROPERTIES.DEACTIVATED.LEFT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PROPERTIES.DEACTIVATED.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PROPERTIES.DEACTIVATED.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PROPERTIES.FULL.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PROPERTIES.FULL.LEFT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PROPERTIES.FULL.MINIMIZED": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PROPERTIES.FULL.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PROPERTIES.SPLIT.AUTO_HIDE": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PROPERTIES.SPLIT.LEFT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PROPERTIES.SPLIT.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.PROPERTIES.SPLIT.SPLIT": "false",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.NELE_EDITOR.TOOL_ORDER": "PALETTE,PROPERTIES,COMPONENT_TREE",
+    "ATTACHED_TOOL_WINDOW.DEFAULT.Visualization.TOOL_ORDER": "",
+    "ATTACHED_TOOL_WINDOW.DESIGN_FILES_PREVIEW_EDITOR.TOOL_ORDER": "",
+    "ATTACHED_TOOL_WINDOW.Database Inspector.DATABASES.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.Database Inspector.LEFT.UNSCALED.WIDTH": "311",
+    "ATTACHED_TOOL_WINDOW.Database Inspector.RIGHT.UNSCALED.WIDTH": "225",
+    "ATTACHED_TOOL_WINDOW.Database Inspector.TOOL_ORDER": "DATABASES",
+    "ATTACHED_TOOL_WINDOW.Layout Inspector Snapshot.TOOL_ORDER": "TREE,PROPERTIES",
+    "ATTACHED_TOOL_WINDOW.Layout Inspector Snapshot.TREE.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.Layout Inspector.LEFT.UNSCALED.WIDTH": "380",
+    "ATTACHED_TOOL_WINDOW.Layout Inspector.PROPERTIES.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.Layout Inspector.PROPERTIES.SPLIT": "true",
+    "ATTACHED_TOOL_WINDOW.Layout Inspector.RIGHT.UNSCALED.WIDTH": "225",
+    "ATTACHED_TOOL_WINDOW.Layout Inspector.TOOL_ORDER": "TREE,PROPERTIES",
+    "ATTACHED_TOOL_WINDOW.Layout Inspector.TREE.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.Layout Inspector.TREE.SPLIT": "true",
+    "ATTACHED_TOOL_WINDOW.Main Preview.TOOL_ORDER": "",
+    "ATTACHED_TOOL_WINDOW.NAV_EDITOR.HOSTS.DEACTIVATED.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.NAV_EDITOR.HOSTS.FULL.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.NAV_EDITOR.HOSTS.SPLIT.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.NAV_EDITOR.HOSTS.SPLIT.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.NAV_EDITOR.PROPERTIES.SPLIT.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.NAV_EDITOR.TOOL_ORDER": "PROPERTIES,TREE,HOSTS",
+    "ATTACHED_TOOL_WINDOW.NAV_EDITOR.TREE.DEACTIVATED.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.NAV_EDITOR.TREE.DEACTIVATED.SPLIT": "true",
+    "ATTACHED_TOOL_WINDOW.NAV_EDITOR.TREE.FULL.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.NAV_EDITOR.TREE.FULL.SPLIT": "true",
+    "ATTACHED_TOOL_WINDOW.NAV_EDITOR.TREE.SPLIT.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.NAV_EDITOR.TREE.SPLIT.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.NAV_EDITOR.TREE.SPLIT.SPLIT": "true",
+    "ATTACHED_TOOL_WINDOW.NELE_EDITOR.COMPONENT_TREE.DEACTIVATED.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.NELE_EDITOR.COMPONENT_TREE.DEACTIVATED.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.NELE_EDITOR.COMPONENT_TREE.DEACTIVATED.SPLIT": "true",
+    "ATTACHED_TOOL_WINDOW.NELE_EDITOR.COMPONENT_TREE.FULL.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.NELE_EDITOR.COMPONENT_TREE.FULL.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.NELE_EDITOR.COMPONENT_TREE.FULL.SPLIT": "true",
+    "ATTACHED_TOOL_WINDOW.NELE_EDITOR.COMPONENT_TREE.SPLIT.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.NELE_EDITOR.COMPONENT_TREE.SPLIT.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.NELE_EDITOR.COMPONENT_TREE.SPLIT.SPLIT": "true",
+    "ATTACHED_TOOL_WINDOW.NELE_EDITOR.LEFT.UNSCALED.WIDTH": "225",
+    "ATTACHED_TOOL_WINDOW.NELE_EDITOR.PALETTE.DEACTIVATED.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.NELE_EDITOR.PALETTE.DEACTIVATED.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.NELE_EDITOR.PALETTE.FULL.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.NELE_EDITOR.PALETTE.FULL.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.NELE_EDITOR.PALETTE.SPLIT.LEFT": "true",
+    "ATTACHED_TOOL_WINDOW.NELE_EDITOR.PALETTE.SPLIT.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.NELE_EDITOR.PROPERTIES.DEACTIVATED.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.NELE_EDITOR.PROPERTIES.FULL.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.NELE_EDITOR.PROPERTIES.SPLIT.MINIMIZED": "true",
+    "ATTACHED_TOOL_WINDOW.NELE_EDITOR.RIGHT.UNSCALED.WIDTH": "280",
+    "ATTACHED_TOOL_WINDOW.NELE_EDITOR.TOOL_ORDER": "PALETTE,PROPERTIES,COMPONENT_TREE",
+    "ATTACHED_TOOL_WINDOW.Visualization.TOOL_ORDER": "",
+    "BEFORE.DISTRACTION.MODE.ARE_GUTTER_ICONS_SHOWN": "true",
+    "BEFORE.DISTRACTION.MODE.ARE_LINE_NUMBERS_SHOWN": "true",
+    "BEFORE.DISTRACTION.MODE.EDITOR_TAB_PLACEMENT": "1",
+    "BEFORE.DISTRACTION.MODE.HIDE_TOOL_STRIPES": "false",
+    "BEFORE.DISTRACTION.MODE.IS_FOLDING_OUTLINE_SHOWN": "true",
+    "BEFORE.DISTRACTION.MODE.IS_INDENT_GUIDES_SHOWN": "true",
+    "BEFORE.DISTRACTION.MODE.IS_RIGHT_MARGIN_SHOWN": "true",
+    "BEFORE.DISTRACTION.MODE.IS_WHITESPACES_SHOWN": "false",
+    "BEFORE.DISTRACTION.MODE.SHOW_BREADCRUMBS": "true",
+    "BEFORE.DISTRACTION.MODE.SHOW_MAIN_TOOLBAR": "false",
+    "BEFORE.DISTRACTION.MODE.SHOW_METHOD_SEPARATORS": "false",
+    "BEFORE.DISTRACTION.MODE.SHOW_NAVIGATION_BAR": "true",
+    "BEFORE.DISTRACTION.MODE.SHOW_NEW_MAIN_TOOLBAR": "false",
+    "BEFORE.DISTRACTION.MODE.SHOW_STATUS_BAR": "true",
+    "BLOCK_TERMINAL_LAST_USED_DATE": "1728217759",
+    "BLOCK_TERMINAL_LAST_USED_VERSION": "242.21829.142.2421.12409432",
+    "BuildAnalyzer.WarningsView.Splitter.Proportion": "0.1775837",
+    "BuildView.Splitter.Proportion": "0.14392245",
+    "ColorChooser.RecentColors": "222-220-219-255,,,194-101-89-255,,,37-65-95-255",
+    "CommitToolWindow.COMMIT_SPLITTER_PROPORTION": "0.72113675",
+    "DART_CHECK_SDK_UPDATE_KEY": "DoNotCheck",
+    "DEBUGGER_VISUALIZED_TEXT_SELECTED_TAB#com.intellij.xdebugger.impl.ui.visualizedtext.FallbackTextVisualizer#com.intellij.xdebugger.impl.ui.visualizedtext.common.JsonTextVisualizer": "com.intellij.xdebugger.impl.ui.visualizedtext.common.JsonTextVisualizer",
+    "Default.SavedEditorTheme": "_@user_Default",
+    "ExpandBeforeRunStepsPanel": "true",
+    "ExternalToolDialog.advanced.expanded": "true",
+    "FLUTTER_LAST_SURVEY_CONTENT_CHECK_KEY": "1703992573037",
+    "FindSplitterProportion": "0.3183246",
+    "GEMINI_INTELLIJ_INSTALLATION_ID": "d321c7aa-f5fd-4232-a888-58983e4a720f",
+    "Gradle.Splitter.Proportion": "0.2503639",
+    "GradleSupport.hideIgnoredTests": "true",
+    "GradleSupport.hidePassedTests": "false",
+    "GradleSupport.showInternalTestNodes": "false",
+    "INSPECTION_FILTER_HISTORY": "translation",
+    "INTENTION_FILTER_HISTORY": "ass\nassis\nassist",
+    "IdeErrorsDialog.LAST_OK_ACTION": "REPORT_AND_CLEAR_ALL",
+    "InstalledPluginsSearchHistory": "Editor\nEdi\nEd\nPli\nKotlin",
+    "Kotlin-Was-Debugged": "1399",
+    "LAST_CALCULATED_COLOR_INDEX_KEY": "4",
+    "LayoutCode.optimizeImports": "false",
+    "LayoutCode.processChangedText": "false",
+    "LayoutCode.rearrangeEntriesDart": "false",
+    "LayoutCode.rearrangeEntriesJava": "false",
+    "LayoutCode.rearrangeEntriesKotlin": "false",
+    "LayoutCode.rearrangeEntriesXML": "true",
+    "MarketplacePluginsSearchHistory": "Compose\nCompose Hamm\nCompose Ha\nCompose H\nCompo",
+    "MemberChooser.copyJavadoc": "false",
+    "MemberChooser.showClasses": "true",
+    "MoveFile.OpenInEditor": "true",
+    "MultipleBuildsView.Splitter.Proportion": "0.24161074",
+    "NEXT_SURVEY_TIMESTAMP": "2025-08-10T14:22:23.347291Z",
+    "NlScreenModeProvider": "RENDER",
+    "PluginConfigurable.selectionTab": "1",
+    "ProjectStructure.SecondLevelElements": "0.29275364",
+    "RunOnceActivity.TerminalOptionsProvider.migration.2025.1.1": "true",
+    "RunOnceActivity.VFSInitializationConditionsToFusReporter": "true",
+    "RunOnceActivity.cidr.test.framework.showIndexingAsTask": "true",
+    "RunOnceActivity.cidr.test.roots.only": "true",
+    "RunOnceActivity.git.modal.commit.deprecation.notification": "true",
+    "RunOnceActivity.git.modal.commit.toggle": "true",
+    "RunOnceActivity.java.code.vision.default.position.was.set": "true",
+    "RunOnceActivity.se.text.search": "true",
+    "RunOnceActivity.set.chat.model.provider.canary4": "true",
+    "SAVED_ANDROID_NPW_ASKED_LANGUAGE": "true",
+    "SAVED_ANDROID_NPW_LANGUAGE": "Kotlin",
+    "SAVED_ANDROID_PACKAGE": "com.example",
+    "SAVED_BYTECODE_LEVEL": "8 (slower build)",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/AndroidUiCompnentSession/app/src/main/res/layout/activity_main.xml": "SPLIT",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/BarcodeScannerApp-MLKit/app/src/main/res/layout/activity_main.xml": "DEACTIVATED",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/BarcodeScannerApp-MLKit/app/src/main/res/layout/activity_main_new.xml": "DEACTIVATED",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/DemoActivity/app/src/main/res/layout/activity_main.xml": "DEACTIVATED",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/DemoActivity/app/src/main/res/layout/fragment_first.xml": "SPLIT",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/DemoActivity/app/src/main/res/layout/fragment_second.xml": "SPLIT",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/DemoActivity/app/src/main/res/navigation-nonav/app_navigation.xml": "DEACTIVATED",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/DemoActivity1/app/src/main/res/layout/activity_main.xml": "DEACTIVATED",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/Kotlin-Flow-Experiment/app/src/main/res/layout/activity_completion.xml": "DEACTIVATED",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/Kotlin-Flow-Experiment/app/src/main/res/layout/activity_long_running_task.xml": "DEACTIVATED",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/Kotlin-Flow-Experiment/app/src/main/res/layout/activity_main.xml": "DEACTIVATED",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/MyFirstJetpackCompose/app/src/main/res/layout/activity_main.xml": "DEACTIVATED",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/MyFirstJetpackCompose/app/src/main/res/layout/activity_main_with_xml.xml": "DEACTIVATED",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/MyFirstJetpackCompose/app/src/main/res/layout/activity_second_actiivty.xml": "DEACTIVATED",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/MyFirstJetpackCompose/app/src/main/res/layout/content_main_activity_with_xml.xml": "DEACTIVATED",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/MyFirstJetpackCompose/app/src/main/res/layout/fragment_first.xml": "DEACTIVATED",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/MyFirstJetpackCompose/app/src/main/res/layout/fragment_second.xml": "DEACTIVATED",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/RoomchckerNew/app/src/main/res/layout/item_detail.xml": "DEACTIVATED",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/mediapipe-samples/examples/text_classification/android/app/src/main/res/layout/activity_main.xml": "DEACTIVATED",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/roomchecker_git/android/app/src/main/res/layout/activity_main.xml": "DEACTIVATED",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/roomchecker_git/android/app/src/main/res/layout/assigned_room_row_new.xml": "DEACTIVATED",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/roomchecker_git/android/app/src/main/res/layout/assigned_room_row_new_new.xml": "DEACTIVATED",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/AndroidStudioProjects/roomchecker_git/android/app/src/main/res/layout/fragment_assgined_room.xml": "DEACTIVATED",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/Documents/Android Project/roomchecker/app/src/main/res/layout/custom_notification.xml": "DEACTIVATED",
+    "SPLIT_EDITOR_MODE_/Users/balbirsingh/Library/Android/sdk/platforms/android-33/data/res/layout/simple_spinner_item.xml": "DEACTIVATED",
+    "SettingsSearchHistory": "Tools\nEditor\nPlugin\nconsole\nCom",
+    "SingleInspectionProfilePanel.VERTICAL_DIVIDER_PROPORTION": "0.61300635",
+    "Source Code Editor With PreviewLayout": "Editor only",
+    "StudioBot.Agent.isAutoApprove": "true",
+    "TextEditorWithPreview.SplitterProportionKey": "0.7126556",
+    "Vcs.Push.Splitter.Tree.Proportion": "0.6175",
+    "XFramesView.AdPanel.SwitchFrames.enabled": "false",
+    "appcds.runOnSecondStart": "AI-232.10227.8.2321.11479570-7493ed54ec4bc842943ed367c612d8bffab695d314ba799a5c2c4b5a51425031",
+    "build.toolwindow.Build Output.selection.state": "com.intellij.build.BuildTreeConsoleView",
+    "build.toolwindow.Sync.selection.state": "com.intellij.build.BuildTreeConsoleView",
+    "build.toolwindow.run.selection.state": "com.intellij.build.BuildTreeConsoleView",
+    "bundled.plugins.list.saved.version": "AI-232.10227.8.2321.11479570",
+    "colorPickerCategoryProperty": "MATERIAL_500",
+    "com.android.tools.idea.layoutinspector.runningdevices.LayoutInspectorManager.Splitter": "0.5184564",
+    "com.android.tools.idea.layoutinspector.runningdevices.ui.uiconfigkey": "VERTICAL",
+    "com.developerphil.adbidea.previousversion": "1.6.19",
+    "com.intellij.ide.projectWizard.generators.JavaNewProjectWizard$Step.selectedStep": "IntelliJ",
+    "com.intellij.ide.wizard.NewProjectWizardLanguageStep.selectedStep": "Kotlin",
+    "com.jetbrains.kmm.k2.notification.shown": "true",
+    "com.mroche.jsonhelper.analytics.installDate": "2023-12-21T03:27:53.542545Z",
+    "copilot.chat.session.splitter": "0.74351144",
+    "debugger.layout.watches.defaultThreadsProportion": "0.16347569",
+    "decompiler.legal.notice.accepted": "true",
+    "defaultJdkConfigured": "true",
+    "direct.access.onboarding": "true",
+    "enter_selection_count": "5",
+    "experimental.ui.used.once": "true",
+    "experimental.ui.used.version": "251.26094.121.2513.14007798",
+    "file.gist.reindex.count": "89",
+    "fileTypeChangedCounter": "11",
+    "filter_non_existing": "true",
+    "find.popup.splitter": "0.45070422",
+    "fontSizeToResetConsole": "15.0",
+    "fontSizeToResetEditor": "15.0",
+    "got.it.tooltip.Plugins Auto-Update": "1",
+    "got.it.tooltip.copilot.inlayGotIt": "1",
+    "got.it.tooltip.copilot.inlayPartialGotIt": "1",
+    "got.it.tooltip.extract.method.gotit.navigate": "1",
+    "got.it.tooltip.filter.tip": "1",
+    "got.it.tooltip.github.copilot.inline.diffable.response": "1",
+    "got.it.tooltip.new.terminal.promotion": "1",
+    "got.it.tooltip.new.terminal.promotion.242": "1",
+    "got.it.tooltip.new.terminal.promotion.243": "1",
+    "got.it.tooltip.reader.mode.got.it": "1",
+    "got.it.tooltip.speed.search.shown": "1",
+    "gotit.previous.run": "AI-231.9392.1.2311.11330709",
+    "ide.memory.adjusted": "true",
+    "ide.updates.old.dirs.scan.scheduled": "1757555505605",
+    "ignore.essential-highlighting.mode": "true",
+    "inlay.settings.proportion.key": "0.71340525",
+    "inspector.open.Declared Attributes": "true",
+    "installed.kotlin.plugin.version": "251.26094.121.2513.14007798-AS",
+    "io.flutter.analytics.clientId": "a07554df-fef3-4122-8b3e-4d08ff44f707",
+    "io.flutter.analytics.toastShown": "true",
+    "io.flutter.console.preferencesSet": "true",
+    "io.flutter.fontPackages": "",
+    "io.flutter.verboseLogging": "true",
+    "jdk.selected.JAVA_MODULE": "Android API 29 Platform",
+    "jsonToKotlin_user_uuid_value_key": "d87f9b5e-938f-4dff-875e-829fa5d9d7ff",
+    "jsontokotlin_is_property_property_type_strategy_key": "Nullable",
+    "kotlin.code.style.migration.dialog.show.count": "1",
+    "kotlin.lastUpdateCheck": "1757512825689",
+    "kotlin.updates.whats.new.shown.for": "2.1.10",
+    "last.imported.location": "/Users/balbirsingh/Desktop/MyFirstJetpackCompose",
+    "live.layout.inspector.activity.restart.banner.hide": "true",
+    "live.layout.inspector.highlight.color": "16711680",
+    "migrate.android.sdk.path.to.roamable.storage": "false",
+    "migrated.non.roamable.values.from.general.settings": "true",
+    "newly.installed.api.level": "35",
+    "org.intellij.images.editor.actions.BackgroundImageDialog#recent": "",
+    "org.jetbrains.kotlin.tools.projectWizard.KotlinNewProjectWizard$Step.selectedStep": "IntelliJ",
+    "previousColorScheme": "_@user_Darcula",
+    "project.wizard.group": "JAVA_MODULE_io.flutter.module.FlutterModuleBuilder",
+    "registry.to.advanced.settings.migration.build": "AI-251.26094.121.2513.14007798",
+    "selected.color.option.type": "CARET_COLOR",
+    "settings.code.style.selected.tab.kotlin": "Other",
+    "studio.activity.count": "0",
+    "tasks.pass.word.conversion.enforced": "true",
+    "terminal.gen.one.option.visible": "false",
+    "tooltips.show.actions.in.key": "false",
+    "toolwindow.showToolWindowsNames.ts": "2024-11-04T21:45:07.450553",
+    "updater.configure.platform.details.checkbox.selected": "true",
+    "vcs.branch.view.splitter.proportion": "0.22801788",
+    "vcs.log.changes.splitter.proportion": "0.7579051",
+    "xcode.path": "/Applications/Xcode.app/Contents/Developer",
+    "xcode.version": "15C65"
+  },
+  "keyToStringList": {
+    "DAILY_ACTION_TIMESTAMPS": [
+      "2025-08-03T14:22:23.342617Z",
+      "2025-08-05T06:19:56.971021Z",
+      "2025-08-06T10:22:28.238580Z",
+      "2025-08-09T01:38:25.573504Z",
+      "2025-08-10T11:48:22.839954Z",
+      "2025-08-12T09:46:28.572706Z",
+      "2025-08-14T01:55:46.387314Z",
+      "2025-08-15T01:56:18.882458Z",
+      "2025-08-16T04:18:27.818333Z",
+      "2025-08-18T01:42:37.351887Z",
+      "2025-08-20T05:23:05.752720Z",
+      "2025-08-21T12:06:53.831144Z",
+      "2025-08-22T14:02:40.602990Z",
+      "2025-08-24T01:23:35.572341Z",
+      "2025-08-29T07:08:06.861295Z",
+      "2025-08-30T10:03:44.440880Z",
+      "2025-09-04T01:50:01.857979Z",
+      "2025-09-06T04:05:44.725208Z",
+      "2025-09-09T11:30:41.520066Z"
+    ],
+    "FLUTTER_SDK_KNOWN_PATHS": [
+      "/Users/balbirsingh/Documents/FlutterDevelopment/flutter"
+    ],
+    "fileTypeDetectors": [
+      "com.intellij.ide.scratch.ScratchFileServiceImpl$Detector",
+      "com.jetbrains.cidr.lang.OCHeaderFileTypeDetector",
+      "com.android.tools.idea.profilers.capture.MemoryCaptureFileType$Detector",
+      "com.jetbrains.cidr.strings.OCBinaryStringsFileTypeDetector",
+      "com.jetbrains.cidr.xcode.plist.OCBinaryPlistFileTypeDetector",
+      "org.jetbrains.plugins.textmate.TextMateFileType$TextMateFileDetector"
+    ],
+    "kotlin-gradle-user-dirs": [
+      "/Users/balbirsingh/.gradle"
+    ]
+  }
+}]]></component>
+  <component name="ShownTips">{
+  &quot;shownTips&quot;: {
+    &quot;Kotlin&quot;: 1709085024938,
+    &quot;InjectSQLLanguage&quot;: 1709262213259,
+    &quot;Kotlin_mix&quot;: 1708943959966,
+    &quot;Kotlin_Java_convert&quot;: 1709202531333,
+    &quot;Kotlin_project&quot;: 1708857338802
+  }
+}</component>
+  <component name="XcodeSettings">
+    <option name="detectedXcodes">
+      <list>
+        <option value="/Applications/Xcode.app/Contents/Developer" />
+      </list>
+    </option>
+    <option name="selectedXcode" value="/Applications/Xcode.app/Contents/Developer" />
+  </component>
+</application>
